@@ -53,3 +53,7 @@ git push
 - The files under `specs/` are exports. The originals are the [concept doc](https://claude.ai/artifact/LV5iEBWz4UVJSyQ9U4k1QY) and the [mock-ups page](https://claude.ai/artifact/Lgi1uwVGm9c6SAWssbbPm8), exported Nov 29, 2026.
 - The Markdown export replaces the concept doc's embedded wireframe with a text placeholder.
 - Open [specs/mockups/travel-dreamer-mockups.html](specs/mockups/travel-dreamer-mockups.html) in a browser to try the mock-ups. It loads fonts from Google Fonts and falls back to system fonts offline.
+
+## License
+
+[MIT](LICENSE). Third-party material, such as map data, saved search results, fonts and icons, remains under its own terms.
