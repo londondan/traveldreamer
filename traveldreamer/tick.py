@@ -1,0 +1,141 @@
+"""The hourly tick: fetch (if due), pick, store, render, show. Idempotent: run it any time.
+
+The screen is a pure function of the time and what is in SQLite, so a missed or doubled run
+is harmless (R9 skips the panel when the picture is unchanged).
+
+    python -m traveldreamer.tick [--now 2027-01-05T03:00:00-05:00]
+"""
+from __future__ import annotations
+
+import argparse
+import logging
+import os
+import random
+from dataclasses import dataclass, field
+from datetime import datetime
+from pathlib import Path
+
+from . import store
+from .clock import SystemClock
+from .config import load_config, load_env
+from .db import connect
+from .display import make_display
+from .exclusions import Exclusions
+from .fares import parse_explore
+from .picker import PickerConfig, pick_day, regions_for_day
+from .quota import QuotaCounter, QuotaExceeded
+from .render import render_screen
+from .schedule import current_redraw
+from .serpapi import FixtureClient, SerpApiClient
+from .stale import is_stale
+from .windows import NoWindowError, target_window
+
+log = logging.getLogger("traveldreamer")
+FETCH_FIRST_HOUR, FETCH_LAST_HOUR = 3, 11      # section 7: 03:00, hourly retries until 11:00
+
+
+@dataclass
+class TickResult:
+    fetched: list = field(default_factory=list)     # regions fetched this tick
+    failed: list = field(default_factory=list)
+    picked: bool = False
+    slot: int = 0
+    refreshed: bool = False
+    stale: bool = False
+    warming_up: bool = False
+    quota_blocked: bool = False
+
+
+def _fetch_and_pick(now, cfg, conn, client, quota, ex, res: TickResult) -> None:
+    today = now.date()
+    origin = (cfg["origin"]["lat"], cfg["origin"]["lon"])
+    try:
+        window = target_window(today, cfg["windows"], cfg["selection"]["lead_days"])
+    except NoWindowError as e:
+        log.error("%s", e)
+        return
+    regions = regions_for_day(random.Random(f"{today.isoformat()}:regions"))   # stable across retries
+    wid = store.upsert_window(conn, window)
+    for region in regions:
+        if store.region_fetched(conn, today, region):
+            continue
+        try:
+            quota.check(now)
+        except QuotaExceeded as e:
+            log.error("quota: %s", e)
+            res.quota_blocked = True
+            break
+        try:
+            data = client.explore(region, window.start, window.end)
+            dests = parse_explore(data, region, origin)
+        except Exception as e:                      # any API/network/parse failure: keep last good trio
+            log.warning("fetch %s failed: %s", region, e)
+            quota.record(now, f"explore:{region}", ok=False)
+            res.failed.append(region)
+            continue
+        store.save_raw(conn, now, region, data)
+        store.save_fares(conn, dests, wid, window, now, region)
+        quota.record(now, f"explore:{region}", ok=True)   # commits the rows and the usage together
+        res.fetched.append(region)
+    if not all(store.region_fetched(conn, today, r) for r in regions):
+        return
+    pick = pick_day(store.fares_for_day(conn, today, origin), store.last_shown(conn, today), today,
+                    random.Random(f"{today.isoformat()}:pick"), PickerConfig.from_cfg(cfg), ex)
+    if pick.slots:
+        store.save_pick(conn, today, pick.slots)
+        res.picked = True
+        log.info("picked %s (ladder level %d)", [d.code for d in pick.slots], pick.level)
+    else:
+        log.warning("no trio could be picked today")
+
+
+def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions | None = None) -> TickResult:
+    res = TickResult()
+    origin = (cfg["origin"]["lat"], cfg["origin"]["lon"])
+    q = cfg["quota"]
+    quota = QuotaCounter(conn, q["hard_stop"], q["monthly_limit"], q["warn_fraction"])
+    ex = exclusions or Exclusions.load()
+    today = now.date()
+
+    store.prune_raw(conn, now, cfg["fetch"]["raw_keep_days"])
+    db_path = cfg["storage"]["db_path"]
+    if now.hour == 1 and db_path != ":memory:":
+        store.backup(conn, Path(db_path).with_suffix(".bak"))          # A7 nightly copy
+
+    if FETCH_FIRST_HOUR <= now.hour <= FETCH_LAST_HOUR and not store.pick_codes(conn, today):
+        _fetch_and_pick(now, cfg, conn, client, quota, ex, res)
+
+    day = store.latest_pick_day(conn, today)
+    trio = [store.latest_fare(conn, c, origin) for c in store.pick_codes(conn, day)] if day else []
+    last = store.last_fetch_time(conn)
+    res.stale = is_stale(last, now, cfg["schedule"]["stale_after_hours"])
+    window = store.latest_window(conn)
+    r = current_redraw(now, cfg["schedule"]["timezone"])
+    res.slot, res.warming_up = r.slot, not trio
+    img = render_screen(r.slot, trio or None, window, f"{last:%b} {last.day}, {last:%-I:%M %p}" if last else "",
+                        res.stale, origin, cfg["origin"]["code"],
+                        store.known_for(conn, [t.code for t in trio]))
+    res.refreshed = display.show(img)
+    return res
+
+
+def make_client(cfg: dict):
+    if cfg["fetch"]["source"] == "serpapi":
+        load_env()
+        return SerpApiClient(os.environ.get("SERPAPI_KEY", ""), cfg["fetch"]["areas"], cfg["origin"]["code"])
+    return FixtureClient()
+
+
+def main() -> None:
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--now", help="ISO time override, for testing")
+    a = ap.parse_args()
+    cfg = load_config()
+    now = datetime.fromisoformat(a.now) if a.now else SystemClock(cfg["schedule"]["timezone"]).now()
+    res = tick(now, cfg, connect(cfg["storage"]["db_path"]), make_display(cfg), make_client(cfg))
+    log.info("tick %s: %s", now.isoformat(timespec="minutes"), res)
+
+
+if __name__ == "__main__":
+    main()

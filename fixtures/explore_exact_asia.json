@@ -1,0 +1,1547 @@
+{
+  "search_metadata": {
+    "id": "6b0c69fa37a2c6b8dae6f608",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/so2doXu80oNLGRTWpj-Apxw8TZH_uVKdvlbrfP5mVLI/6b0c69fa37a2c6b8dae6f608.json",
+    "markdown_endpoint": "https://serpapi.com/searches/so2doXu80oNLGRTWpj-Apxw8TZH_uVKdvlbrfP5mVLI/6b0c69fa37a2c6b8dae6f608.md",
+    "created_at": "2026-11-29 18:07:54 UTC",
+    "processed_at": "2026-11-29 18:07:54 UTC",
+    "google_travel_explore_url": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoiEgoyMDI3LTAzLTE0agcIARIDQ0xUcgsIBBIHL20vMGowaxoiEgoyMDI3LTAzLTIxagsIBBIHL20vMGowa3IHCAESA0NMVEABSAFwAYIBCwj___________8BmAEB",
+    "raw_html_file": "https://serpapi.com/searches/so2doXu80oNLGRTWpj-Apxw8TZH_uVKdvlbrfP5mVLI/6b0c69fa37a2c6b8dae6f608.html",
+    "prettify_html_file": "https://serpapi.com/searches/so2doXu80oNLGRTWpj-Apxw8TZH_uVKdvlbrfP5mVLI/6b0c69fa37a2c6b8dae6f608.prettify",
+    "total_time_taken": 7.0
+  },
+  "search_parameters": {
+    "engine": "google_travel_explore",
+    "hl": "en",
+    "gl": "us",
+    "type": "1",
+    "departure_id": "CLT",
+    "arrival_area_id": "/m/0j0k",
+    "outbound_date": "2027-03-14",
+    "return_date": "2027-03-21",
+    "adults": 1,
+    "currency": "USD"
+  },
+  "destinations": [
+    {
+      "destination_id": "/m/06t2t",
+      "name": "Singapore",
+      "country": "Singapore",
+      "gps_coordinates": {
+        "latitude": 1.352083,
+        "longitude": 103.819836
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5MZANahGWGojOnBhNsGKwmysClHQwgfhNqCVKxOMNwqgR3t7v3xmS3kVs32P5XxZ68PLnueWvYdfjIUnC8sLri52eZC3ybK1qlZ-dKA",
+      "destination_airport": {
+        "code": "SIN"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1335,
+      "flight_duration": 1663,
+      "number_of_stops": 2,
+      "airline": "American and Etihad",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2dDJ0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06t2t&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/03h64",
+      "name": "Hong Kong",
+      "country": "Hong Kong",
+      "gps_coordinates": {
+        "latitude": 22.3193039,
+        "longitude": 114.1693611
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTd4giZUOnVkLOK19qE-hoKaexrOb1lLvZOn_lzXx6X39chZYcKOZIlG92b-8CwcwsYWc8P53FjOTPh8YHr2wbh_ORXoEs2OLBTPE3kzw",
+      "destination_airport": {
+        "code": "HKG"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1201,
+      "flight_duration": 1485,
+      "number_of_stops": 2,
+      "airline": "United",
+      "airline_code": "UA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAzaDY0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F03h64&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01f08r",
+      "name": "Dubai",
+      "country": "United Arab Emirates",
+      "gps_coordinates": {
+        "latitude": 25.2048493,
+        "longitude": 55.2707828
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8I-qzYsk8MfqbtG7XZriHCE-pfBAmDIEitgTNi6pkd4ydYfON7ave6PO0r4SphWZcLjoAZuDchjD45415sUjceoYWW2iZuva8SQ9Spg",
+      "destination_airport": {
+        "code": "DXB"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 924,
+      "flight_duration": 1143,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxZjA4cg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01f08r&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/07dfk",
+      "name": "Tokyo",
+      "country": "Japan",
+      "gps_coordinates": {
+        "latitude": 35.6764225,
+        "longitude": 139.650027
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiqAYuTkGrtxMazhSpAJve9ZzWSTvJ8xFHSX2ih6rQEoYgDOw0Aey3IBJh7-QF38k1xmhOiFoVXd8u5V1ip4G05Aprq0q6HulopWyM5A",
+      "destination_airport": {
+        "code": "HND"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1832,
+      "flight_duration": 2511,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3ZGZr",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F07dfk&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fn2g",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "gps_coordinates": {
+        "latitude": 13.7563309,
+        "longitude": 100.5017651
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPIoqStMvXXTYbUQSylJYyWjY5HYM1GX-AALOOPHhXdXZDY56SSslLQDDkdhOxRX31c8qW7XFzS5zSEG6PGhEhGzxEbzyUYrqVxP_mBg",
+      "destination_airport": {
+        "code": "BKK"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1121,
+      "flight_duration": 1659,
+      "number_of_stops": 2,
+      "airline": "Delta, Korean Air, ANA, and United",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbjJn",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fn2g&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04vmp",
+      "name": "Mumbai",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 18.9582347,
+        "longitude": 72.8319514
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRRckp8mseYnYQ7l8HELq1GoFqwH1zksN3R-F36DAYjcG5Vt5RRGV-jd25K06kaNDTLkxXdzk0QUW09L6kHJOKEQg3Txbhyf9_10ZiXg",
+      "destination_airport": {
+        "code": "BOM"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 973,
+      "flight_duration": 1120,
+      "number_of_stops": 1,
+      "airline": "Etihad and Akasa Air",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0dm1w",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04vmp&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fnff",
+      "name": "Hanoi",
+      "country": "Vietnam",
+      "gps_coordinates": {
+        "latitude": 21.0277644,
+        "longitude": 105.8341598
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTh-Ne26gTyuHsN2ZHc-hQy1CJQ2ipECMiZPX8oGOu9Gw2plYSgbGAHFY4M4Eqls6MLlm3xgJf4uKpU0FRcZaKySylwTv73Ej3oD5pwEQ",
+      "destination_airport": {
+        "code": "HAN"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1360,
+      "flight_duration": 2155,
+      "number_of_stops": 2,
+      "airline": "American, Cathay Pacific, and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbmZm",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fnff&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/016722",
+      "name": "Jaipur",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 26.9124336,
+        "longitude": 75.7872709
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHqyQ66crs-roykYQYxDmWP5W5OJrHQTXbb44A5zWulqxTZqTHGy2hBSBr8d_dU8AQ4qFU-hzSZNSDGh8MhIgg3DyUUeXB0f3QkYRhpw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxNjcyMg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F016722&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0dlv0",
+      "name": "New Delhi",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 28.6139298,
+        "longitude": 77.2088282
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl_0QJXM0LcbhkFClbfILfC8ZiSCyO5XZpO0iSG1vfJg82v_FHjLXKSHs4cuyhvv4qL9jHKtP8ejqB62ObqFIQDnc3TDNCBAKM57ywZQ",
+      "destination_airport": {
+        "code": "DEL"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1367,
+      "flight_duration": 1100,
+      "number_of_stops": 1,
+      "airline": "Etihad",
+      "airline_code": "EY",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkbHYw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0dlv0&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01hr58",
+      "name": "Chiang Mai",
+      "country": "Thailand",
+      "gps_coordinates": {
+        "latitude": 18.7883439,
+        "longitude": 98.9853008
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWkJDtb_3dOVc83TPKcKR6rRyKwp9M0n4vxVyFLuQ4ptiBf2FOEvVCTgmNI6dA6yLD85h9dhQ--u0VJsMWDGNwsAE013NEUxXHaHt00w",
+      "destination_airport": {
+        "code": "CNX"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1846,
+      "flight_duration": 1713,
+      "number_of_stops": 3,
+      "airline": "American, Etihad, Bangkok Airways, and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxaHI1OA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01hr58&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0hn4h",
+      "name": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "gps_coordinates": {
+        "latitude": 10.8230989,
+        "longitude": 106.6296638
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrJKZk1BiYhZ3mY3euABvLxDIBukBw5gmGkEhkLqxNVGRjU8fVETFnNMHQIvPummF_6pB1XJ3tWE5VN7coLGd63VogrXcGfgf569shwA",
+      "destination_airport": {
+        "code": "SGN"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1355,
+      "flight_duration": 2045,
+      "number_of_stops": 2,
+      "airline": "American, Delta, Korean Air, and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBobjRo",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0hn4h&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/049d1",
+      "name": "Federal Territory of Kuala Lumpur",
+      "country": "Malaysia",
+      "gps_coordinates": {
+        "latitude": 3.1319197,
+        "longitude": 101.6840589
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQIk1ExRSHJSg0CA3pM6ISxhFBQVZJ7iNmv02par-cAbKXlYKgy5PyTpGtQT33xTsdoO0dFIXrLwxWqlAmtUcQD7cziyQYbCZ55yo55Q",
+      "destination_airport": {
+        "code": "KUL"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1306,
+      "flight_duration": 1585,
+      "number_of_stops": 2,
+      "airline": "American and Cathay Pacific",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0OWQx",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F049d1&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01c1nm",
+      "name": "Goa",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 15.2993265,
+        "longitude": 74.123996
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO_bUFJ2hIpNKQP021IDGX5_9DjDgvZKtkIrDVxwM0u4I5OAp1Iax4_EW6hoaO9NUW0KWgILohWKKZLG9XzbzfZkpeonIKw3VgPDT5tQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxYzFubQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01c1nm&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01914",
+      "name": "Beijing",
+      "country": "China",
+      "gps_coordinates": {
+        "latitude": 39.904211,
+        "longitude": 116.407395
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6R3TE9LrMLUM8It2c4f4zpNHzm3U-Peq5u7VO4V6QKrFk0vcJi5BJqLmmSuBNCoOTLy0XsoAmhFwqm2sUijEusLJoXjMkTWCWUiNOcw",
+      "destination_airport": {
+        "code": "PEK"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1456,
+      "flight_duration": 1545,
+      "number_of_stops": 2,
+      "airline": "American, Air Canada, and Cathay Pacific",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxOTE0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01914&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0hsqf",
+      "name": "Seoul",
+      "country": "South Korea",
+      "gps_coordinates": {
+        "latitude": 37.550263,
+        "longitude": 126.9970831
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGy4LggtmRKCw-VDM7sZj2JVAI9kZiAlSkcki4ZP7jzUeqZlOBfwDo0IH5E2Xksu0CgoBvjpPlWiH4g5dXne5aQ5Iy4S01_z3bJg47cQ",
+      "destination_airport": {
+        "code": "ICN"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1263,
+      "flight_duration": 1100,
+      "number_of_stops": 1,
+      "airline": "Delta",
+      "airline_code": "DL",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoc3Fm",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0hsqf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/06wjf",
+      "name": "Shanghai",
+      "country": "China",
+      "gps_coordinates": {
+        "latitude": 31.230416,
+        "longitude": 121.473701
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTujsAS0i3-zbeimLQQ8RJnTX80xFZm7VnTsswhTD6W1aHQZWxzA7pNb0BMAVpelCNQq3SEx1592gylHw",
+      "destination_airport": {
+        "code": "SHA"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1418,
+      "flight_duration": 2230,
+      "number_of_stops": 2,
+      "airline": "American and Cathay Pacific",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2d2pm",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06wjf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0dqyw",
+      "name": "Osaka",
+      "country": "Japan",
+      "gps_coordinates": {
+        "latitude": 34.6952474,
+        "longitude": 135.5012079
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4taqtiRvr48l49Sh_f8rfRxj-enava5SmEA0s6U_pWeh7BW8eHOvOFczJy-B5oH6n3Wu-KNzT4A-NY_SzrseToTfHLKVhkr-mWGLWIA",
+      "destination_airport": {
+        "code": "KIX"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1872,
+      "flight_duration": 1985,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkcXl3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0dqyw&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0f_r1_",
+      "name": "Phuket",
+      "country": "Thailand",
+      "gps_coordinates": {
+        "latitude": 7.8804479,
+        "longitude": 98.3922504
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiBNj9z2Tf0lnw1uff6ooYy7liuVrHON7xT0xwWMJJWj3t4puxffP6RFtMin9PMz2RmGh6hiBIzk-1EGPwdS0BTJqDV9Dc_nMu3U5NQA",
+      "destination_airport": {
+        "code": "HKT"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1192,
+      "flight_duration": 1730,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBmX3IxXw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0f_r1_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/09c17",
+      "name": "Bengaluru",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 12.9628957,
+        "longitude": 77.57754
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRnVQMArN8G30p02VM6n18fD9LS-EXlKYRbJfv6CPLwRZ9C2wXHGXWsl6OOG5ubeHraoTiiKbSaBZnb2O3B02YbhgEtC8m9xRxgPwGfQ",
+      "destination_airport": {
+        "code": "BLR"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1153,
+      "flight_duration": 1378,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5YzE3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F09c17&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0gxj",
+      "name": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "gps_coordinates": {
+        "latitude": 24.453884,
+        "longitude": 54.3773438
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwBpYbpnuaEurTOeQbgYJzxk3uOAjB7bRvnTetkMlsdPqKciAFtLJswZmMHWpVhkLeEbJZCCZwoXaQ5D4aSc9sT4I-yBQBrT3r5vSWtA",
+      "destination_airport": {
+        "code": "AUH"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1256,
+      "flight_duration": 1134,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzBneGo",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0gxj&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01j922",
+      "name": "Varanasi",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 25.3176452,
+        "longitude": 82.9739144
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRg1OmvYJVmJRkkH48WQY4LvYje4OuiXjLle-GS5PpRg-nonn9JC3CvB7HFko6WDkJnbxLL2s8j9VJf3XEWtJjx9xwADzwK_XzESUnUsA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxajkyMg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01j922&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0b_kfy",
+      "name": "Udaipur",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 24.585445,
+        "longitude": 73.712479
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDElWaJCFOU4Y_U3X_1eUQsKG7FBPTiC6ZjgywBhr-NVfC9MscjNzDtVWHXcZxqrvrg6doXFJ3HtKk7f7vlZEBRljFcaKQrvdT1Lfn8Q",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBiX2tmeQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0b_kfy&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/033csv",
+      "name": "Ko Samui",
+      "country": "Thailand",
+      "gps_coordinates": {
+        "latitude": 9.5120168,
+        "longitude": 100.0135929
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5VBzIPEfByKaFwNzikHD-kPxvUCXDQnYSeSf5xfsIeLO82X1NYZAjeCuuPKR2bV5qteuV8eJwTlrqba9OPo7suR-eLdKQb1P0WeM74A",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzM2Nzdg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F033csv&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0c8tk",
+      "name": "Chennai",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 13.0843007,
+        "longitude": 80.2704622
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8jGx4Oe7gOIT3dSF0FgoYzjECbwXYCIq6g0sMhY30kkZu5ThtcjZeZrIwVErtNu0yP-R_6Fgzt1BlhFJgF4nE0Cxoy4q_LrB5mHM6_A",
+      "destination_airport": {
+        "code": "MAA"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1105,
+      "flight_duration": 1388,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjOHRr",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0c8tk&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01zxx9",
+      "name": "Agra",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 27.1766701,
+        "longitude": 78.0080745
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQI0YQv8yflL3rak3GIymC_IQPCnsI79bxC_lkZZonTDvjgQT1rNO7yJFilB65Gezf2VFQaf9yZ_h8HiA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxenh4OQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01zxx9&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0161c",
+      "name": "Bahrain",
+      "country": "Bahrain",
+      "gps_coordinates": {
+        "latitude": 26.0667,
+        "longitude": 50.5577
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSV-vcI5g_BSfRsSLESsjQeatxt7gtRek4JeffV42nrl5WMmzv4CM01xYgIecZb8062y259TXOBwtIRf3oxl-QQmui-tpQaPs-3yLaarQ",
+      "destination_airport": {
+        "code": "BAH"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1182,
+      "flight_duration": 1114,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxNjFj",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0161c&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0cvw9",
+      "name": "Kolkata",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 22.5743545,
+        "longitude": 88.3628734
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkqRm0hB0I1L_Wd8J2SnHNwKFZT4kXBUBpwALXSPcPiN3P3c_WpHKIiaKVq1Y3OxMKtVX086O0hVbNFgQnycWMKjv8QwffmoMgidSS2Q",
+      "destination_airport": {
+        "code": "CCU"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1203,
+      "flight_duration": 1353,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjdnc5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0cvw9&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0ftkx",
+      "name": "Taipei City",
+      "country": "Taiwan",
+      "gps_coordinates": {
+        "latitude": 25.0329636,
+        "longitude": 121.5654268
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXLhb-ghDjmkIYAVvdu4F0jxICbcNjvay2bPLvj8Hp1u_uQKcabDV_PEHWzUdFw6H1BPMdXV5ahY-NuEBcv5y050siHU3OyxbnIrgwfg",
+      "destination_airport": {
+        "code": "TPE"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1201,
+      "flight_duration": 1380,
+      "number_of_stops": 2,
+      "airline": "Delta",
+      "airline_code": "DL",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmdGt4",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0ftkx&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fl2s",
+      "name": "Kochi",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 9.9312328,
+        "longitude": 76.2673041
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPv3xu1wWA_PiElguRprW5LXIiyk1swUyWnl2QBNczqNvHpUCVW0j4KU7r7TduEUBjZLEgF1r2LndBwX3sPX83Xs2BTqGidMf9Wb4X7w",
+      "destination_airport": {
+        "code": "COK"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1169,
+      "flight_duration": 1130,
+      "number_of_stops": 1,
+      "airline": "Etihad",
+      "airline_code": "EY",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbDJz",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fl2s&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04cx5",
+      "name": "Kathmandu",
+      "country": "Nepal",
+      "gps_coordinates": {
+        "latitude": 27.7103145,
+        "longitude": 85.3221634
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT78awjGv8SH4zFojoNUasAJqCxFPYe5qPHDvKUhH54AJ48YS8N1M9idwAQkN9fOXSnaMT2Rb5XpFn5tN3eT-3_sfEtXzetNBogSwD10g",
+      "destination_airport": {
+        "code": "KTM"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1837,
+      "flight_duration": 1354,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0Y3g1",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04cx5&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01_hhp",
+      "name": "Antalya",
+      "country": "Türkiye",
+      "gps_coordinates": {
+        "latitude": 36.8968908,
+        "longitude": 30.7133233
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnI3Japv2PHXdSYu-aAyQBgPZI8vyodwhqjEYQfDyFgJ1fcW9lUPbUQwZftahWvgLuTbhH_3th__01xgpJsx4xTZK3iuK-AMCx-eye5A",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxX2hocA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01_hhp&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04thp",
+      "name": "Macao",
+      "country": "Macao",
+      "gps_coordinates": {
+        "latitude": 22.198745,
+        "longitude": 113.543873
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSqvJMa-Boc6alR19GIwxB5x8fz6SLMX4U07VIkUBrXrHUId6y7gaY5UM0NjSMQ8dxCMqaO-Vb6NcCcpDkTJWIL-bb7VqXfHxBqGdPBQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0dGhw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04thp&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0195pd",
+      "name": "Manila",
+      "country": "Philippines",
+      "gps_coordinates": {
+        "latitude": 14.5995133,
+        "longitude": 120.984234
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRr9zUtKyDotaE-xA4DBVzZeavqk4R9wcvHmPGhQaJYfJO42GbiiIxaklB54UPajj9Fb2NgEdnVKsjvVPiBUWLwL4ShNsl8GI51yhA3MQ",
+      "destination_airport": {
+        "code": "MNL"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1176,
+      "flight_duration": 1825,
+      "number_of_stops": 1,
+      "airline": "Etihad",
+      "airline_code": "EY",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxOTVwZA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0195pd&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/09c6w",
+      "name": "Hyderabad",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 17.406498,
+        "longitude": 78.4772439
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3lpOwI2CRkpJjacFXUmD9pyCXeZ-MP0UNVoSY-ZINyBSXwarclu3H5KLBmgmXLMvZ8CFEPC_CTn9MxVN2fSbIBcOTsu-WSQuxa1tkvQ",
+      "destination_airport": {
+        "code": "HYD"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1155,
+      "flight_duration": 1373,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5YzZ3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F09c6w&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/026yqf",
+      "name": "Da Nang",
+      "country": "Vietnam",
+      "gps_coordinates": {
+        "latitude": 16.0544563,
+        "longitude": 108.0717219
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY7AI9sBPAD8WaK_I7CMw80ft40TqnRp1EjFdp9GnRDSxju7-F8tl-8bCJnT0Wdb16UIVE-GplpFzGlWkWlV9HQ_ABPTCatv79wUf_ww",
+      "destination_airport": {
+        "code": "DAD"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1781,
+      "flight_duration": 1510,
+      "number_of_stops": 2,
+      "airline": "Delta and Korean Air",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyNnlxZg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F026yqf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0bm4j",
+      "name": "Tbilisi",
+      "country": "Georgia",
+      "gps_coordinates": {
+        "latitude": 41.6938026,
+        "longitude": 44.8015168
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5fMqjP2qanEDSBj7ueHPTc357jN4MkZi8HDb5v7Z68UryWJsGIiNUpcMtYHp7sVtxXxBEnbQbIY8fjCLuNTsJ3_SlxdrKQJEDau_BwA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBibTRq",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0bm4j&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/07qzv",
+      "name": "Tel Aviv-Yafo",
+      "country": "Israel",
+      "gps_coordinates": {
+        "latitude": 32.0852999,
+        "longitude": 34.7817676
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqI8bgo5ZgBB3l8Oa990L2J1eTctzKs7h5ucHCnZ4cvH3Ret7bigBcHw4vMsOnvJjlF0MuTDIX1KuYz7X-Q0ojwBgHvKz6fc0eNa-dZw",
+      "destination_airport": {
+        "code": "TLV"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 912,
+      "flight_duration": 938,
+      "number_of_stops": 3,
+      "airline": "Delta and KLM",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3cXp2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F07qzv&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/03wk0f",
+      "name": "Jodhpur",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 26.2389469,
+        "longitude": 73.0243094
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8rBuapOqnIZRswSHWgHMRjC4gzYc6DE1yL1Z1ztSjcpHalJq26yGPgeI_ULnxNPCfK3LMV0Pj6xjeJh5akRjEUMHFxuGqEEiOou58Nw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzd2swZg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F03wk0f&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/044rv",
+      "name": "Jakarta",
+      "country": "Indonesia",
+      "gps_coordinates": {
+        "latitude": -6.1944491,
+        "longitude": 106.8229198
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJSucLrLzTg0RgmsJLYCm805tZ4qnDr9GpjXaCvf3qkA880r4FXKpv2iJ94xXQB-TaZv5TtkjsZcWiDM7Y7SP6R8MVJ70cYFgZHOGlqA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0NHJ2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F044rv&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0ggdlz",
+      "name": "Krong Siem Reap",
+      "country": "Cambodia",
+      "gps_coordinates": {
+        "latitude": 13.3632533,
+        "longitude": 103.856403
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQtac5R3-JjJdZodiZLXzhFqo3Dl8QvYfQCtVNfXdgXp32v_CX7SHwlgW-mR2Qf0RnY99KYp-wpBNqAdpQKJ95qQd1N_bmNev3YUEaPA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBnZ2Rseg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0ggdlz&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0dlwj",
+      "name": "Phnom Penh",
+      "country": "Cambodia",
+      "gps_coordinates": {
+        "latitude": 11.5563738,
+        "longitude": 104.9282099
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfYL8QRXg7XhRpwoSt6Q4V3G3WGxb7UOCveZJ_ei3wUqHg_JolKpXwQVqERRgpk0ah7UV9QMy_RC9xWFno6J3NmNIpunWFimjSx8aCSw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkbHdq",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0dlwj&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0g3cw",
+      "name": "Hiroshima",
+      "country": "Japan",
+      "gps_coordinates": {
+        "latitude": 34.3852894,
+        "longitude": 132.4553055
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAQzrXtZkpV6P7_zhNUcFDnPOgJ4oMgG3R-O3gUHg-VMd2F-fl3Q1_WQ7d6NT2U3dV939R0blcT9r4mHHnogGo2LNXU92danLfnBCnXw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBnM2N3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0g3cw&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01skxx",
+      "name": "Bodrum",
+      "country": "Türkiye",
+      "gps_coordinates": {
+        "latitude": 37.034407,
+        "longitude": 27.43054
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRIfJ3n1SoldTxCmPFLQZLBVYGDTDT_Jfc0_0J_kwX4WcfrjppgTYmUQjxtMe0Qrb7s8FPF-efBw4Yu7GQE9oSX1Zo1JkN2McGHVDFEA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxc2t4eA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01skxx&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/047kx_",
+      "name": "Jaisalmer",
+      "country": "India",
+      "gps_coordinates": {
+        "latitude": 26.9157487,
+        "longitude": 70.9083443
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwGjE7U7gYQdq-MtDlg-iTZQyMPhxevPF5HouWm4WCqZmZCMkDgTdJGjxlI66Il7sm1c11Pwi5HYrbKzjcTNvTK3Eyfdzgv2UbP5La5g",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0N2t4Xw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F047kx_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0f2yw",
+      "name": "Doha",
+      "country": "Qatar",
+      "gps_coordinates": {
+        "latitude": 25.2854473,
+        "longitude": 51.5310398
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi2mZpuevJKZrEWBhkwQMeNVNC9Lq_ca7tlaXRfviDdjge7FtzsEVkI7Duv3-_AsoOVNbfzVtgf0aZVDrEhAAbywRJWx5okHnw7dXnVQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmMnl3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0f2yw&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/044cjv",
+      "name": "Nha Trang",
+      "country": "Vietnam",
+      "gps_coordinates": {
+        "latitude": 12.2409935,
+        "longitude": 109.1963968
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFvmn1Q4sS2EuP7jYNvEy54uGqi1Cg5qAfXTLFBBALzoHnrlPsnMI3uQ3ZU6c90E818BtkSCThCqev2q8lalHQqx5wvZFi8T55UCVlMg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0NGNqdg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F044cjv&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0266kj",
+      "name": "Sharm El-Sheikh",
+      "country": "Egypt",
+      "gps_coordinates": {
+        "latitude": 27.9654198,
+        "longitude": 34.3617769
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGYya3ZlQ5IyzzjTv51YXczpjWQ6-vha8Yud6vBtOBKPg4ukmGMNzGUZfu8oGvNtu_op8tJC4gC_78cDL07vgFW8vUILrq4yQIm8pLGw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyNjZrag",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0266kj&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01cxqb",
+      "name": "Luang Prabang",
+      "country": "Laos",
+      "gps_coordinates": {
+        "latitude": 19.883285,
+        "longitude": 102.1387166
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5J2TnqMV_JPcQsC80kCoY9dqtzFdLTdJ3TS6lMkOtK8KMZm2IG0N3xWPw9vS5f2DCygy4Dm9imHnw9qtPRoTst2W8xM73wuxVC40QiA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxY3hxYg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01cxqb&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0gp5l6",
+      "name": "Sapporo",
+      "country": "Japan",
+      "gps_coordinates": {
+        "latitude": 43.0617713,
+        "longitude": 141.3544506
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQp3yJUbRpe25KfZ-EvgHrFo4fNQ4wRzQUPL0LZAom6N-toe5v472N8Jd0ugt8rYwCZWmPRZDZvEmruTHQdDujyPqVHz4d68sbB-qg6Ig",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBncDVsNg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0gp5l6&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0c7zf",
+      "name": "Amman",
+      "country": "Jordan",
+      "gps_coordinates": {
+        "latitude": 31.9543786,
+        "longitude": 35.9105776
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcX6IKT_8JARE-bZtsQBeeIGBrzEPLQvvyRj98hH_l_elbEcWh6so5FhY5rRn3uvgJv3KL988B9cw20-4AfgovJNMPBEsrfuzDRJZlZw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjN3pm",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0c7zf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0dlm_",
+      "name": "Riyadh",
+      "country": "Saudi Arabia",
+      "gps_coordinates": {
+        "latitude": 24.7135517,
+        "longitude": 46.6752957
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2j4_puWeLl0QI9zhAtSANN8GWHyYuh5i_J6QKm3cqSRx_Owo7FFpIc65f762Kt-xlm1G7X5H1E5q_Jt-NWW4PeSuNqHnUTa2jYAOEmQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkbG1f",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0dlm_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01gf5",
+      "name": "Baku",
+      "country": "Azerbaijan",
+      "gps_coordinates": {
+        "latitude": 40.4092617,
+        "longitude": 49.8670924
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBrtd_3GZcdhJy_9GSUZni7zFkxnjwxaoLq9OzUcHV_dccFVP3B9nfFtKf0BEqcg1jruM2czq4TXw5aMl_dLMP1lNMzSD-psXHq9YWSw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxZ2Y1",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01gf5&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/02s2xy",
+      "name": "İzmir",
+      "country": "Türkiye",
+      "gps_coordinates": {
+        "latitude": 38.423734,
+        "longitude": 27.142826
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFU9c_2bgNiWG2TEuC3fj7nfsVCyEuRajncitsjfBbKTxOWJ752pp8On3E_XcZA9ORSGevp3LFwbnRFAIHORRbd91QaBUUD-Xk8WHwzg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyczJ4eQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02s2xy&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0151s1",
+      "name": "Almaty",
+      "country": "Kazakhstan",
+      "gps_coordinates": {
+        "latitude": 43.2379761,
+        "longitude": 76.8828618
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8iDoh59ddyzKl4KpDTbZMB5nZzWIzPoHXHEhF6j5LF-er9e4arKtTln2lYA-WuD2Z23ZsHkv3IaTY8X4k7_H0sz7pZENVvOOpEEYVqA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxNTFzMQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0151s1&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fsmy",
+      "name": "Tashkent",
+      "country": "Uzbekistan",
+      "gps_coordinates": {
+        "latitude": 41.2982211,
+        "longitude": 69.2385223
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQA8i7cAg_5GT78C0ciF1cM-ly6BiS_ojUVXMMr6drRYdStr40B90277pTgsMCGul1IEbR6ZDAc4atr4D6HN9laieRaaJeaT3hmLsKqBg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmc215",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fsmy&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0dl3g",
+      "name": "Samarkand",
+      "country": "Uzbekistan",
+      "gps_coordinates": {
+        "latitude": 39.6507963,
+        "longitude": 66.9653502
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuIk0_5fkQUMmNO2gqREdHQtiS5DKasou1pmK18DdpOi_pzl-uwah--FhE0-ZpwVjKqFSpErZw_5-sZ1QfYHTeDVqO52FH3D84ubCeGw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkbDNn",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0dl3g&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0dg6yx",
+      "name": "Yogyakarta",
+      "country": "Indonesia",
+      "gps_coordinates": {
+        "latitude": -7.8013672,
+        "longitude": 110.3647568
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEzAP53bYbbE-dLB9a4GxPKVPcUx4cdS-vLqAOt7qNEWyXe0lvv4vynMYNkGQ517NApU4dUEH0RfMDQpbkBRWHHGS4EPYQrMQjg25tvQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBkZzZ5eA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0dg6yx&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0889d",
+      "name": "Yerevan",
+      "country": "Armenia",
+      "gps_coordinates": {
+        "latitude": 40.1872023,
+        "longitude": 44.515209
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScMAviCBERc0zu47JMT6KudIQzJjeZqN7VKzNKEo8U1VR_rKw3G3W-0iYu6QXcdss_Aic-EdNSc0dq8KJQret-6LDBKFImLqEg5_YR1w",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA4ODlk",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0889d&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0lxlg",
+      "name": "Bukhara",
+      "country": "Uzbekistan",
+      "gps_coordinates": {
+        "latitude": 39.7682591,
+        "longitude": 64.4568648
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQI44t4ODy_rlRvf6N4YoRXkTNxu22XwrwwfRn7eOFZ9m4xshCz-1WAp7QbfJKgJzfqYEupBNW7290FuUSxzVPVY-DgMAZZifDK-FCEzg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBseGxn",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0lxlg&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0hqkg",
+      "name": "Ulaanbaatar",
+      "country": "Mongolia",
+      "gps_coordinates": {
+        "latitude": 47.9220509,
+        "longitude": 106.9155007
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQG0oMWF9H5cvBuRMc1phyW4DGIc3S1ZIRFEi4bS-9Ah2c3Co46HWv1_2zJ1tvvI65NTG8aEoXWTCclixETbnq0PNTGkXrnN9sz9iG0xg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBocWtn",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0hqkg&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02nbh1",
+      "name": "Denpasar",
+      "country": "Indonesia",
+      "gps_coordinates": {
+        "latitude": -8.6559348,
+        "longitude": 115.2168231
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJD6CZvojaijuzI0KliAKraft5vbOkUX5TNzj-wQdmptm7sc-VsxRWI8JdYesRQtPDueNXbzy-y9qlAFsLUKFi9zd9yu4zMzpcIdq6Lg",
+      "destination_airport": {
+        "code": "DPS"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1374,
+      "flight_duration": 1925,
+      "number_of_stops": 1,
+      "airline": "Etihad",
+      "airline_code": "EY",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAybmJoMQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02nbh1&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01g9_",
+      "name": "Bishkek",
+      "country": "Kyrgyzstan",
+      "gps_coordinates": {
+        "latitude": 42.8746212,
+        "longitude": 74.5697617
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH69NiRIGDfBRayLxf8I8oRb67Or1DRXrJwOC36gz5Hknh7i3be-c1NWW33TvP8Xo4Mu7rdT6080Crkaa69SwZx3G-lqMeS8cj5MwHfw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxZzlf",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01g9_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0123gq",
+      "name": "Harbin",
+      "country": "China",
+      "gps_coordinates": {
+        "latitude": 45.7567307,
+        "longitude": 126.6424173
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_MvPBNPJRk-TEMtrt8B_sIPMp92xYO42dahjcu0DxdK4F66B0rsb64v3pXLOHINO5t9aBZpbKBmHOyvLO3vOdgKa6uK86bxFgkbX2Rw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxMjNncQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0123gq&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/057j24",
+      "name": "Salalah",
+      "country": "Oman",
+      "gps_coordinates": {
+        "latitude": 17.0193843,
+        "longitude": 54.1107505
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcS1XKeRHH-Fhgmcs1Hxh9B9kFfpcuONnz2RPqv2CITh2ZZbSkbw3NZbVY0nWJRhotxCXCPMqcBzGF51QiihO4YulJZsT7u1QOjkaaHlfw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA1N2oyNA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F057j24&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01f4xd",
+      "name": "Surabaya",
+      "country": "Indonesia",
+      "gps_coordinates": {
+        "latitude": -7.2574719,
+        "longitude": 112.7520883
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4aKYbdSozsDn97AgrkgOqBZ38bdWE6rRspZ3VBcFVEOT_EfLsmzbSrFquJz3MzBFBznFx8mhO1WmGysYmppbUoSPkYSP3mX9y6JvepQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxZjR4ZA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01f4xd&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01zll8",
+      "name": "Bandung",
+      "country": "Indonesia",
+      "gps_coordinates": {
+        "latitude": -6.9174639,
+        "longitude": 107.6191228
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfhT2nHZEdM3LwwFT-6h4eBFYFMTBNv54qRoucDh1ntjCl1jj8c7vmK6kLSSeddm3zp_036OkLWiQY-Tez3-PkyJ0lrN4S01N_8HrsDw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxemxsOA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01zll8&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01l3s0",
+      "name": "Qingdao",
+      "country": "China",
+      "gps_coordinates": {
+        "latitude": 36.0662299,
+        "longitude": 120.38299
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwQWnzY2vDBh5CDCZtd0y0u9cqhDIKK9Kh44mffTIAPBw-37QGNGenQ10UopF-dmOv2UKTK7UCPncN3v5JM4jfYsDkwrSceYeB4VVorA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxbDNzMA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01l3s0&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0hkpn",
+      "name": "Yekaterinburg",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 56.8430993,
+        "longitude": 60.6454086
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiYHBvQm115OU9l8EnGIS4dG7QfYNWj9A07OxtmFMMAg-89DgagmLt57tBmmcVp-4DgH08084peB2ipjfGL2zHNrYMIwiYKnvEcBWKcg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoa3Bu",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0hkpn&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01l3k6",
+      "name": "Dalian",
+      "country": "China",
+      "gps_coordinates": {
+        "latitude": 38.9139899,
+        "longitude": 121.6147
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtmvzUemdwLsGaKHfGL4naALkooN8kY0qFAa2d1ffyLNMKuQwsDRxOtMwcrZvx1CIdag5dX-balTWysOkvVUeJKjsBopYgf8tAvyvlrw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxbDNrNg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01l3k6&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01c8t6",
+      "name": "Ürümqi",
+      "country": "China",
+      "gps_coordinates": {
+        "latitude": 43.8266299,
+        "longitude": 87.61688
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG7GdzgUFPXs__gKaBVRzQaJyESgnuqLvTQ2PKS1DtS6k70TghaCiYlvLODQcqYelNGewNj-hgj_pjCSM7n1Df_nnW-VeC8V0We0h8MQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxYzh0Ng",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01c8t6&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fp2v",
+      "name": "Irkutsk",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 52.2854834,
+        "longitude": 104.2890222
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2vPs95CrNtwXMzrAy1qg8WBlPLjN9ElhzkmboRZsEe2A3DLZkR3KoRDrOK6GpmTfNpTeyVIuxjns2iD2ujIKgI-BmkBZjSr7NFOf4NA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmcDJ2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fp2v&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01d1hw",
+      "name": "Dunhuang",
+      "country": "China",
+      "gps_coordinates": {
+        "latitude": 40.1421899,
+        "longitude": 94.66197
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcThJg9o0jjo_-CB9AIb72wD-kE_joSmHL8a9mCD09DuVRf8B32lMkO2hGB4CBbhLbbB9sz8R9BhhNWTIjAP4MtrgNQpIwPL2bxfNwsDSw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxZDFodw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01d1hw&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0gzyb",
+      "name": "Novosibirsk",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 54.9832693,
+        "longitude": 82.8963831
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQLtf-O9UyOKBvjmP5I_FYLbU7Gh3wOSrkrbblYVSRVA7M8Dhb-CC7p5OAb10LtVvD_5rHdT1PgsPxNL3I-U4XUzuUEe68GVbHYHEemOg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBnenli",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0gzyb&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04gv5c",
+      "name": "Padang",
+      "country": "Indonesia",
+      "gps_coordinates": {
+        "latitude": -0.948041,
+        "longitude": 100.3630901
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDKL2EVQYGn6jKkf-kN_Rdm--pZIl3mnnwYSPeO8URaMSrnPVDbZRZO1nonj0WI2Z5L8nyBj7Jy5i5ERwaG24pySvVcU1OAwT7x1Wu2A",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0Z3Y1Yw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04gv5c&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01wfgy",
+      "name": "Kushiro",
+      "country": "Japan",
+      "gps_coordinates": {
+        "latitude": 42.9849413,
+        "longitude": 144.381804
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9nZ3Zmo_n8onR2drTrF0wMA17dwvNCaKhUQFpE619qKTC2jiqSEuSaStEVIR926gQRX3DGxfT1P4dW5oNbX6n4EO9KvgesT4vIZLC5g",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxd2ZneQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01wfgy&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0gxgf",
+      "name": "Omsk",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 54.9913545,
+        "longitude": 73.3645204
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrOzqcy-OvNINMDbQXnw3fCeZMeeVACtrBTaOAArl8FUXfnp-NyRnzBJNIuGP5ySm7nFCBog9hvW6rfJJwoJwgKSDYRNliwY1NDpF1zw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBneGdm",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0gxgf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02kstz",
+      "name": "Kota Ambon",
+      "country": "Indonesia",
+      "gps_coordinates": {
+        "latitude": -3.6386665,
+        "longitude": 128.1688559
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTM4UKt2IK-i9KOFRBuAw-LO8FhLb50dp5Qse05UkQzinQzB-kxU_zME16i3G5R2OHXkCWTeZOTs94oD_MGaDhOPg-5Tjmg7dsm3ufzyUA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAya3N0eg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02kstz&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fwcf",
+      "name": "Yakutsk",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 62.0396912,
+        "longitude": 129.7422193
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQH_sRIPo1qv29not8adxICpbsNju13hAjEtSTERqa8ixzAXiBZhiiPztdneg4zQ2MBY7dY9sHvFkpMwNNTh7EmTQADTzZP_jrzd90JQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmd2Nm",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fwcf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0659tm",
+      "name": "Jazan",
+      "country": "Saudi Arabia",
+      "gps_coordinates": {
+        "latitude": 16.8893586,
+        "longitude": 42.5705674
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRc3HRNOlQr6s9ZnVITtH5JI8D4jDS8htk2g1-EF3Ahi-vFj6mRtMvGYLqXo7NpuqVTAcJ1Ine9geObuLPmAOyRnvUyMRViWGnzxt-4zdw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA2NTl0bQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0659tm&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01kg39",
+      "name": "Chelyabinsk",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 55.1644419,
+        "longitude": 61.4368431
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKnJTZ1RtivONbBYPGfTF8UjCLQcJprsns73gqk08cBflFsYc2ChT-bKKGn2F21et-4oDXOGFWULve3uVx2KXdK0udVsMUWj6-jGkjAA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxa2czOQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01kg39&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0766pq",
+      "name": "Fuvahmulah",
+      "country": "Maldives",
+      "gps_coordinates": {
+        "latitude": -0.2983944,
+        "longitude": 73.4268608
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcR2rCJfv-TfNikoMD4Di1iXmppEFu6pKx-_rwt3G893ynejF-hxrqIGYZEgRGs1wQmOp65-2Vz1QWRAMka-1rt6OFcepewxsIzzLhxqNfw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA3NjZwcQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0766pq&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02f3_s",
+      "name": "Tyumen",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 57.1553394,
+        "longitude": 65.5618636
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-q6w-SCCwbfFN5KpgMn56_aPjF8zGHDaQbghGW57ktfpQF8Nt5kBimzacL2LH2tuyEZZp-aY94YwNrPXocPkDjQ7rfNwvz-3l5TVnAQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyZjNfcw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02f3_s&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fwkz",
+      "name": "Petropavlovsk-Kamchatskiy",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 53.0583997,
+        "longitude": 158.6320734
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrTb37itrHk8b_3WetaHc8rNT7MWrFEvQq7kN2Mxl_wlSe0wsFgrZ6fz3Kp58SRaDMwdGrAxEiX8uvOuuU_dViG6KNSSakb4iLX1SZEQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmd2t6",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fwkz&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0659tz",
+      "name": "Najran",
+      "country": "Saudi Arabia",
+      "gps_coordinates": {
+        "latitude": 17.5656036,
+        "longitude": 44.2289441
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQveB9I3kVJTTPR1frvd-Dl7V9DtupOgNv3lEYVLvGPtDneprXqsTwvgcQwu6XE8aoGKSJVdry8ntyYu5IPjclgd-7kLBejYQpFJecBRQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA2NTl0eg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0659tz&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0h3ry",
+      "name": "Tomsk",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 56.4884295,
+        "longitude": 84.9480469
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0xDrgTJsFrqwjc1zSPoASHE7Dq_x9UQPGkwpGWY0v_3TOnQyugLpkJLqQ43m85voNKdw4WT42KxhoHk7yXSAufUYkh-KsL9kA62vrFg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoM3J5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0h3ry&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/029bfb",
+      "name": "Jayapura",
+      "country": "Indonesia",
+      "gps_coordinates": {
+        "latitude": -2.5916025,
+        "longitude": 140.6689995
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRSMhxID5qqA55RLKfSIbqUSV41dXw6uMbsk6bzafGGLBF14gv1PdwXBOFMpVFEaFkChBOdSeg5ek7gAOiAGiz3f48J1d-Herpj-OckCQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyOWJmYg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F029bfb&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0g0xq5",
+      "name": "Sorong",
+      "country": "Indonesia",
+      "gps_coordinates": {
+        "latitude": -0.8761629,
+        "longitude": 131.255828
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRdp_pDHj51DIsHcirGIZO6u2AFnEh7sMfkhyBbbJBI_3yIv1o-GQDHp8rGx2CQuBGYXpjq7jaFooR8Y6sVJ-1jIXpcf0UyyLEhlSv5OXA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBnMHhxNQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0g0xq5&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fxsv",
+      "name": "Magadan",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 59.5594397,
+        "longitude": 150.8127537
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQtuEYH9455zupJrpRrpdLw6fSBIfG98HbJqgkXdt9wgV8b45IBiS2EW2UOXqUja_lmaOl4gbm49S-dm7LBOI_ixz9MOh5oFixRpZ8VlwQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmeHN2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fxsv&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04vkzz",
+      "name": "Gan",
+      "country": "Maldives",
+      "gps_coordinates": {
+        "latitude": -0.695953,
+        "longitude": 73.1556125
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlehLxp4EERLEK68cyx_IeHMOqTAQaj9MGPfMBVRfhvzLzPNqVVU3yL26kbIrMXY412K6WehyRlS8lFdphfmaUhef6W0jUv6unmupsXg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0dmt6eg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04vkzz&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/05s1dz",
+      "name": "Nakashibetsu",
+      "country": "Japan",
+      "gps_coordinates": {
+        "latitude": 43.5552107,
+        "longitude": 144.9715637
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQbVt6Dj7g9N-ftFpkDblq5bqJA3cTO9Snq4vkgRtzj8Ngt8LGiMCGLndQSI0A2UhQgD_0-2jo7fqSxEBzoYJMhryhEpQWwqYg3v6dScg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA1czFkeg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F05s1dz&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fwnk",
+      "name": "Bratsk",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 56.2928363,
+        "longitude": 101.7121217
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTD4xFd_cwqIRgPXYvsmn4p9osJeeiPQ42Gs0tYI0Q_E_6fPbmwuF02021As8Yjrg2cOrH1ipPaA1mMLKQssx9ykdv8n-hPQWFPle5FTg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmd25r",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fwnk&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0b65n_",
+      "name": "Neryungri",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 56.6575311,
+        "longitude": 124.711
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTPnMeAbei2-a7qFhOTxbJX0o22ajZ-o8AWeLeKu-I0rWVfqhEG0RjZp24q9EMeCi0ylBLinhKhw8MwD6iSfr1ZBEAEF44hhvelgRRBBM8",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBiNjVuXw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0b65n_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/08wxtr",
+      "name": "Ust-Kut",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 56.7910394,
+        "longitude": 105.7768683
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRB1aVvjmR_g4uisDb87ur6bTZzsZSlGupOJWfpOCWxQR1-oAOga8CShieuVEzFstepD8Cajv1KrDuJ0pmrDbp9ADlOmpRwt0fA_puBF2c",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4d3h0cg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F08wxtr&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/04wj37",
+      "name": "Sharorah",
+      "country": "Saudi Arabia",
+      "gps_coordinates": {
+        "latitude": 17.4850321,
+        "longitude": 47.1167237
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRgO59D8pMFxSP28KN5Tchj35-qffQUBYkQUVauGQRZflr57aAu4pK2cIkz1oG6IG3DnqHwa8xcueiEKc6Om4n56oDS4-CJ4998_BgDiw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0d2ozNw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04wj37&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0g57dl_",
+      "name": "Ternate",
+      "country": "Indonesia",
+      "gps_coordinates": {
+        "latitude": 0.7710308,
+        "longitude": 127.3695176
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQ3qKzfZLO1UhHj8IDAyMxixzmKzLSL7d9kr_8Q6LQGuyjalQd3jNktKnsiFcPRyRA77UQBh0IF9x5LXhsTtXUS3OJuXJ2fRXakgrbhFA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBECoOCAMSCi9tLzBnNTdkbF8",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0g57dl_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/048mcc",
+      "name": "Vitim",
+      "country": "Russia",
+      "gps_coordinates": {
+        "latitude": 59.432083,
+        "longitude": 112.539253
+      },
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0OG1jYw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F048mcc&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    }
+  ]
+}

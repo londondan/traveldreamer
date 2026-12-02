@@ -1,0 +1,30 @@
+{
+  "search_metadata": {
+    "id": "6b0c69c032a8e38679b1b7db",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/vnBm5A9czwDTV2fqpQWaXVZVUMexbstKU-C-OIC7pKM/6b0c69c032a8e38679b1b7db.json",
+    "markdown_endpoint": "https://serpapi.com/searches/vnBm5A9czwDTV2fqpQWaXVZVUMexbstKU-C-OIC7pKM/6b0c69c032a8e38679b1b7db.md",
+    "created_at": "2026-11-29 18:06:56 UTC",
+    "processed_at": "2026-11-29 18:06:56 UTC",
+    "google_travel_explore_url": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAKCAQQIAhACmAEB",
+    "raw_html_file": "https://serpapi.com/searches/vnBm5A9czwDTV2fqpQWaXVZVUMexbstKU-C-OIC7pKM/6b0c69c032a8e38679b1b7db.html",
+    "prettify_html_file": "https://serpapi.com/searches/vnBm5A9czwDTV2fqpQWaXVZVUMexbstKU-C-OIC7pKM/6b0c69c032a8e38679b1b7db.prettify",
+    "total_time_taken": 6.25
+  },
+  "search_parameters": {
+    "engine": "google_travel_explore",
+    "hl": "en",
+    "gl": "us",
+    "type": "1",
+    "departure_id": "CLT",
+    "month": "3",
+    "travel_duration": 2,
+    "adults": 1,
+    "stops": 2,
+    "currency": "USD"
+  },
+  "search_information": {
+    "organic_results_state": "Fully empty"
+  },
+  "error": "Empty results for departure_id: \"CLT\"."
+}

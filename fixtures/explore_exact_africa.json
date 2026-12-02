@@ -1,0 +1,1753 @@
+{
+  "search_metadata": {
+    "id": "6b0c6a0cc346edf8e3ac4e09",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ENK3u8FPb26JgLPQOIX1HmbL7LAtd7SIhdxET0w0sr0/6b0c6a0cc346edf8e3ac4e09.json",
+    "markdown_endpoint": "https://serpapi.com/searches/ENK3u8FPb26JgLPQOIX1HmbL7LAtd7SIhdxET0w0sr0/6b0c6a0cc346edf8e3ac4e09.md",
+    "created_at": "2026-11-29 18:08:12 UTC",
+    "processed_at": "2026-11-29 18:08:12 UTC",
+    "google_travel_explore_url": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxokEgoyMDI3LTAzLTE0agcIARIDQ0xUcg0IBBIJL20vMGRnM24xGiQSCjIwMjctMDMtMjFqDQgEEgkvbS8wZGczbjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAQ",
+    "raw_html_file": "https://serpapi.com/searches/ENK3u8FPb26JgLPQOIX1HmbL7LAtd7SIhdxET0w0sr0/6b0c6a0cc346edf8e3ac4e09.html",
+    "prettify_html_file": "https://serpapi.com/searches/ENK3u8FPb26JgLPQOIX1HmbL7LAtd7SIhdxET0w0sr0/6b0c6a0cc346edf8e3ac4e09.prettify",
+    "total_time_taken": 5.92
+  },
+  "search_parameters": {
+    "engine": "google_travel_explore",
+    "hl": "en",
+    "gl": "us",
+    "type": "1",
+    "departure_id": "CLT",
+    "arrival_area_id": "/m/0dg3n1",
+    "outbound_date": "2027-03-14",
+    "return_date": "2027-03-21",
+    "adults": 1,
+    "currency": "USD"
+  },
+  "destinations": [
+    {
+      "destination_id": "/m/01yj2",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "gps_coordinates": {
+        "latitude": -33.922087,
+        "longitude": 18.4231418
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRbjiPd4vC9kAh8eRPDaszdUlzAezKcsMUSDhfJGouMZfoTsmU_cZs8kpXgf7A33fLb4scFI1gSJDwt3YA8WbV81dSDHo7DSwrBluT7A",
+      "destination_airport": {
+        "code": "CPT"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1548,
+      "flight_duration": 2165,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxeWoy",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01yj2&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/g/112yfdt1m",
+      "name": "Mauritius Island",
+      "country": "Mauritius",
+      "gps_coordinates": {
+        "latitude": -20.3,
+        "longitude": 57.5833333
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRqt4OLi_ab4Y6NuKQptN12kaEMbwFwxOR-DQalhRI1hvjtdc8X8kMM-vxJhWWE0pncs9lsHr9n7g6s1PlRQYoSfidZTbvmhbrUEaSYdg",
+      "destination_airport": {
+        "code": "MRU"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1645,
+      "flight_duration": 1398,
+      "number_of_stops": 2,
+      "airline": "Delta and Kenya Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBEioQCAMSDC9nLzExMnlmZHQxbQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fg%2F112yfdt1m&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/054rw",
+      "name": "Marrakesh",
+      "country": "Morocco",
+      "gps_coordinates": {
+        "latitude": 31.6225224,
+        "longitude": -7.9898258
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4xPitBemrORgzU_JgBPaKv1fHZzcaismbck8VZbEXWDiU2vxwmp4SlYt4fw_Dz7dJi7R267RQqeU5es6bieTs-ovPidY1Wlr0p1eBoQ",
+      "destination_airport": {
+        "code": "RAK"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 936,
+      "flight_duration": 2040,
+      "number_of_stops": 2,
+      "airline": "American and Iberia",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1NHJ3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F054rw&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01nqb1",
+      "name": "Tenerife",
+      "country": "Spain",
+      "gps_coordinates": {
+        "latitude": 28.2915637,
+        "longitude": -16.6291304
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcAwpJWM3TZsD5ghrOo9iPn7BaeD0bpScseuCvUbHB3Xn9SHnAHLbMqpMkTywjr_H4sjNZDwMni-smyY7cadkXfi87yQiQAU32f08XOg",
+      "destination_airport": {
+        "code": "TFN"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 815,
+      "flight_duration": 770,
+      "number_of_stops": 1,
+      "airline": "American and Iberia",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxbnFiMQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01nqb1&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01w2v",
+      "name": "Cairo",
+      "country": "Egypt",
+      "gps_coordinates": {
+        "latitude": 30.0444196,
+        "longitude": 31.2357116
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQU3q3k80DuiXDVTsSnKfIzVRhwiAJTQV0sHsrMPVepmfNUOOy0pkY5Af2cxnS4vkWm1WXU6lK7zU6UMg82qBD1Poqbm-MI3CX5-6OsQw",
+      "destination_airport": {
+        "code": "CAI"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1195,
+      "flight_duration": 1155,
+      "number_of_stops": 1,
+      "airline": "Etihad",
+      "airline_code": "EY",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxdzJ2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01w2v&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04_z1",
+      "name": "Madeira",
+      "country": "Portugal",
+      "gps_coordinates": {
+        "latitude": 32.7607074,
+        "longitude": -16.9594723
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtDPgfnLMFTHGKtW187bEHbJPGnXRBFQQB4roD2doVwnG81gkb3_Ud9Sv2bzj5nnbTP42bOudRw0Tufs8LceqJW1amxCWzdat1hhQ0jA",
+      "destination_airport": {
+        "code": "FNC"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1249,
+      "flight_duration": 1001,
+      "number_of_stops": 2,
+      "airline": "Lufthansa, Tap Air Portugal, and United",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0X3ox",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04_z1&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0g284",
+      "name": "Johannesburg",
+      "country": "South Africa",
+      "gps_coordinates": {
+        "latitude": -26.205647,
+        "longitude": 28.0337185
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTep5ZfhrInqGFl0MxDzDwL4rIzW70vWlMV2hcNC8AEk2wntFXZRRUa3LjInGXAn8xcHLkZ52pm7OSPKw",
+      "destination_airport": {
+        "code": "JNB"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1373,
+      "flight_duration": 1418,
+      "number_of_stops": 2,
+      "airline": "Delta and Kenya Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBnMjg0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0g284&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01513b",
+      "name": "Mount Kilimanjaro",
+      "country": "Tanzania",
+      "gps_coordinates": {
+        "latitude": -3.0674247,
+        "longitude": 37.3556273
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7o5KdBfPwjPOH2LEqIx-ae9lqfkzZ4SaR2bFTDTAqRjEFo3NgTgTqyqVrhC8B_wweW37RfTQ4k6MVp_sl_Z61pokVNXRcaJELxfOG2w",
+      "destination_airport": {
+        "code": "JRO"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1327,
+      "flight_duration": 1805,
+      "number_of_stops": 3,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxNTEzYg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01513b&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01s8wm",
+      "name": "Lanzarote",
+      "country": "Spain",
+      "gps_coordinates": {
+        "latitude": 29.0468535,
+        "longitude": -13.5899733
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0Z1qcyLmGnQu6EHVG1EZrIu3PvTL5R3pjCiR-O-4XHsXNEYhaLHTq36VrAgE0vMRZizFHu6i1xZigutbVqjahjbJj2QNCv8vIcdWreA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxczh3bQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01s8wm&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/05d49",
+      "name": "Nairobi",
+      "country": "Kenya",
+      "gps_coordinates": {
+        "latitude": -1.2920659,
+        "longitude": 36.8219462
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs-uui_H1E3UqP_8TSUvMmN6uj0E180TvYbvzg_epGIBZrD8g-reauUitFMVGrgPVIXKQuIVVz1vqgJLNaqYO0-x_570NvavEI1Z8XpA",
+      "destination_airport": {
+        "code": "NBO"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1217,
+      "flight_duration": 1365,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1ZDQ5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F05d49&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01vcxq",
+      "name": "Fes",
+      "country": "Morocco",
+      "gps_coordinates": {
+        "latitude": 34.0181246,
+        "longitude": -5.0078451
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTsVPgq2ylmIKwiH06KlJycNgh5K52C71ZZchWfIXb8S7XC6sRsJZM4-yLMD6Y7mGc4KhhrEiUa1g_xBi3OmS_H63wd-RqwetIcAIDnQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxdmN4cQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01vcxq&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/022b_",
+      "name": "Casablanca",
+      "country": "Morocco",
+      "gps_coordinates": {
+        "latitude": 33.5731104,
+        "longitude": -7.5898434
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJnxw58FjQJSKO-kA2GPSC_ksr44WoY0oIMte6J8wJzIoGcsGRH59nMX_mSGm8RlRyi0M8C2j3O1l1SXN0p992XWjEUNscBPOjFr0PMA",
+      "destination_airport": {
+        "code": "CMN"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 988,
+      "flight_duration": 1185,
+      "number_of_stops": 2,
+      "airline": "Air Canada and Lufthansa",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAyMmJf",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F022b_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/031hm",
+      "name": "Fuerteventura",
+      "country": "Spain",
+      "gps_coordinates": {
+        "latitude": 28.3587436,
+        "longitude": -14.053676
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK2MKOlg2arqufEISEtDDtSvsidrCy6F5LNoBoXViwLHY2YD5CDGJLp1xU7x1Dvmj-GBCGPA8D5OImTSRJjVANI8ALZU9lh3Awbhm_8w",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAzMWht",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F031hm&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01tjvv",
+      "name": "Durban",
+      "country": "South Africa",
+      "gps_coordinates": {
+        "latitude": -29.8586804,
+        "longitude": 31.0218404
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRTE4jvD_75LLvy2N-iNak30U6I8gPf_1ElaH1nBExo-TH-y9_u5s9VH4HXzK2Y1A9JqKF9SCun7knU3QkxV1SgU3K3V8x7xElRG1RDA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxdGp2dg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01tjvv&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0180b5",
+      "name": "Luxor",
+      "country": "Egypt",
+      "gps_coordinates": {
+        "latitude": 25.6872431,
+        "longitude": 32.6396357
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvi_cxP9lmaKhBk8mUIl7WoLfHMrnU5SkxzVDfdTUKZrLende5ayFKmV3O5y9sqqxJA3rXIea7ybph0Y7K81FiU-AWc74fwJmWB1NUuA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxODBiNQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0180b5&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/023j7z",
+      "name": "Essaouira",
+      "country": "Morocco",
+      "gps_coordinates": {
+        "latitude": 31.5084926,
+        "longitude": -9.7595041
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRH12W10O8kUPLE55UIfq9Jp4SG2l_NIbHyUkHHSmdzxMTGpupn9F7hILCNBxJtIetUKZUCyKo6fFuQ_mKcXI8XKS6oYt_wWD9n3GPLUw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyM2o3eg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F023j7z&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0266kj",
+      "name": "Sharm El-Sheikh",
+      "country": "Egypt",
+      "gps_coordinates": {
+        "latitude": 27.9654198,
+        "longitude": 34.3617769
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGYya3ZlQ5IyzzjTv51YXczpjWQ6-vha8Yud6vBtOBKPg4ukmGMNzGUZfu8oGvNtu_op8tJC4gC_78cDL07vgFW8vUILrq4yQIm8pLGw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyNjZrag",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0266kj&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/05tsp7",
+      "name": "Victoria Falls",
+      "country": "Zimbabwe",
+      "gps_coordinates": {
+        "latitude": -17.9315803,
+        "longitude": 25.8301677
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGlaX57-abYwA8GglJkhEddx8BBNCnRSgjaEQps3LV_ULloIQwfF0Uwyv5JgOEeDSf3HG6KV58EJrMFSb7B6BozLXOUy0SxKVVkGb6uA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA1dHNwNw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F05tsp7&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02xbzj",
+      "name": "Hurghada",
+      "country": "Egypt",
+      "gps_coordinates": {
+        "latitude": 27.2578957,
+        "longitude": 33.8116067
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtR2jAfE_QInxEXNSXCmKVfMuRSSJn7ZxpToPIWHUgKSwB1eBEb60nvQebu9jMR0AbhbORysxAcZLTrMlZfJbockKaJ8oF2RV3IOBwGQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyeGJ6ag",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02xbzj&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fs44",
+      "name": "Rabat",
+      "country": "Morocco",
+      "gps_coordinates": {
+        "latitude": 34.0083637,
+        "longitude": -6.8538748
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkp_IXe2bA4PavN-n7AKjs1SY8fsYjApLGIstk5dYdcavZ3OqH0Tlw6CucKyw1P5M9mzjn0J38haNKdS13JtyRas-T11q6eMpj4ECx7g",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmczQ0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fs44&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01q9q7",
+      "name": "Tangier",
+      "country": "Morocco",
+      "gps_coordinates": {
+        "latitude": 35.7594651,
+        "longitude": -5.8339543
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrrewDJJS290iHkpzcqmliqjR8BTsebf7nf1EezjGGCdQXXn2_3Esmy3UaYcijePMjDhuT9ba2pxpweA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxcTlxNw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01q9q7&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0_38",
+      "name": "Aswan",
+      "country": "Egypt",
+      "gps_coordinates": {
+        "latitude": 24.088938,
+        "longitude": 32.8998293
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFygvkN-_M3ND0sYcT9Bq2J4DRv-FrU7wdDqTIhXQbfs-3Delz94tQupTN4q_PLuZhYyjajyBHCFRSBGS3R6HDZ-GLOxmdJMzchgci5w",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzBfMzg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0_38&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/g/11x9yrt6b",
+      "name": "Zanzibar",
+      "country": "Tanzania",
+      "gps_coordinates": {
+        "latitude": -6.165193,
+        "longitude": 39.1989144
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRB-H9_JAOqUz7_cnM3duJebdkQo49NvXuLcO_T0giEbE9ob7W2ur86hJaUxbjNXMB9j4foyLQ2CoZnx9MntGn24SR-89KS9GKytfNhEQ",
+      "destination_airport": {
+        "code": "ZNZ"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1616,
+      "flight_duration": 1810,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBEioQCAMSDC9nLzExeDl5cnQ2Yg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fg%2F11x9yrt6b&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01p19r",
+      "name": "Agadir",
+      "country": "Morocco",
+      "gps_coordinates": {
+        "latitude": 30.4280405,
+        "longitude": -9.5925444
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQCprPZBQ11NqMD7udS0DDcoqFxKb1QxXUCt3W-j3j7QiilL582O1fS710boYcFXEwbmiZZdg4m7du1BWBTwQuZ-8abjm9H4Jad64H3Q",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxcDE5cg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01p19r&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0lnfy",
+      "name": "Lagos",
+      "country": "Nigeria",
+      "gps_coordinates": {
+        "latitude": 6.6137395,
+        "longitude": 3.3552568
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRFzphtP1SLN85b_ZocGj13Ge7cxYfIaeFR8KGl54UJ77mD2UjMoMIN-kSkzXxjL3RojX35tMlgmjkknCFLPWRotYD2dV7TQim50Saog",
+      "destination_airport": {
+        "code": "LOS"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1398,
+      "flight_duration": 2081,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBsbmZ5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0lnfy&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0dttf",
+      "name": "Addis Ababa",
+      "country": "Ethiopia",
+      "gps_coordinates": {
+        "latitude": 9.0191936,
+        "longitude": 38.7524635
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCq3RxVrm2Vw7MlqfdUhvfN740c_ayPZUli-xgH_sP1ob7DmSOs2TYzq8jycc7doO6Q5uJJdjgXaVN0SRJr0Gcwy1JyPjTRSqLk6l7Ng",
+      "destination_airport": {
+        "code": "ADD"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1404,
+      "flight_duration": 1403,
+      "number_of_stops": 2,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkdHRm",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0dttf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02cdt",
+      "name": "Dar es Salaam",
+      "country": "Tanzania",
+      "gps_coordinates": {
+        "latitude": -6.8165054,
+        "longitude": 39.2894367
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW1ShlqpDmPCGwBNkjry_CBUSRuGNQUHo702hPhoopZY_8cyDsgZ_q37d6Hs4-dcn1TBzee9UjALdue-YZzpHb7MbtGinTYgj7bkb613c",
+      "destination_airport": {
+        "code": "DAR"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1537,
+      "flight_duration": 1993,
+      "number_of_stops": 3,
+      "airline": "American and Qatar Airways",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAyY2R0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02cdt&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/06f0y3",
+      "name": "Gqeberha",
+      "country": "South Africa",
+      "gps_coordinates": {
+        "latitude": -33.913693,
+        "longitude": 25.5826876
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuGSvK4lGJRVxx8g3VzjwWYvkizKDWJB5TGNwpD65pbpBKjeraStsXl0x2Cy-u7SLVUN2hjT6jUnPleE6f2iaBX2OGWKlLvl70R3MOyg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA2ZjB5Mw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06f0y3&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01cfd3",
+      "name": "Mombasa",
+      "country": "Kenya",
+      "gps_coordinates": {
+        "latitude": -4.0434771,
+        "longitude": 39.6682065
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRkD88pU7uuOVLkR_yEQcZ5qa52EbJeLOMRKwXzI7InG07QvO2UtZ4U3tVxF-XRiuAjmlZg4bZ1s3-5vybij3O7nnsnA1kujch5x89Bdw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxY2ZkMw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01cfd3&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fnyc",
+      "name": "Accra",
+      "country": "Ghana",
+      "gps_coordinates": {
+        "latitude": 5.5592846,
+        "longitude": -0.1974306
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoAMaqhJ44X2hUbxotRNyqbozlbvj-TxlcZ-3FF__ABbRRKzJJ5PuDuD-13Grj3kR2I_sgVi6M7wVhiCysv41w9rtsYBCAYWlW9Rthzg",
+      "destination_airport": {
+        "code": "ACC"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1620,
+      "flight_duration": 1305,
+      "number_of_stops": 2,
+      "airline": "Brussels Airlines and United",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbnlj",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fnyc&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/012b0q",
+      "name": "Giza",
+      "country": "Egypt",
+      "gps_coordinates": {
+        "latitude": 30.0130557,
+        "longitude": 31.2088526
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT9btirPPbBYKHZ0Ptz5T9T72Ezc3lvXFMkGWsXOAD-ZZquIiV0-iUDZZ2gKjwf_RE7xzUzjzExDy7nWB3viIXaL5kZC7Obgv8sTfNLg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxMmIwcQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F012b0q&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0ftn8",
+      "name": "Tunis",
+      "country": "Tunisia",
+      "gps_coordinates": {
+        "latitude": 36.8064948,
+        "longitude": 10.1815316
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRImzJCT5LUuRSBF73kd8g1-R-tVs2H8AvgSIWCOGRsew_4HNkfpGUX3Z62eaF_1xXUgHOJzozo-KZoZUst8FPfb8g6g842RTRZoQWsjQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmdG44",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0ftn8&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0ftq7",
+      "name": "Windhoek",
+      "country": "Namibia",
+      "gps_coordinates": {
+        "latitude": -22.5649344,
+        "longitude": 17.0842147
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZYar-mU1lVM5DQKQ8tdzAdMNb_KHNtGyVnvrZgr6lFHbOqT8bFPvzRjBbt1mrKwW6Bgk8vvu9ZU6yf4rWGMuiLx3sj7nH_R5e1Xm_qg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmdHE3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0ftq7&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/06j45z",
+      "name": "Mahé",
+      "country": "Seychelles",
+      "gps_coordinates": {
+        "latitude": -4.6826693,
+        "longitude": 55.480396
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZrEpPgVCQe6Kv8qns7-UeA4Qpqdl2uHTF3-PYdXnpfG5aihh_AJ6rLYTxJl6BREvEnONBSH05cAaRUeNdCPwgbw3tT7Rwltu-Y_my0g",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA2ajQ1eg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06j45z&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fnhf",
+      "name": "Kigali",
+      "country": "Rwanda",
+      "gps_coordinates": {
+        "latitude": -1.9440727,
+        "longitude": 30.0618851
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcqRT3IQwBlCknihbqEbZUMKHYcG4xBy6a59ThYf-ZT8vm8x6iVhgLQ8e2lPsO-EB6-noulAp_al2Lfhk5JG-xRdnEohymRwxTTPUrQA",
+      "destination_airport": {
+        "code": "KGL"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1180,
+      "flight_duration": 2880,
+      "number_of_stops": 3,
+      "airline": "Etihad and RwandAir",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbmhm",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fnhf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01_fpx",
+      "name": "Arusha",
+      "country": "Tanzania",
+      "gps_coordinates": {
+        "latitude": -3.3869254,
+        "longitude": 36.6829927
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6f9XHzDwfp5_gl1YY0qnjgLFR9ckoPrL56lwTiAutlm_70zV4MeGVc4uq2y6u6CpXdmuAYhrAeneXAevYspUcrQaWgJmKuthPNW7O0Q",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxX2ZweA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01_fpx&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0c1xm",
+      "name": "Dakar",
+      "country": "Senegal",
+      "gps_coordinates": {
+        "latitude": 14.716677,
+        "longitude": -17.4676861
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFEQGjVe-O3a5daZbt1O7EPSJtcNTLY8EzTQJv6LDLifRl8B1ctluagRrGeUbo44yMkMn6Y-MOVm6Em0TTq6yo94LFmBdTeUyaUBLOAQ",
+      "destination_airport": {
+        "code": "DSS"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1578,
+      "flight_duration": 1324,
+      "number_of_stops": 2,
+      "airline": "Air France and Delta",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjMXht",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0c1xm&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0rtv",
+      "name": "Algiers",
+      "country": "Algeria",
+      "gps_coordinates": {
+        "latitude": 36.753768,
+        "longitude": 3.0587561
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpMYjp9WAWQFoy_CuuLi28BtsRXjYYcczdXlB3RZ6tRkgl8pME_DnGVXjeptu9BbzpXTrKaFvVcyfsWnXxXStHyDeZ1AWC7C3DakF83g",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzBydHY",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0rtv&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02fvpt",
+      "name": "Ouarzazate",
+      "country": "Morocco",
+      "gps_coordinates": {
+        "latitude": 30.9335436,
+        "longitude": -6.937016
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXzrljEWNT6cE-BnSeJ6eTGukixx-9VgrxraBuAXGwnMtCiGaJdKFN12R7kDQaYwvXKYmGLLMR67fIgq6FazZr3oylV3i9wEIbytPzFQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyZnZwdA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02fvpt&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/07brdv",
+      "name": "Marsa Alam",
+      "country": "Egypt",
+      "gps_coordinates": {
+        "latitude": 25.0676256,
+        "longitude": 34.8789697
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1wHnUXfXOP1rYyVAvEDZqkq8H0GgkSWCgrWVR33ZwEShx_nXh-PrGrSGj1cKrujoxan-SSovlEQASZ4Phq0S5aRsnVjFMCW-AKBXLDg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA3YnJkdg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F07brdv&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/07psnc",
+      "name": "Praslin",
+      "country": "Seychelles",
+      "gps_coordinates": {
+        "latitude": -4.3325908,
+        "longitude": 55.7467259
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZq89I3_IJq_gnfodiBqkwqnlBJbh2tj7WIlYrboOkl5858eY350tAA3cI-s-lpcHsW3w9UQ7TuwErg9_4ddpgZpT1ruSm9zqCHYrVBw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA3cHNuYw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F07psnc&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fngf",
+      "name": "Harare",
+      "country": "Zimbabwe",
+      "gps_coordinates": {
+        "latitude": -17.8262928,
+        "longitude": 31.0503723
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRes3kRhcLP0YB6OdyvnoElcVZbH3y8-o4iu9AjIvwJ8levIm30qOpwWkW5msFZqpxCtoOvDH7hdWbBARkYzG5hGKRLH1xEdzbCxflIg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbmdm",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fngf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/027ktt",
+      "name": "Djerba",
+      "country": "Tunisia",
+      "gps_coordinates": {
+        "latitude": 33.8075978,
+        "longitude": 10.8451467
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHSZxy7yF04zaL3bzgnAEeKkLqdcrWkh_r8wOd3H5ETvnOmhzbasqu1Sq7NtSNiVbr8STcwL9LzlXidXyMl1NPdKvf_FmZoqh8EqEVzw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyN2t0dA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F027ktt&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/02ks0w",
+      "name": "Lalibela",
+      "country": "Ethiopia",
+      "gps_coordinates": {
+        "latitude": 12.0308987,
+        "longitude": 39.0476298
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQa5IxBEwpCvppjYYyo6EkvVnpXDZprOth1BXqwmtQeXtOCvXblqxNhHQSGrwGKn1OqlrZ0aEPBZKsIr_Vnx1wyj2_3Z7HOlYBtQESORg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAya3Mwdw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02ks0w&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fqby",
+      "name": "Maputo",
+      "country": "Mozambique",
+      "gps_coordinates": {
+        "latitude": -25.969248,
+        "longitude": 32.5731746
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvSQYG2feA3UjMJIMfbXFeDtT0-k6qhI6ZVBUkyU1jpaonb8BzUDGbXa3bGc_7FHTFe9whJ-oNmZeVnk7lXFCKKle9fp-_pA-Wwg3DqA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmcWJ5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fqby&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fm_1",
+      "name": "Antananarivo",
+      "country": "Madagascar",
+      "gps_coordinates": {
+        "latitude": -18.9184607,
+        "longitude": 47.5211293
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2HAkKUyEx9XyN2roIDj6445tDRJfcBZ15a-HqjQUMEjkE_3fNHYm4FoKBzTGmeaycuGs7AZqU4Bk_cTItYs-2YYAAd2ltB6j8lkEnsw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbV8x",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fm_1&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fnxw",
+      "name": "Abuja",
+      "country": "Nigeria",
+      "gps_coordinates": {
+        "latitude": 9.0562646,
+        "longitude": 7.4985259
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCinjkKLR3eeP2rXeXLL5FcXlA_c49MrsS1LGIEVXfq2_CK0Jwhu7alSdrUg9G-ys0krGiOOZA9vUv0CXQy_EiW5MB4elJRL6q6KHTrQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbnh3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fnxw&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04nsy",
+      "name": "Luanda",
+      "country": "Angola",
+      "gps_coordinates": {
+        "latitude": -8.8146556,
+        "longitude": 13.2301756
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKhrvCDTsNmAle2YKpkHVaCYsp9bEALXTgKjfX51ixJoKzmhO-sxCczBp3Og3gtvVeoCtEI6Gr_t6SYrJn7GUJeMzrWKodaFiN4gPJXw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0bnN5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04nsy&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fmyd",
+      "name": "Abidjan",
+      "country": "Côte d’Ivoire",
+      "gps_coordinates": {
+        "latitude": 5.3252258,
+        "longitude": -4.019603
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_V26e7IQ14liHGPIrxRPvdCy4GgGW2D634MzcbWmOm1_Rf-W8wzb-QrAMCcSp0CMlGy4qKTYM1QT3H1F84Qg-86sTfXuo6tdIf51PZA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbXlk",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fmyd&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/053403",
+      "name": "Sal",
+      "country": "Cape Verde",
+      "gps_coordinates": {
+        "latitude": 16.7266152,
+        "longitude": -22.9297109
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwBYcrmAWZSfSdCPBy3NqC_xIiUfdn8cQ5BZajVEkMAzNLCs85hoYbBfyVVX8g5vVqhbtRrIe2oKjjKGZ_7yMJWE00b94h3ZVjAyhctQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA1MzQwMw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F053403&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0j3vl",
+      "name": "Lusaka",
+      "country": "Zambia",
+      "gps_coordinates": {
+        "latitude": -15.4154677,
+        "longitude": 28.2773267
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgmbL7n1SSFAzZp3L7SLfuXO1YONbNG8ne21bsroDXgYZPc4Xj8A34s4yR044YLiolHrpCZtIenSj3bkx0SFhaLm7SoU4C42AuJpycEA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBqM3Zs",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0j3vl&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01rhbq",
+      "name": "Entebbe",
+      "country": "Uganda",
+      "gps_coordinates": {
+        "latitude": 0.062492,
+        "longitude": 32.4728181
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTxJ6HHBmEiMI4P0wUHqE77i86oICeSmiMyjEpl3uS9366SLmUA7bC5mD6Oxgj9nPZPkGMcT1OL3cbV23Z8oAobCaya2lUDdn-cHYRwmgU",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxcmhicQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01rhbq&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/06lf9g",
+      "name": "Nosy Be",
+      "country": "Madagascar",
+      "gps_coordinates": {
+        "latitude": -13.3150186,
+        "longitude": 48.2592606
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLyZdT4jG1GhdyFRHgpbViwLRuqgOXzTcHjSIDinBsviNltDB-ChgvYG0tw7XindZSZnjzPqLrq4ZJbH9SSYdbxxKth8SrrJc9SJ-t1A",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA2bGY5Zw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06lf9g&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/039ql7",
+      "name": "Porto Santo Island",
+      "country": "Portugal",
+      "gps_coordinates": {
+        "latitude": 33.0759749,
+        "longitude": -16.3346061
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMF-diyQM0WSaqoyolF_A0ZxMlAZo5V57I3StwZoDWxsQEjaTbicjiwCCVgMXBJTziUdir_4K2yuqlAk3lWeGMeJIqHHvnQFl_kUEKPw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzOXFsNw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F039ql7&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0c499",
+      "name": "Bloemfontein",
+      "country": "South Africa",
+      "gps_coordinates": {
+        "latitude": -29.1129237,
+        "longitude": 26.214937
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHnDdxY56LQj3uIScBlEDMJuaP0hRPIHOGOQai2wCpOSGCT4nf03psptsLi_9BCezsBIcuSR09saVqjA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjNDk5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0c499&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fs39",
+      "name": "Praia",
+      "country": "Cape Verde",
+      "gps_coordinates": {
+        "latitude": 14.919775,
+        "longitude": -23.5073437
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKqLpgGYbEfql0SJyWOHLsx3d94tjan_W_dxqb2MOU2YWIYSnH8e_-XlExynlX68owd2DY49G5SKo18nBA2lrwd0G7AiQcAM5ZO06X_w",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmczM5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fs39&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0bsgd",
+      "name": "Walvis Bay",
+      "country": "Namibia",
+      "gps_coordinates": {
+        "latitude": -22.9585126,
+        "longitude": 14.5038721
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRmKcb7g7pxrzDcTOERNYNv7KnKjvkXBEHAGN2HiinnTTR46f73pOceJUoxT9qZTOeb6stkgz4DX8i_NhQuo2yf-YJqNhwx84QMI7fB1Q",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBic2dk",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0bsgd&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01tjqp",
+      "name": "KuGompo City",
+      "country": "South Africa",
+      "gps_coordinates": {
+        "latitude": -33.0194318,
+        "longitude": 27.9054471
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlwkiXDyiRgMUoszIcO79j-tHs_HajZYHKN1uo8BjMhMiB19XkJ0yZ6Fj8vqkVH1QHfdfpmdeTg8IqgsfF16SMdOYOfF_C0zqypeU4QA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxdGpxcA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01tjqp&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/042c9z",
+      "name": "Malindi",
+      "country": "Kenya",
+      "gps_coordinates": {
+        "latitude": -3.2065795,
+        "longitude": 40.0985648
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRxIhvBnojWM8k5J4KJNwSuoCAiR00OnOSBm9CgwtRNDM6HU-WOunV_ok2U-c8XJs0bsSRXidSdnWEIW0USKFYvrN-g4If5DfF_anC-8oM",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0MmM5eg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F042c9z&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/05t3sz",
+      "name": "Livingstone",
+      "country": "Zambia",
+      "gps_coordinates": {
+        "latitude": -17.8481789,
+        "longitude": 25.8557277
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPW16tIConP51zS65VpsZ0cBZfqXd1xLoRSNNLqm--nMfo5c2XXKv1F9PvSim4zsiY3jHqKIQqMsw68CYyvE95Eh-4wof4YNMve3kj9g",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA1dDNzeg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F05t3sz&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01t2g8",
+      "name": "Aksum",
+      "country": "Ethiopia",
+      "gps_coordinates": {
+        "latitude": 14.1238574,
+        "longitude": 38.7245282
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTCQxkgzzAukP6dWAl6DI4WKQ1sFSSXWmJd9-uAo7EpyRLh29Xk6Hq5tlxXYD_0FssQHAbeJmhALJF0Mi-RX0r2ACkUVHWORcyXbs083A",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxdDJnOA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01t2g8&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02_pwl",
+      "name": "Monastir",
+      "country": "Tunisia",
+      "gps_coordinates": {
+        "latitude": 35.7642515,
+        "longitude": 10.8112885
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPcBZQboqUYHNtXuKEv3ejl4VD2JVyT6YJYSgbB496lcYelkHY3jyUIY1D_v9NUecRlrnQLm_mjTqzZxW6bO_8wNXGS4r_AUArHwo5ug",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyX3B3bA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02_pwl&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fndh",
+      "name": "Gaborone",
+      "country": "Botswana",
+      "gps_coordinates": {
+        "latitude": -24.6580003,
+        "longitude": 25.9077037
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQh4qd9U0fHrR_Fyseu2eTnUks9IfAe0K9g097kpS1-CEEgOUjIdCSLRk9evVNm4JdmQYSy8lTaMVyocDDA9ZammSRZZYQfmhYm9uKxQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbmRo",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fndh&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/02jy6b",
+      "name": "Mbombela",
+      "country": "South Africa",
+      "gps_coordinates": {
+        "latitude": -25.4752984,
+        "longitude": 30.9694163
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQxePuFKEsFMmO90mwCrtyBzKKs6nekFIlCmnEYhrHAWyv0ctBrpMmtq6AWhI4VfW3fE85yLRTaNSA3uFbw2RKMoRqj3ykq7foQJrUtYw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyank2Yg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02jy6b&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/072c29",
+      "name": "George",
+      "country": "South Africa",
+      "gps_coordinates": {
+        "latitude": -33.9777839,
+        "longitude": 22.495311
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUUWVc73Ylfk6GzD3zpeXhNzcXySAmrJVoLVgjcfsnRxryoDAm3v936StCPRKVBT5vxuu3lfhSfpAhRQwnwGzKcyiLdUiSprrB5zsx8g",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA3MmMyOQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F072c29&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/03ynnw",
+      "name": "Gondar",
+      "country": "Ethiopia",
+      "gps_coordinates": {
+        "latitude": 12.5981077,
+        "longitude": 37.4505182
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTs58_VxVXXPvdV6KYE5polX76xDmWL3zSpT3fn9Q9l9B_YuQUcRi84a3SMMKpLFCiwMfF3Hg6AJhAXQ16jRIJrSGJHBcOyeqiGN29uaQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzeW5udw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F03ynnw&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0k02q",
+      "name": "São Vicente",
+      "country": "Cape Verde",
+      "gps_coordinates": {
+        "latitude": 16.8280067,
+        "longitude": -24.9754175
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJ1lsQxqJ9mLj8zn-p8es8fXFMrRzv9vtDkGnFh4s1ct04zNeU35iQ73mNSx8ceBSiKLm6JR0vR4Cmag",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBrMDJx",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0k02q&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fqgs",
+      "name": "Lomé",
+      "country": "Togo",
+      "gps_coordinates": {
+        "latitude": 6.1295577,
+        "longitude": 1.2196502
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy-QKF8feoyDwK-lPTaD9RWmHO90pj0WDNXohba5olsDh5xuYOA6TKY2k6-6W0_n0nG7zaeAEtDUaiw4V7ZYBaGrwQPnNma5yKUeDdUw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmcWdz",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fqgs&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0j3wt",
+      "name": "Banjul",
+      "country": "Gambia",
+      "gps_coordinates": {
+        "latitude": 13.454375,
+        "longitude": -16.5753186
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnSp4IcS8VGhAY95lIr2fh_fFUGgMQHkdCAXuungnig5VgsoeXM3naEQDXrXPTpb1Z7lp-sD-51RkwAxOEh84yr5O9SmcOg64S4SR9Bg",
+      "destination_airport": {
+        "code": "BJL"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1928,
+      "flight_duration": 1450,
+      "number_of_stops": 3,
+      "airline": "Brussels Airlines, Tap Air Portugal, and United",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBqM3d0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0j3wt&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fq7l",
+      "name": "Lilongwe",
+      "country": "Malawi",
+      "gps_coordinates": {
+        "latitude": -13.9865252,
+        "longitude": 33.76806
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTxQOHQToA26xYiptnKDZbDQu_coYQJl8rPM_m_dh0lyfpg0CR_Mq1FfZTlMf42U2vj74Z6cESep8Fu1VeQFzPe8M_AQNoHwfyFv8zYvQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmcTds",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fq7l&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fn13",
+      "name": "Bamako",
+      "country": "Mali",
+      "gps_coordinates": {
+        "latitude": 12.6391699,
+        "longitude": -8.0025475
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3OAHQHr6SJJKlJVK71XZ7AC9OdggseVq15h8UPhUmJgOU06QfvMxHVPwOaqkGwpywBkgOs3rOg2pG6nTNxwzjB_KzCxWgMSpn0SowIw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbjEz",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fn13&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fjw9",
+      "name": "Ouagadougou",
+      "country": "Burkina Faso",
+      "gps_coordinates": {
+        "latitude": 12.3714277,
+        "longitude": -1.5196603
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb3cQBTXDpGgWuE-B00vOAH2gmv_agU8XRkjnivYKa752gZIpEBZzQyeA89iBWtbemfdHETPW06gSWud76CwoUgEplnIJj7-aOWzg28w",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmanc5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fjw9&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01y58d",
+      "name": "Yaoundé",
+      "country": "Cameroon",
+      "gps_coordinates": {
+        "latitude": 3.8616853,
+        "longitude": 11.5202292
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSP4_tNhdmtPyvcOr1DeGXT2e7xMRFHOQnaKxGY5RZGmoILDL3WZTyrfLjg6CESVJT4nSK6eXZf3ThOR7FK-VLedy7Wq5r-SUiaozmYg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxeTU4ZA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01y58d&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02d4_q",
+      "name": "Constantine",
+      "country": "Algeria",
+      "gps_coordinates": {
+        "latitude": 36.3569496,
+        "longitude": 6.638871
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF2i4WMHO_WDiLJp5eoyM0AxoNyUihm75IhPZtZzX-HJmEpL6Wl0F8zKQ9DtSi9Yh6Q7lUYYM_Oyjx6gnJjpigAIGE_wLiH6JzASSVaw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyZDRfcQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02d4_q&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/09mhrd",
+      "name": "Nosy Boraha",
+      "country": "Madagascar",
+      "gps_coordinates": {
+        "latitude": -16.8944201,
+        "longitude": 49.9059405
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvc2vCU1uR2H39r53pRw0Me0AFZPVgnqhNDAg1IAcLygHWeEFvhnfhZNOWjMIqyxsIG7JhZSIt7XCCjV4avwqoHmqO65KFO7ms8ibyvA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5bWhyZA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F09mhrd&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/020df3",
+      "name": "Rodrigues",
+      "country": "Mauritius",
+      "gps_coordinates": {
+        "latitude": -19.7245385,
+        "longitude": 63.4272185
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzNrvXU4jfD7myOGSDANoOHK_GPHNuOnoq0Aj8nW2jJ2a0mh-C0MnOBmxBfHJ2uBC2ZovQ6-BVQJLah74wcEJDB0eq0hNZ5_xe5enf9Q",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyMGRmMw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F020df3&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fnc_",
+      "name": "Freetown",
+      "country": "Sierra Leone",
+      "gps_coordinates": {
+        "latitude": 8.4870803,
+        "longitude": -13.2354918
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1VC3FA85c1tMrGmoWM811vitvR3nqNuE7c2kb_oPQW93gMDD-J2GBNssZqAsDpLWt34sOdkff9MaAfJMbif85ao2tGyT5ZaSGCBdUow",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbmNf",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fnc_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/025y67",
+      "name": "Kumasi",
+      "country": "Ghana",
+      "gps_coordinates": {
+        "latitude": 6.6666004,
+        "longitude": -1.6162709
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPnRK0bLmSKDVHAUIgjOB5HHfPEOvQsNRhlgkF31oHfqoJZJAoJAOHT0C6R2vVSsFrWt7QYoo2SocWrb7tGqr5USgsnjEiDrjUaUXWKw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyNXk2Nw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F025y67&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01pxqx",
+      "name": "Monrovia",
+      "country": "Liberia",
+      "gps_coordinates": {
+        "latitude": 6.3156068,
+        "longitude": -10.8073698
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJeP189uei8Sysd5OYurhfmuqGzGvnmCQLgxJOhWz5LanrTu6cJtq1fSf-arbFeKOordtbmwoSrnPrOSHAJgHaqnG_AYnT4eVfUBnZow",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxcHhxeA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01pxqx&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0dvlx",
+      "name": "Brazzaville",
+      "country": "Congo - Brazzaville",
+      "gps_coordinates": {
+        "latitude": -4.2744405,
+        "longitude": 15.2812803
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5it3TSnGqcqKOvFwq1_2L43ZeK9mZIrUzzNOh_rOkeWTGiP3s9PH7rsborj6ibMUxf7jTDrV8T_gM5TaK8XIRjGL2rYco-wdmMB_sAg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkdmx4",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0dvlx&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0dlx0",
+      "name": "Nouakchott",
+      "country": "Mauritania",
+      "gps_coordinates": {
+        "latitude": 18.0735299,
+        "longitude": -15.9582372
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdTh_XIxF6hI3FEHAoubhXSjvCooAhApIE0I97p6uqAu6jtFJVXAzcOBofDNuu8F9p4rNB70sn-bAepZUEhbRZCHQEeJWCHaCOalQpiA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkbHgw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0dlx0&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0gclb",
+      "name": "Mogadishu",
+      "country": "Somalia",
+      "gps_coordinates": {
+        "latitude": 2.0372133,
+        "longitude": 45.3379172
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBnY2xi",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0gclb&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fn8p",
+      "name": "Conakry",
+      "country": "Guinea",
+      "gps_coordinates": {
+        "latitude": 9.5090945,
+        "longitude": -13.7119312
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlhzXh7hhz8LF0mmwcQe733qe3kSnQxWiXSZCtMB8NLny57c3igmllKRDeNVG1xvABPlc3ik96MdLBkVQOMmDm73fM-7z_KfYu7uQ00g",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbjhw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fn8p&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fn67",
+      "name": "Bujumbura",
+      "country": "Burundi",
+      "gps_coordinates": {
+        "latitude": -3.361378,
+        "longitude": 29.3598782
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRhFLJLS5gEDBfAFjPyile1cUAcWN0zX_BmdbZA6e4VOV9Bf6axTaqstQZJ1yaElDftq77sR4cSb0_tfKQl-2an_JAS5NbCtR9pWon2aA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbjY3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fn67&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/09kt28",
+      "name": "Morondava",
+      "country": "Madagascar",
+      "gps_coordinates": {
+        "latitude": -20.2985148,
+        "longitude": 44.2844892
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-kKaj4UNIXI7ezxB8NCJJNlvA-im4FQ5qw-IH_ENTJpE52KNPbu6g5gPF3ZySN8s9UdpbctnKsnLnuNoEGhIzMFBChePLu6xNsVTCnw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5a3QyOA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F09kt28&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01ww7d",
+      "name": "Saint-Denis",
+      "country": "Réunion",
+      "gps_coordinates": {
+        "latitude": -20.8784675,
+        "longitude": 55.4484856
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_K9Vwe9EdmBUpQE8cHlHUHkws5fxmA-GCWO0Reqa8r9IVOe1aPP93vRZ2baCKyVNr4X2-rKjiLwT2EGJiSy9BFAdo26gLBp6pSIpAgA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxd3c3ZA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01ww7d&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/02jttf",
+      "name": "Kano",
+      "country": "Nigeria",
+      "gps_coordinates": {
+        "latitude": 12.0021794,
+        "longitude": 8.5919561
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcT5Zj4MQ7CZ7PUIavKWPWbRCeoFRq2nVdE74C9fFC8hSCToY5O6nfgSjJAAsbFQnVGKTlxAysmlwNzP8ZfEciDqg33Om3Kk9JgFkw-uPg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyanR0Zg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02jttf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02j_7h",
+      "name": "Eldoret",
+      "country": "Kenya",
+      "gps_coordinates": {
+        "latitude": 0.5142775,
+        "longitude": 35.2697802
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKDb_DF7HX3Ph7z8ohowhd8Qy0VRo4oeJtl3TFFOWkygIOJChe_1hzFK_55uzSIPSOXp9AuZ5fGvVko2mdUFFkonWMmahj8OLhbMOZxQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyal83aA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02j_7h&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fqf8",
+      "name": "N'Djamena",
+      "country": "Chad",
+      "gps_coordinates": {
+        "latitude": 12.1191352,
+        "longitude": 15.0502875
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWN1iap-Y_inmko615d8UAXPX0YuKze2Y5hnuAphanV1PHXqAilr8QXhx-xQVA6ogPTGorvtsgUrwZdANekwcmrk0cB5RgQTaXxmcEVQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmcWY4",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fqf8&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04m7fh",
+      "name": "Annaba",
+      "country": "Algeria",
+      "gps_coordinates": {
+        "latitude": 36.897375,
+        "longitude": 7.7500122
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQP_Le2M_7xTUVIb2vZfnam9egsZBdpC0q-_epm1zcgh1GcX7obdeoTd-9ctkXwWnPOeqcAk8JHTMEcBQtbXyc5bPUzzB8Sj65Y0k5TQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0bTdmaA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04m7fh&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01czt9",
+      "name": "Benghazi",
+      "country": "Libya",
+      "gps_coordinates": {
+        "latitude": 32.1194242,
+        "longitude": 20.0867909
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpg0ddfctm5iXf0dFfCVBgRJX1DMJzhljmyaaw1PGCBgJoV0i-kuqa5_iSQw7LM3oUMkPNXqfVEq84wLXzYIqg_Mjr_fbXwBQowg69hw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxY3p0OQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01czt9&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02zv5r",
+      "name": "Blantyre",
+      "country": "Malawi",
+      "gps_coordinates": {
+        "latitude": -15.7879694,
+        "longitude": 35.0133228
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRkAV5vlT2NvLncSKiYufNZn1Td_bzTuj9ycGEfE_D9cDTmcdCoyxFmobXScxZNPPJpBzMpzqbCbLuXvU37sTqDrOnn2LGlXCK0X9GMnw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyenY1cg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02zv5r&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fqfs",
+      "name": "Niamey",
+      "country": "Niger",
+      "gps_coordinates": {
+        "latitude": 13.5115963,
+        "longitude": 2.1253854
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCVFH6wXvYx4mdq2pFj7QYATZAhPvtNTvbVCI9CgBCjN8f1Lw5-QirobXZGoNiXnkfX1OAXsA5KgZYoOPjyAf2afvcBwbmjhQenZyvcA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmcWZz",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fqfs&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fn2z",
+      "name": "Bangui",
+      "country": "Central African Republic",
+      "gps_coordinates": {
+        "latitude": 4.362156,
+        "longitude": 18.5827765
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRujfRb9dN24rH31z135LU27Fmego6d4JMo4jMZoBCv0GrkOxT0wT208BvPDqsFUTBWOlHNrawtSZqrIT7BDsKdgJLMe4U9jJNPb93CiQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbjJ6",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fn2z&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/06kl0x",
+      "name": "Toliara",
+      "country": "Madagascar",
+      "gps_coordinates": {
+        "latitude": -23.3582726,
+        "longitude": 43.6671617
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQC6MkanFRzfh9Cp09XWvmhMkg0B--ur_IcqqWNeds79tXEV8uho2rj3SQ9uUTkrfabJ2jQ2ELbzvRdteDeMLSqoKNXd6lSW4PeqUC3QQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA2a2wweA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06kl0x&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/028096h",
+      "name": "Djibouti",
+      "country": "Djibouti",
+      "gps_coordinates": {
+        "latitude": 11.5885948,
+        "longitude": 43.1453647
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgunMtrh_uSHFzxfZSqw6C4gG8buwwQ147cdKuRpM4fyrpjAYD-vrknOJexYRrXjR5CVoVuD7mx3cUinPs61ixhhkz3GXwkNMPNOIHzQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBECoOCAMSCi9tLzAyODA5Nmg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F028096h&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/03jl3g",
+      "name": "Hargeisa",
+      "country": "Somalia",
+      "gps_coordinates": {
+        "latitude": 9.5612168,
+        "longitude": 44.0669251
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRblRhalasbd668jUQ8i3nszgDTTov7N4-lC_0U3Hc6He8qDd7ENtVCO9TAFBCqFbKJpQzm-N7hzRt-dgUpzaev-SYjSirXoEid3heRBA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzamwzZw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F03jl3g&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/040hql",
+      "name": "Pointe-Noire",
+      "country": "Congo - Brazzaville",
+      "gps_coordinates": {
+        "latitude": -4.7691623,
+        "longitude": 11.866362
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRU_8rwTxFWVFjLE3B-5X63jp_HMFC0EWsiIKDaPfkhvwOgKH8hAP9j9CP0Shaoef1vGQRG63ec8uVRQHeHSBGsnEoFAuiMHFAXEi2OEA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0MGhxbA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F040hql&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/05kwlt",
+      "name": "Djanet",
+      "country": "Algeria",
+      "gps_coordinates": {
+        "latitude": 24.554151,
+        "longitude": 9.485429
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTjOp69T0Mn2pTQhiBj5ASoGnFX5QD4s1eci-jMA6rAcXPuVb0Qvr-iiTkB-hBpSwv55ED60DfJCNH8NrNhrn1-0rBsklbUIZ52iFXUnRw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA1a3dsdA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F05kwlt&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04v0s3",
+      "name": "Margate",
+      "country": "South Africa",
+      "gps_coordinates": {
+        "latitude": -30.8472471,
+        "longitude": 30.3841398
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQCtC4LsG_mi2qsk4S8DCKQOMwp3U30jzfEYBvXeKb8FOJnzaxrBP88ymfHbbHbL1o0nfsqrOz_pAqQKSLBK6aq86KH59fUSMSKwSdNzQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0djBzMw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04v0s3&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0b95tg",
+      "name": "Tamanrasset",
+      "country": "Algeria",
+      "gps_coordinates": {
+        "latitude": 22.7942358,
+        "longitude": 5.5361426
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTjntNEN1a_SSkBpNeSwzcnDYNcVhDlut_hcjIe7dqcDnPHyLxmrepIvkbcdUDTIng4_LeKInD-yrsZ7pqf2_ICP-iG4TR_Bo7h7mLosw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBiOTV0Zw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0b95tg&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/06kxxf",
+      "name": "Kigoma",
+      "country": "Tanzania",
+      "gps_coordinates": {
+        "latitude": -4.8806378,
+        "longitude": 29.630108
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQed9XSpiM8Iej3ioFSVI2O5B33ev6CaA08lKCTdlfGuFdjoKPjlMMc9EbYhFz-uq6TUjBOnhvTcQHRERGhQWdgnoKoOlx2yQUtS5gjXoQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA2a3h4Zg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06kxxf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/06d9b1",
+      "name": "Taolagnaro",
+      "country": "Madagascar",
+      "gps_coordinates": {
+        "latitude": -25.0286642,
+        "longitude": 46.9825412
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQ356vNl3DROAKx_ZOUHId93-_ozRxHOZUsGIBOYjNJXBJZKAXrjqXxblFagCkAXbIf2zCZFhi52UEWyw4XU24aB8fuyjzMx5rrPZ0AQQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA2ZDliMQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06d9b1&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04lj5y",
+      "name": "Dire Dawa",
+      "country": "Ethiopia",
+      "gps_coordinates": {
+        "latitude": 9.6048717,
+        "longitude": 41.8585081
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyX0KRrzDzGyQrCHHznA_P_BVK9dp7phs3ANWlQeT5DNDEXZmwdUe8QAg_s7BiV2YAbmd-Ke7X3XB8-PnsQQHXEBEnltyVut5YVcuW0g",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0bGo1eQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04lj5y&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/029qrg",
+      "name": "Moçâmedes",
+      "country": "Angola",
+      "gps_coordinates": {
+        "latitude": -15.2003797,
+        "longitude": 12.1435215
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRjT064bLButdHENgcUBeGhtdf5NAqmciJiSF-8yXLXMvcv8p0n3fKXa3pER14s8vj8Q5mc9iqzqJF3drtKV1Wdmk0arClQ9ygGswJP4w",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyOXFyZw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F029qrg&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02n85j",
+      "name": "Lubango",
+      "country": "Angola",
+      "gps_coordinates": {
+        "latitude": -14.9186136,
+        "longitude": 13.5321234
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRzIx1joZkl6hSt70mmPZb1DgDl5I6T3SlBNWEPUxM7IUcu81MQozKCN8kKyCSrbYWnbXJaQfhqxagd4dOesxKfCzZRwMTrRqYltP8Kog",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAybjg1ag",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02n85j&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04lz4y",
+      "name": "Port-Gentil",
+      "country": "Gabon",
+      "gps_coordinates": {
+        "latitude": -0.7149503,
+        "longitude": 8.7843278
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQFJ88deM2Bu_rkLd8BWww_tQ-XB9pBHQcuspIDUeiNMyYh-vuip0UFEGceoYxXTG-Cq2St5HnnWB5mG4X9lpE5wVO1IeK_TDpVAMbf3Q",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "number_of_stops": 0,
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0bHo0eQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04lz4y&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/029qg4",
+      "name": "Huambo",
+      "country": "Angola",
+      "gps_coordinates": {
+        "latitude": -12.7739761,
+        "longitude": 15.7468535
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQoQuJ08V1nIG1Xqi2sT7ZrI1F2yrVSMjguBSOsyt51PSjj2vGzSDuL5WUnvGwjR--2HmYMf1XOdZaDXL1_KWScBd7xw3b2g35HQk3cCZM",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyOXFnNA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F029qg4&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/07s19l",
+      "name": "Adrar",
+      "country": "Algeria",
+      "gps_coordinates": {
+        "latitude": 27.8808838,
+        "longitude": -0.28943
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTLvRmunCrnstV-BaNkwDo1noAYlUhKhyJI9INnvkB3YJK7MHiHWayHDleAMSV_CW9fkTAnUQVpa2dbtAw8abDFPsj-bsm48INs4HYgTQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA3czE5bA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F07s19l&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/02sw2b",
+      "name": "Kisangani",
+      "country": "Congo - Kinshasa",
+      "gps_coordinates": {
+        "latitude": 0.5185303,
+        "longitude": 25.2007728
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQjTudH5Ulyz5P6LlbdzbI7DxaDEMTGFOGU0uYS_NgyHBbnnHso4ahpomzP_xQFs0PuQYY8DACsPuxJQVW5xciUwu4hx8E2FfY09SzFTA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyc3cyYg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02sw2b&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0b9f13",
+      "name": "Tindouf",
+      "country": "Algeria",
+      "gps_coordinates": {
+        "latitude": 27.677069,
+        "longitude": -8.128375
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQMUZU5_grFW4njuNmpqLk9KWHfiKn7xd-W6XG8G1PfGWxQn7h5JBjQbxPFBM3mAgu-Dkk5VuPVicJrpml9QcTZ9XwZPUBFQbSd6YRVzw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBiOWYxMw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0b9f13&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/02q8l06",
+      "name": "Sambava",
+      "country": "Madagascar",
+      "gps_coordinates": {
+        "latitude": -14.2713338,
+        "longitude": 50.1678121
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcStEhOGzYNnfRJGXzaMrw-RA-5z-L3roFoQDxB5fLtFjrzQRcDEFKevcHFwX2oL_UQlpAz2dfMcuPoTYGjdadsy-bci42ze16imbS-TZQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBECoOCAMSCi9tLzAycThsMDY",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02q8l06&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/03st8r",
+      "name": "Bosaso",
+      "country": "Somalia",
+      "gps_coordinates": {
+        "latitude": 11.2755407,
+        "longitude": 49.1878994
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQvDJkdxvzgSYRoz3Va13a0bZA9n64o7rZfkWp6mqy-q7cXOCJShoieeianRjMKTlzNyPdKcfkLmYyb7UoFBqc4i9ZNfpHazFS3ldoi5Q",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzc3Q4cg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F03st8r&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02py362",
+      "name": "Semera",
+      "country": "Ethiopia",
+      "gps_coordinates": {
+        "latitude": 11.7922782,
+        "longitude": 41.0087768
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTq6ukh9z-AFEXJWHHCMtnR5q8y3GgIlIA6Q0M9EQN6KcritPi9Vs1fTisg2xz0YzJM7ce5lYG6drpx4Chkd4OuJ4uO1YhlU25wNhHSOHI",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBECoOCAMSCi9tLzAycHkzNjI",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02py362&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/05wz5z",
+      "name": "Kananga",
+      "country": "Congo - Kinshasa",
+      "gps_coordinates": {
+        "latitude": -5.897522,
+        "longitude": 22.4172256
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQjTudH5Ulyz5P6LlbdzbI7DxaDEMTGFOGU0uYS_NgyHBbnnHso4ahpomzP_xQFs0PuQYY8DACsPuxJQVW5xciUwu4hx8E2FfY09SzFTA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA1d3o1eg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F05wz5z&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/05xnbs",
+      "name": "Oyem",
+      "country": "Gabon",
+      "gps_coordinates": {
+        "latitude": 1.5991751,
+        "longitude": 11.5759672
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRy7oweMenNEbmnWj7iylVRFpdg5wvrlG2qdHCWKy1uExOuA9xp5jH9pzFrsFbYt1F4ZamZYhejFswRSh86MpY16Wp79ShJHWjRj_xMdg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA1eG5icw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F05xnbs&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0b1s12",
+      "name": "Bordj Badji Mokhtar",
+      "country": "Algeria",
+      "gps_coordinates": {
+        "latitude": 21.32551,
+        "longitude": 0.9524803
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTdQGqQV2KWivABAkM-AjdEUq7e7GVTxkutmUJoxNFJbDTnHS5h96jAVZ5uUcsctBnOz5JVCWd3g1JYDRPchGY6sFJ7gn4Lu_ShjimSCJo",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBiMXMxMg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0b1s12&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "_note": "Countries never shown. Policy: US State Dept Level 4 'Do Not Travel' plus Russia and Belarus (already Level 4). Refresh by hand from travel.state.gov.",
+  "_source": "Mappr table + davemanuel.com tracker (both agree on 24); travel.state.gov blocks automated reads, so not checked against the official page",
+  "_as_of": "2026-11-30",
+  "level4": [
+    "Afghanistan",
+    "Belarus",
+    "Burkina Faso",
+    "Burma (Myanmar)",
+    "Central African Republic",
+    "Chad",
+    "Democratic Republic of the Congo",
+    "Gaza",
+    "Haiti",
+    "Iran",
+    "Iraq",
+    "Lebanon",
+    "Libya",
+    "Mali",
+    "Niger",
+    "North Korea",
+    "Russia",
+    "Somalia",
+    "South Sudan",
+    "Sudan",
+    "Syria",
+    "Uganda",
+    "Ukraine",
+    "Yemen"
+  ],
+  "aliases": {
+    "Myanmar (Burma)": "Burma (Myanmar)",
+    "Congo - Kinshasa": "Democratic Republic of the Congo",
+    "Congo (DRC)": "Democratic Republic of the Congo",
+    "Palestine": "Gaza"
+  },
+  "always_exclude": [
+    "Russia",
+    "Belarus"
+  ],
+  "mexico_level4_states": {
+    "_note": "Mexico is Level 2 overall; six states are Level 4 (per several 2026 news sources, last seen Oct 6, 2026). Explore gives no state, so airports are mapped by hand. Review when the list changes.",
+    "states": [
+      "Colima",
+      "Guerrero",
+      "Michoacán",
+      "Sinaloa",
+      "Tamaulipas",
+      "Zacatecas"
+    ],
+    "airports": {
+      "MZT": "Sinaloa",
+      "CUL": "Sinaloa",
+      "LMM": "Sinaloa",
+      "ACA": "Guerrero",
+      "ZIH": "Guerrero",
+      "CLQ": "Colima",
+      "ZLO": "Colima",
+      "MLM": "Michoacán",
+      "UPN": "Michoacán",
+      "LZC": "Michoacán",
+      "TAM": "Tamaulipas",
+      "REX": "Tamaulipas",
+      "MAM": "Tamaulipas",
+      "NLD": "Tamaulipas",
+      "ZCL": "Zacatecas"
+    }
+  }
+}

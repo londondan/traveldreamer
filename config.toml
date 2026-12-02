@@ -1,0 +1,70 @@
+# Travel Dreamer V0 configuration. Secrets live in .env, never here.
+
+[origin]
+code = "CLT"
+lat = 35.2140
+lon = -80.9431
+
+[display]
+backend = "png"            # "png" on laptop/VM, "inky" on the Pi
+png_dir = "out"
+width = 800
+height = 480
+
+[schedule]
+timezone = "America/New_York"
+stale_after_hours = 36
+
+[selection]
+max_price = 1800
+no_repeat_days = 30
+p_europe = 0.8
+min_km = 3500
+lead_days = 90
+
+[quota]
+monthly_limit = 250
+hard_stop = 225            # block calls at this count
+warn_fraction = 0.70
+
+[storage]
+db_path = "data/traveldreamer.db"
+
+# Travel windows: name, start, end (ISO dates). Add next year's before they run out.
+[[windows]]
+name = "Winter"
+start = "2027-01-24"
+end = "2027-01-31"
+
+[[windows]]
+name = "Spring"
+start = "2027-03-14"
+end = "2027-03-21"
+
+[[windows]]
+name = "Summer"
+start = "2027-06-13"
+end = "2027-06-20"
+
+[[windows]]
+name = "Fall"
+start = "2027-10-01"
+end = "2027-10-08"
+
+[selection.spread]
+bearing_max = 60           # degrees required between picks about 2,000 km apart
+km_start = 2000
+km_per_deg = 60            # required gap falls 1 degree per this many km, reaching 0 near 5,600 km
+min_origin_km = 1500       # skip destinations closer than this to CLT (domestic hops)
+
+[fetch]
+# "fixtures" replays saved API JSON and spends no quota. Set "serpapi" for real fares (needs SERPAPI_KEY in .env).
+source = "fixtures"
+raw_keep_days = 30
+
+[fetch.areas]                # SerpApi arrival_area_id per region (D2); North America has none
+europe = "/m/02j9z"
+asia = "/m/0j0k"
+southamerica = "/m/06n3y"
+africa = "/m/0dg3n1"
+northamerica = ""

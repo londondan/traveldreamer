@@ -1,0 +1,1314 @@
+{
+  "search_metadata": {
+    "id": "6b0c6a027ec029607092125a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/lkn4Ry9tn_J_y3pp0VkbuzUbeUqQgV-djLdH6yBZYzs/6b0c6a027ec029607092125a.json",
+    "markdown_endpoint": "https://serpapi.com/searches/lkn4Ry9tn_J_y3pp0VkbuzUbeUqQgV-djLdH6yBZYzs/6b0c6a027ec029607092125a.md",
+    "created_at": "2026-11-29 18:08:02 UTC",
+    "processed_at": "2026-11-29 18:08:02 UTC",
+    "google_travel_explore_url": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxojEgoyMDI3LTAzLTE0agcIARIDQ0xUcgwIBBIIL20vMDZuM3kaIxIKMjAyNy0wMy0yMWoMCAQSCC9tLzA2bjN5cgcIARIDQ0xUQAFIAXABggELCP___________wGYAQE",
+    "raw_html_file": "https://serpapi.com/searches/lkn4Ry9tn_J_y3pp0VkbuzUbeUqQgV-djLdH6yBZYzs/6b0c6a027ec029607092125a.html",
+    "prettify_html_file": "https://serpapi.com/searches/lkn4Ry9tn_J_y3pp0VkbuzUbeUqQgV-djLdH6yBZYzs/6b0c6a027ec029607092125a.prettify",
+    "total_time_taken": 9.6
+  },
+  "search_parameters": {
+    "engine": "google_travel_explore",
+    "hl": "en",
+    "gl": "us",
+    "type": "1",
+    "departure_id": "CLT",
+    "arrival_area_id": "/m/06n3y",
+    "outbound_date": "2027-03-14",
+    "return_date": "2027-03-21",
+    "adults": 1,
+    "currency": "USD"
+  },
+  "destinations": [
+    {
+      "destination_id": "/m/01ly5m",
+      "name": "Buenos Aires",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -34.6036739,
+        "longitude": -58.3821215
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRigIFaKJGRr7lYr-vYR-n7VL2p-SQ5ay4Nx-OSqu5T0FXwa71ODzOKMviVgvUzO2opuX4KKqxhWO7iPpK5t_E94u5zbs9IDZ1hYNysGw",
+      "destination_airport": {
+        "code": "EZE"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1388,
+      "flight_duration": 809,
+      "number_of_stops": 1,
+      "airline": "Delta",
+      "airline_code": "DL",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxbHk1bQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01ly5m&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/06gmr",
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -22.9068467,
+        "longitude": -43.1728965
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJqYHIfWM_FKjD5sPhDAbelh8rgOYFPITu7Ppto4BYDuPSGT579ke80dYaUs0lgTXfVFJebRgrLK-n3Cye8u-PoGJ9Gu8Lb9J7nzeGHA",
+      "destination_airport": {
+        "code": "GIG"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 973,
+      "flight_duration": 1735,
+      "number_of_stops": 2,
+      "airline": "Air Canada and Gol",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2Z21y",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06gmr&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0j11",
+      "name": "Aruba",
+      "country": "Aruba",
+      "gps_coordinates": {
+        "latitude": 12.52111,
+        "longitude": -69.968338
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNrMRrXjUhQ1SwQsPYBh9DfVgL8YqPX6sqBHP-vcw6QEjEe9aGPNkC7I27pTFC0j9fWZUrVVVvQohmDPn8XtcfHsh3Ix3D7X51PR2BLA",
+      "destination_airport": {
+        "code": "AUA"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 728,
+      "flight_duration": 421,
+      "number_of_stops": 1,
+      "airline": "JetBlue and United",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzBqMTE",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0j11&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0lpfh",
+      "name": "Lima",
+      "country": "Peru",
+      "gps_coordinates": {
+        "latitude": -12.0466888,
+        "longitude": -77.0430886
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRK1iLhzDBAu1eyrwzTijoswZYAfOxjH3KVRJGK4jyxXzyfzyjccB_o0uNHCMHvELVWY0e5HIzRml7VqN3NsEUsGi_uk849vQOoxsYCEw",
+      "destination_airport": {
+        "code": "LIM"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 862,
+      "flight_duration": 1160,
+      "number_of_stops": 2,
+      "airline": "Air Canada",
+      "airline_code": "AC",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBscGZo",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0lpfh&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0jld3",
+      "name": "Cusco",
+      "country": "Peru",
+      "gps_coordinates": {
+        "latitude": -13.53195,
+        "longitude": -71.9674626
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcwP45TF4PQxuQhZOmIUDPhkZ46tLT-P-YKxLMfHI7V2CBnLM31oyhriOpkubDa-5ZMWbn8ZvfuHfcGdDlEPPsQLLIvzD63q211WjPHA",
+      "destination_airport": {
+        "code": "CUZ"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1196,
+      "flight_duration": 1650,
+      "number_of_stops": 2,
+      "airline": "Air Canada and Avianca",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBqbGQz",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0jld3&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0hbgh",
+      "name": "Curaçao",
+      "country": "Curaçao",
+      "gps_coordinates": {
+        "latitude": 12.16957,
+        "longitude": -68.99002
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8Ss2iIHWXZdpfsemKxsLomZ-liRg9niXa7tgmv3LlZFGNWjNoeNmKLPzvYdN3aDuVyyNuUb7vOGDxL4zz3hK8rCMIjjmgqHVekeP99g",
+      "destination_airport": {
+        "code": "CUR"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 794,
+      "flight_duration": 255,
+      "number_of_stops": 0,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoYmdo",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0hbgh&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0h45n",
+      "name": "Cartagena",
+      "country": "Colombia",
+      "gps_coordinates": {
+        "latitude": 10.3932277,
+        "longitude": -75.4832311
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJ1h_333My_AFuSG9j74_y-1ceKSgy9f4yMFeWrbReyWY1YBqTqJN90c4LLOqqFQPWEUMx8Argh5v2SLsrCXIxbYqTJBXxFOPm9_uYaQ",
+      "destination_airport": {
+        "code": "CTG"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 545,
+      "flight_duration": 500,
+      "number_of_stops": 2,
+      "airline": "COPA and United",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoNDVu",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0h45n&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/022pfm",
+      "name": "São Paulo",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -23.5557714,
+        "longitude": -46.6395571
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR13CYFYGnWkeblIE9pnKVbpIonChnzOu5k4BUL97YT9-PkOWQxy6mDfLHja10ZliuD2wpyOIli-nKxF0__wYFrfXKGmI1cZ3LP-dEucg",
+      "destination_airport": {
+        "code": "GRU"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 946,
+      "flight_duration": 1480,
+      "number_of_stops": 1,
+      "airline": "Air Canada",
+      "airline_code": "AC",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyMnBmbQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F022pfm&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01dzyc",
+      "name": "Bogotá",
+      "country": "Colombia",
+      "gps_coordinates": {
+        "latitude": 4.7109886,
+        "longitude": -74.072092
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNGg77QMk4mwEHhuU3a6A8YB4EqV5qZgo2uWQHGDyDJW-Pg0J3v3iEH_eIwT7BFtyNgmO9JdFeK4_FnM7rU6UJzxyosYT2Sj6fVqyaCQ",
+      "destination_airport": {
+        "code": "BOG"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 719,
+      "flight_duration": 1210,
+      "number_of_stops": 2,
+      "airline": "Air Canada",
+      "airline_code": "AC",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxZHp5Yw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01dzyc&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0dlqv",
+      "name": "Santiago",
+      "country": "Chile",
+      "gps_coordinates": {
+        "latitude": -33.4488897,
+        "longitude": -70.6692655
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRO8iW0_QjuSHjN_xkaQANVnDdhV6e8ylQQPZGYDsS5CGL_u-kRVxSjc2vLHvIOJ_5J3p6Vt5t8aeXWgyfL7jyDXuqCBJP9cz96qnon1g",
+      "destination_airport": {
+        "code": "SCL"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 982,
+      "flight_duration": 762,
+      "number_of_stops": 1,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkbHF2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0dlqv&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01x_6s",
+      "name": "Medellín",
+      "country": "Colombia",
+      "gps_coordinates": {
+        "latitude": 6.2476376,
+        "longitude": -75.5658153
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKa9DysPe-QXSB827t0cvIMU5ZOMNfZOEqyeteI7AX9_eIL0LnwxTD4ijZjWFlzwfatLFmtxqEV6FItr2rvGhfzyXQVkUEmLN1HTJCPw",
+      "destination_airport": {
+        "code": "MDE"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 711,
+      "flight_duration": 549,
+      "number_of_stops": 1,
+      "airline": "JetBlue",
+      "airline_code": "B6",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxeF82cw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01x_6s&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0d_zz",
+      "name": "Easter Island",
+      "country": "Chile",
+      "gps_coordinates": {
+        "latitude": -27.112723,
+        "longitude": -109.3496865
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsmL6w_6JvRhY0V852ll8oxmtM77RX3dXF0r5BVepWeuG13Stlt-FmJblshbjJGa6wiOFgg9pdUq5JPUpgxVZDxlaXwgMZc1mQkFuBPQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkX3p6",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0d_zz&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01dtq1",
+      "name": "Quito",
+      "country": "Ecuador",
+      "gps_coordinates": {
+        "latitude": -0.2232523,
+        "longitude": -78.5141064
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpeJ9YegLq5K57hz_6lcY6XEIdq5H1KhMrHRtwfBznh9Vj-m-G5z-SYJoHXMeRkbfNDHkSeYM-NxOeW0jgEqUSF9M9F62W0zCV_9_lUg",
+      "destination_airport": {
+        "code": "UIO"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 786,
+      "flight_duration": 970,
+      "number_of_stops": 2,
+      "airline": "Air Canada",
+      "airline_code": "AC",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxZHRxMQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01dtq1&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0rdr4",
+      "name": "Bonaire",
+      "country": "Caribbean Netherlands",
+      "gps_coordinates": {
+        "latitude": 12.2018902,
+        "longitude": -68.2623822
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR8SKhPx3cypPnHdD-td9p3vxTUWsva40zwQT5yls5IsMSzzFEaahUGdBSjhFs5S2A-vaMqJj3Ngz8NA6gxHXwaQVhNpeIT5K1w1XiYA",
+      "destination_airport": {
+        "code": "BON"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 712,
+      "flight_duration": 388,
+      "number_of_stops": 1,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzByZHI0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0rdr4&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02mtwt",
+      "name": "Mendoza",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -32.8894587,
+        "longitude": -68.8458386
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpGqhgcYCHrcLCm08ajC8RZYOohKlgkgEHT2mTelhTSlcfRd5sQE5D2yQXxJv_zKiHiZeGS0HjgEX5epVh01jOmr3xAYqRQOLmP4KCrg",
+      "destination_airport": {
+        "code": "MDZ"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1727,
+      "flight_duration": 1040,
+      "number_of_stops": 2,
+      "airline": "Delta and LATAM",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAybXR3dA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02mtwt&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/09jp3",
+      "name": "Montevideo",
+      "country": "Uruguay",
+      "gps_coordinates": {
+        "latitude": -34.9055016,
+        "longitude": -56.1851147
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbFz_V-uEIgSnIwgs1ATUesSciRNPf0nUf2n674DwVq54Vd6LexDrU4mTVV-sNI5ODNUUiWvhgckHS-cF3SR7snaYkOZjUOtGLgdCfEw",
+      "destination_airport": {
+        "code": "MVD"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 1331,
+      "flight_duration": 1018,
+      "number_of_stops": 2,
+      "airline": "Delta and LATAM",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5anAz",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F09jp3&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0brq4",
+      "name": "La Paz",
+      "country": "Bolivia",
+      "gps_coordinates": {
+        "latitude": -16.494359,
+        "longitude": -68.1212091
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrpSI7yH3-F2UULeQqmQ34cBGUifiJfIyrTc30YKDpI20gVmC-j2u9VEDS5xinkxTpHYqD-wHJzzB6DxO816YV1Q9NwP1E98Pznt83ow",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBicnE0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0brq4&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01py87",
+      "name": "Arequipa",
+      "country": "Peru",
+      "gps_coordinates": {
+        "latitude": -16.4057001,
+        "longitude": -71.5400994
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR17wuyfUTN9GOVe1o_gfZhom-QuwtoRViUq16HRx6PdGJZHCVubM8z_jCX2Xtt8ayg_Cye4lYNenqPXMEh4GiV0x8-jUCRs3hbq8vaJQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxcHk4Nw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01py87&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/09wwlj",
+      "name": "Salvador",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -12.9777334,
+        "longitude": -38.501648
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLdLJam1tZE6KOXoe1EEZ2L8FYzKRl75i3e0FHeor_mdI1FA4OYnT1LQzy9TiY3XPxVVB0GH30Ws8l_Mk7ZNWFEmEtjJMdMLGP-WXlZA",
+      "destination_airport": {
+        "code": "SSA"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 918,
+      "flight_duration": 1199,
+      "number_of_stops": 2,
+      "airline": "Delta, Gol, and LATAM",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5d3dsag",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F09wwlj&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0375p9",
+      "name": "San Carlos de Bariloche",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -41.1334722,
+        "longitude": -71.3102778
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQahOhqQSYzzNp0uqPms-u8Q4x52n7i31HnjDSfdLg4BvZnQhkULxmXol0fI1qkLjphyVdg41StEMlO4JThBlMdI2Av6iNn_IIE6My_OA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzNzVwOQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0375p9&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01zdns",
+      "name": "Ushuaia",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -54.8076116,
+        "longitude": -68.3058409
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS63DGiHK80YnkqZIBVK875hX_yRAamJ0VOYJf2yU6WN4zRnr5ynk6B4NUlA2KgJ5QuQ6BZRI2imQBhE6tdCOzbnFGw57vKAMvYyuyc_w",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxemRucw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01zdns&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0bzq9k",
+      "name": "El Calafate",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -50.337969,
+        "longitude": -72.2647981
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv5ns-Td7E7VOePwFJ50jPeejCVUijP7x_yjIbOEd6N1yb1h8PA_2wPjxpcftUb8GVGYbyQh7Uw1T-KBwQp4syPGYbgt5y7U0HGQtgmg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBienE5aw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0bzq9k&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/g/11bc6xlppd",
+      "name": "Florianópolis",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -27.5968578,
+        "longitude": -48.5468118
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTSp-sA0FdpK1fZ984lGa6VJ2Nrt9VV5C0W4ItsxSd9AnaBKxVzfXVYGfIqpHCMFhqzgNlt31Z4L40jxTkyfCnb0yAbzXnY1VI7PQkgw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBEyoRCAMSDS9nLzExYmM2eGxwcGQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fg%2F11bc6xlppd&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01hy_",
+      "name": "Brasília",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -15.7975154,
+        "longitude": -47.8918874
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBkv_ppB4J95PjxNLgwElMDtwr7dRYNgUMFpqzqYH2JO9J_4PvupPm0dkxDlD_9MUBTuc5jQUInFu-AptK9xqiTbfoGNm5PCs2-73o1w",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxaHlf",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01hy_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02nslc",
+      "name": "Santa Marta",
+      "country": "Colombia",
+      "gps_coordinates": {
+        "latitude": 11.2403547,
+        "longitude": -74.2110227
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJcCbPDHDrtRzyKKCVrj-IxgJtDmQqWBhwa64fLsl9XBEoa4QV9NsX7Zk1oLXPEYaMHAKgmDZJ4gRJT5GuoLYg09A54nwGOWhrlib17w",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAybnNsYw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02nslc&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02tb5m",
+      "name": "Salta",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -24.7821269,
+        "longitude": -65.4231976
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQalfcLaWpDfz1hUvF101hKw6JcxoZT6t-o7obY_Kfqw1KmOev5wmE529Soj9VCWp9dFofGjLWYgAOq_tehuwg89B7-xZ_EZarWvrT0_Q",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAydGI1bQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02tb5m&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02rvjw",
+      "name": "Cuenca",
+      "country": "Ecuador",
+      "gps_coordinates": {
+        "latitude": -2.9001285,
+        "longitude": -79.0058965
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFTTVQuKgjsP0CD3ksp03cq-KCmjokh9JY5j5rSGgqvVbo3Hp5IIgmGNw5ShvJMDxa8ixSc_rVM14PA5epYS_fAATGOFWqSpoBll3XYw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAycnZqdw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02rvjw&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01m4t_",
+      "name": "Fernando de Noronha",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -3.8447976,
+        "longitude": -32.4268917
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7Wj7BUiMiXPtpZXD4IvZUaBdjCNSG62uoAOS21vJc5aC0_G91VjlbpNRUZchzGMx9PAix4KAsv4r3G_wlnfJswEqa62hyO4m-FffUwg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxbTR0Xw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01m4t_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01pssf",
+      "name": "Cali",
+      "country": "Colombia",
+      "gps_coordinates": {
+        "latitude": 3.4516467,
+        "longitude": -76.5319854
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUZk7k7rFmnvD5eOoXtG2_JOaCAlwRk2CGZyCKUHlP0yZ-EE9Gof_Mj_Cf8OdaaKZ-cDz6Qrc4uOem3zoWgeavsGHS6stxup3zDbK0tA",
+      "destination_airport": {
+        "code": "CLO"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 832,
+      "flight_duration": 444,
+      "number_of_stops": 1,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxcHNzZg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01pssf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02bkk3",
+      "name": "Manaus",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -3.1190275,
+        "longitude": -60.0217314
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-9fMS97doXQ_mNJQGJMoGvLSNsE2eFjfaFhhuntOxudhLAPcVEPdCm2GQ6KkAVTfumy81tdF9-kc4JugmgddcfyFYGwHuZBvAanSlbA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyYmtrMw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02bkk3&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02n5vc",
+      "name": "Punta Arenas",
+      "country": "Chile",
+      "gps_coordinates": {
+        "latitude": -53.1633778,
+        "longitude": -70.907705
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNz1gYam-w5MIqlElGKHJW_aNszROxVnMVWQsCDaVTAuwPnpuGRb8gEI_Gv7dOnCBA0ce15ogrxOzQ5DLoDchTnrOeCcqMydnWC4Y7tQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAybjV2Yw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02n5vc&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01fknt",
+      "name": "Guayaquil",
+      "country": "Ecuador",
+      "gps_coordinates": {
+        "latitude": -2.1891341,
+        "longitude": -79.8899031
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGNzaduZaAg351p9yN68Twy7a0_66kCF6DRHUO7gMqokg7843_SiBSfxaJBY_MBdEuwXUqx5LZtP17Y9SaZvwKTU1_4x3Ewyd2gdo3ZQ",
+      "destination_airport": {
+        "code": "GYE"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 643,
+      "flight_duration": 600,
+      "number_of_stops": 1,
+      "airline": "JetBlue",
+      "airline_code": "B6",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxZmtudA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01fknt&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0hdzt",
+      "name": "Recife",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -8.0577401,
+        "longitude": -34.8829629
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs_45y97gJQOcMBeDhIaSWhszRz4oNpvJd1jW3TWScBZLecbBIFga6XB0H6-CVlfMFKy-6fMxsfjvbjOYHBCofY88715IWPsvMnf9FgQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoZHp0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0hdzt&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/028mpr",
+      "name": "Curitiba",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -25.4268985,
+        "longitude": -49.2651984
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1QfVFZg2Ccn45hCxW2WwSukAbV3EiELeFzHlJ2KGSNoInRwcNC1A6lHenWpbl0JsouG9_VUsYsvXLmTVVtjqbpSgIp0W1PFQPueQvRw",
+      "destination_airport": {
+        "code": "CWB"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 937,
+      "flight_duration": 1224,
+      "number_of_stops": 2,
+      "airline": "Delta, Gol, and LATAM",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyOG1wcg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F028mpr&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0fcyj",
+      "name": "Caracas",
+      "country": "Venezuela",
+      "gps_coordinates": {
+        "latitude": 10.5017026,
+        "longitude": -66.9111062
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKEcrAz9iqt0Fvwkbkaml2qQSQ068cM7SbV1VVrq_tdJ7PR3tB3SmxextQayse_Yv3_S6iD9y3bnKJFcyo02pp7CVBP9Cz3q2dmu52EA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmY3lq",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fcyj&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04zy4h",
+      "name": "Punta del Este",
+      "country": "Uruguay",
+      "gps_coordinates": {
+        "latitude": -34.9360588,
+        "longitude": -54.9378104
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTdJ-dOxVf37xbnLGfRbiRgdn-_8J4sLCdw7xme78izM8AzICxxUgFTFXOUUMbb2AMjYT-zDl3Hjnn0Gn8HAm0DYVEVlyGgkNFKJ3ylQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0enk0aA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04zy4h&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0l3q2",
+      "name": "Belo Horizonte",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -19.919052,
+        "longitude": -43.9386685
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmmv3HnN7pGS8UAuhA8QDTmSm6dJdjy9kOnO3-nw25TR4vPWgLZKLv9Rl2V8CWkiGPKPxRbhcinTbocfcheq8gEdopFHUfRQE5zmWyWw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBsM3Ey",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0l3q2&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/01k03r",
+      "name": "Córdoba",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -31.4200833,
+        "longitude": -64.1887761
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSacsJQRzeXr1ltqnZ2RnOZceUfLSEja5Gn-MEvtK82eAFcs9tidzUBlYJ-PuVheOLdvDmQkNSPvRykL8lVhSeWL0VTHFo-dKjvOqvKgg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxazAzcg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01k03r&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0bt6c",
+      "name": "Sucre",
+      "country": "Bolivia",
+      "gps_coordinates": {
+        "latitude": -19.0352912,
+        "longitude": -65.2592563
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_wBNVyBbt6ZC3Nbw8aMi1dXdmszP0HeJOeWUZ1oi_vpgmoCgabpRXlDIj-dYWSttlyfHBrEMpjVBdu5FhabilxYKtofprueOKjFgTiw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBidDZj",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0bt6c&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02v7h6",
+      "name": "Iquitos",
+      "country": "Peru",
+      "gps_coordinates": {
+        "latitude": -3.7437644,
+        "longitude": -73.2515532
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwF3CNTJMGe1n5io96CETThFVLbm7rYXFb2ORbYK_YTda2td-RS7CA5Fz6U7qq8fDqrLif8rGcOJv_4voQ-rUn9eL7vLCKstxkRjC41Q",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAydjdoNg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02v7h6&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02b84b",
+      "name": "Barranquilla",
+      "country": "Colombia",
+      "gps_coordinates": {
+        "latitude": 11.0041072,
+        "longitude": -74.8069813
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNDqscq2ag14PMSRij4jHHF6qFeYcTb5r4dYFf8ZwjtyIQ_yOn7ahz6AG-zQpoYFMmWUWO_8nnVInEaz9qKam2MPNrSV8dD_EEKR47rQ",
+      "destination_airport": {
+        "code": "BAQ"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 836,
+      "flight_duration": 392,
+      "number_of_stops": 1,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyYjg0Yg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02b84b&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02_9n",
+      "name": "Fortaleza",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -3.7327203,
+        "longitude": -38.5270134
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxD0-xXg38MgfrJQA3XVNj3k5svFA62RkfPoE_o2kPv8inPjKll3od9bcgxI80MlktIdCHUtotRV3CNEGk_Shb9Va8QcnvA2IrO_T1rg",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAyXzlu",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02_9n&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/07pt_m",
+      "name": "San Cristóbal Island",
+      "country": "Ecuador",
+      "gps_coordinates": {
+        "latitude": -0.8674715,
+        "longitude": -89.436391
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5LtvrKnjUpb_sO75clY00Afnb-fGp_6OObtqETieNm53F78StkTVBD1vg2X_LTKKy6sMgJ77tYaB6T55VO1ljQl6d-hEVDomS9ugZVw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA3cHRfbQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F07pt_m&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0442yh",
+      "name": "Foz do Iguaçu",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -25.5165101,
+        "longitude": -54.585403
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh3NeZbpReDToVi_Ub2UT28MomX4S0-ShHTOjS5zKBI0cpwzhjGuenpn1cOeXctrPpBYP-Pa-5OPAjpzOMMDabVKA3E_ak-zJfHV1Ikg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0NDJ5aA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0442yh&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fn_m",
+      "name": "Asunción",
+      "country": "Paraguay",
+      "gps_coordinates": {
+        "latitude": -25.2637399,
+        "longitude": -57.575926
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQb0lRXXdHWblYddGjzykUDCPt5PnFtYH14_tCsgXnn39gCha5ac1gveTtL7W5hG_2I002pdE_gktztKk7PsnYHcvlthnMv-DYNlrZ8Tg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbl9t",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fn_m&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/04bpfz",
+      "name": "Puerto Madryn",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -42.7636217,
+        "longitude": -65.0348311
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNh11jb0ur4x1vylOo7OWR0eCRTzbYuNP6YqEQp1YD-kzCfXhuIoN4YsOMJcU00G1GJim8skw4poW8fVvUpoZw_nbqHmPuzK2v1iEGtw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0YnBmeg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04bpfz&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/072rzg",
+      "name": "Puerto Iguazú",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -25.5965209,
+        "longitude": -54.5750309
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTouZJpEUvKVBz_mtXv7xcio4YzM1-UDaqZaGxShatFMLqRq6kG6O5LpO8jKXQHBlrOiwGxCRtL1UDK4aBERwtM4UMFTTBYAv7lW9pHsQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA3MnJ6Zw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F072rzg&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/031v35",
+      "name": "Santa Cruz de la Sierra",
+      "country": "Bolivia",
+      "gps_coordinates": {
+        "latitude": -17.798072,
+        "longitude": -63.1925079
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtJNHsAG01s7657Avf6LytDakDgwGWtSnJruE0tBpC4Xa28vTsnaxQOSR8pAiqH0tnI9-rGuNzuRpof9PwdLbDh4o07sT8b1lotCgZQA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzMXYzNQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F031v35&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/g/1pxyyzx3r",
+      "name": "Belém",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -1.4563432,
+        "longitude": -48.501299
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwHRRl1orbGI3BmqUu6yinH4yJHi5A9uir3I14JYwRxq2ja8pp5qYu2vIwYg4A3_qJL7QfS7wJaLidhpu1u6-AIrghLrfi4IHq5jRGpw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBEioQCAMSDC9nLzFweHl5engzcg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fg%2F1pxyyzx3r&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/06rc1w",
+      "name": "Uyuni",
+      "country": "Bolivia",
+      "gps_coordinates": {
+        "latitude": -20.4618174,
+        "longitude": -66.8215967
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1n_8DiK4WJuTyLOLSIuzLVPh8pFzPmiE0HdBSE9O7SuuBJ8HKMPfwPTmF4IM0-6ArwNmn-GqFpNd2L80tKr_GMHMf0XEvw_B95ziZeQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA2cmMxdw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06rc1w&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/03fxkl",
+      "name": "Puerto Montt",
+      "country": "Chile",
+      "gps_coordinates": {
+        "latitude": -41.4693622,
+        "longitude": -72.9424405
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-y10kzegqTbfSLP9f99D2vxgP92a5jbUeTFIcHEFNSdcicPbG4GfPXUsIoWlXI00jIgBmDsRl_Oa5ZaRDr5sgXrb6P7roL1_wM_rWXw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzZnhrbA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F03fxkl&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/043ggx",
+      "name": "San Andrés",
+      "country": "Colombia",
+      "gps_coordinates": {
+        "latitude": 12.576855,
+        "longitude": -81.705052
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrb1AEBhnaZEjj2s_5ufo-PSnwv8hSKlSw2a6qt9-KNwQemLGHJ0de40A2l_PDUnu-mf1dpKPrVOh7RecMjRYIekaaOr0ri8GXEaiBCA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0M2dneA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F043ggx&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02tb17",
+      "name": "Rosario",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -32.9587022,
+        "longitude": -60.6930416
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUVsY3XIljPyDBFFnmPbbVPq0a2di-dyNfmp6YAldOWeJkyvicHjrDu9KPxmlEl2prURBFjnRUnzd1trw5ZJUysWkt5hSk2vte_X4MjA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAydGIxNw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02tb17&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/03n6h_",
+      "name": "Antofagasta",
+      "country": "Chile",
+      "gps_coordinates": {
+        "latitude": -23.6509279,
+        "longitude": -70.3975022
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTys5MRMgl6HagI5uPys19Vcgp528Vz3LJJTYkip5yKDK6uu3NkV-uuNKW1V8BimdZMYN-YDA2t0FpRJOLG1cFeX3TFmU9v2SjCe6Loww",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzbjZoXw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F03n6h_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01zpkp",
+      "name": "São Luís",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -2.5306721,
+        "longitude": -44.2988947
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP_d5u855tj2m4AFZzVZPX53udypnL9TbnDhpeXj3zUVizeHtzYWpKYR2Ai59KI4CtaVz_wysqhteeRNF4NSMQyZIJlX7OWT874rjvVg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxenBrcA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01zpkp&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fnm3",
+      "name": "Georgetown",
+      "country": "Guyana",
+      "gps_coordinates": {
+        "latitude": 6.8012793,
+        "longitude": -58.1551255
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyOXKRStTSV4HlM8S-Q5CtybdUG27RM0Dmu6qsnag0KWhtvCCDpAOCGuDqOuklmG6sHovtVd9YST3Lpe1oLLbeNkw9hoirI9QP4d5y3w",
+      "destination_airport": {
+        "code": "GEO"
+      },
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "flight_price": 911,
+      "flight_duration": 547,
+      "number_of_stops": 1,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbm0z",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fnm3&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/04ssfh",
+      "name": "Iquique",
+      "country": "Chile",
+      "gps_coordinates": {
+        "latitude": -20.2414367,
+        "longitude": -70.1342598
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb5HvdVZm_xDaSxqBLdOWvVG3NS7jyzMM5X2mWQY0hODGO3bzwqXzRwOwvXh8vJj3Ye7bg-MCYpluB6pe6m4SLR3HesAGv6lBJ1uIcdw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0c3NmaA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04ssfh&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0fr_v",
+      "name": "Paramaribo",
+      "country": "Suriname",
+      "gps_coordinates": {
+        "latitude": 5.8520355,
+        "longitude": -55.2038278
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMVelHN9lifYe69mdGISz3K0dSV64Av5KIb-uZFbXtQI-_G3K7N9-XF-aLubpG6BElxiFWBZllfz1oaGqpOBC4S4TZkWmTYJBdsl_tbw",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmcl92",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fr_v&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/08dhbp",
+      "name": "San Martín de los Andes",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -40.1572103,
+        "longitude": -71.3524436
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMDZTswG_x7Esul63JfFceY833A0iLTKPYUog65ohGihr0NYv3jHFQd4yw3rgupV-xmCB5QjVReS1VS77_yGjr6ixQ9syXGNmummrYLQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZGhicA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F08dhbp&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/045y17",
+      "name": "La Serena",
+      "country": "Chile",
+      "gps_coordinates": {
+        "latitude": -29.9058174,
+        "longitude": -71.2501308
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhwKBQatFeO0eCuBSL96WeGkJEEY8ulDy5KF5OBYM7WaJ4s86lEnKWMXIa4icHOTMpo83lPLT9v31X1di8euEZXNB71DeOjAMiood3xA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0NXkxNw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F045y17&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/033yhk",
+      "name": "Cuiabá",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -15.5954635,
+        "longitude": -56.0925824
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGEDlwFlXQPw_rCaOueBzulsvy66ONGlctXdZzxDD-gnVkNnqRIo0UvSpKvTDztK5Zv9EDbOXZPH9_KsFbQtRvsSxT0oRs4vhhLi8-eA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzM3loaw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F033yhk&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/0cd9lt",
+      "name": "Baltra Island",
+      "country": "Ecuador",
+      "gps_coordinates": {
+        "latitude": -0.459667,
+        "longitude": -90.2713944
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_wi94js3mwaLOt33b-zSU_wnXt9WvRetXPToAuqA9zXz0rDIiimEa5Bqzpn2ctLVtD56BcYmraLNfHPxGlS7LIaa03_G8DreoNhlp3A",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBjZDlsdA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0cd9lt&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/g/11b6_k3v69",
+      "name": "Goiânia",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -16.6868491,
+        "longitude": -49.2707899
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXjDVxAzyhdwIZs2nCMjVjzq2aKFZNJjwH4c7mZDKvzcsBOiJ6V0xnRdGqiQTSzyfVLWzjuVScay_Nw3Ib2MF1LxEAljWr_Th3kSlLfw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBEyoRCAMSDS9nLzExYjZfazN2Njk",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fg%2F11b6_k3v69&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/02f5jb",
+      "name": "San Miguel de Tucumán",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -26.8082848,
+        "longitude": -65.2175903
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3Bo-Qdk-6MYBGOj4UDUeCSEM2MbAjPA7-D02G_Wf9nYRQq0MN8r-qKO1AkYrg8d3f6ChBQ44fnk8LzD2YRvwt0Y7bGYQKTnsBJAvAHQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyZjVqYg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02f5jb&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/02bff9",
+      "name": "Porto Seguro",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -16.4443537,
+        "longitude": -39.0653656
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTr1FU8BT1STvYMB30JtsnXy8RUiAikbIbBqFOyQQk2cQeV3t2esrVjemkdaPKgquza6WWuL1yEkX4pDGrTOasvtRKU_LXplzHs1jXGXA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyYmZmOQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02bff9&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/02wpwv",
+      "name": "Piura",
+      "country": "Peru",
+      "gps_coordinates": {
+        "latitude": -5.1782884,
+        "longitude": -80.6548882
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQEgDva7_oM0zZUmQ32GcghqaVl7wqXfnP6Ol3-uKOeHFeJ9mFSbl7B5yPVoF4t7kln87wiI4K8F_rArOVHrp5GhnIWakcUJX9TbZMNues",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyd3B3dg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02wpwv&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0k18k",
+      "name": "Concepción",
+      "country": "Chile",
+      "gps_coordinates": {
+        "latitude": -36.8201352,
+        "longitude": -73.0443904
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqDX0yBoZO0BAkist8WTXHvj0gfOyc0-__TUuH6p1LAxSWo0qGed5-Uf1I4bWr8tE-1p4FycoLjE2bD9ypiVdhYRxlmjv3WuWQ7dOImw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBrMThr",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0k18k&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01hy84",
+      "name": "Aracaju",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -10.9265404,
+        "longitude": -37.0731147
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBi9o8Zl5ciVCRFlCNlXs3BWAfC-Ehs6bOb2zxleDXgpaYWJ7oua-ll5iaXDAs_YqjLiGoFYRJzUgIoZ3RkhtGzZ7FYlBq9GfrJ11o0Q",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxaHk4NA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01hy84&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/01rjhh",
+      "name": "Temuco",
+      "country": "Chile",
+      "gps_coordinates": {
+        "latitude": -38.7366286,
+        "longitude": -72.5949577
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTL59D4wggJjZcXKsGaO0A-NOGYJcVC8TLVRcSJOUEFZRZYRJMkTFeY2f87lifU6Hw2wGnd6Fnyod_AB5b200pVfbB1mr0QRGuVzF5cCg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxcmpoaA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01rjhh&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0swjk",
+      "name": "Leticia",
+      "country": "Colombia",
+      "gps_coordinates": {
+        "latitude": -4.203165,
+        "longitude": -69.935907
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvNj8FDWePMnvHtdYRneriZi28_jo2f78wV3rMlzAJNLskSZKghY6hKu7X3NADDvqiso5yS8n38xHl-baUKdkSBUVuauVl4MfzEa5goA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBzd2pr",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0swjk&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/033d7l",
+      "name": "Manta",
+      "country": "Ecuador",
+      "gps_coordinates": {
+        "latitude": -0.9676533,
+        "longitude": -80.7089101
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQurLGoOb9fuuW3LxRvMs_np_4aAKADWJAJsMyLib41zNHfxOO6EptLwkxTgx98eT29I8p9yGd_kW6IJINForBbhEyLe_C4oiAvmZtJXQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzM2Q3bA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F033d7l&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/02b0__",
+      "name": "Teresina",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -5.0810984,
+        "longitude": -42.774291
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfmFP-ufTW-tzZg8vOCKVIgFlzgldJFvvtUZK7lyIP23a-25hCnJnE1AOzjj1uem7lKFsjEO5U8SIXsL1DkGMWFK1rTKzZasuKBCMB7w",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyYjBfXw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02b0__&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/03dz5q",
+      "name": "Macapá",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": 0.0405217,
+        "longitude": -51.0560957
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkP1RPupd2VBzx-jZ-eRwyFFiqrINbvMO_LWAcYI6pzj8zw11Wnsyhq-oHRt39isI5x9xP17WrF4kCbWM1Xza8d97z3zKPoHcYNAfNww",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzZHo1cQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F03dz5q&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/036yj_",
+      "name": "Comodoro Rivadavia",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -45.8656149,
+        "longitude": -67.4822429
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4yjBjIBQcx47n09wF7cXCfi4Vy5aXmeJwhESZsdrV9J4-F_1Op5U0Sbb8ndf3zTdfUHH8n_4usKcjX-l5O8DV6i02gnPAwj0swfr2hA",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzNnlqXw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F036yj_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/03c_65",
+      "name": "Santarém",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -2.4406918,
+        "longitude": -54.7136192
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKL7zoLxUD3_UHLoqLG3IvjZBL6OTkmkucPaCVeBIcWmHk66EpA09-rlFSs-BHuyHluPF3cg-D_H9m5HnZNV4322NJgqM_nS6vC3XuJQ",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzY182NQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F03c_65&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/02tb9z",
+      "name": "Rio Gallegos",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -51.622476,
+        "longitude": -69.2162439
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQjQOKHI_OzkTnbF7-Vw3ZP8niV2HUjRtQqxppzFJF1EgPRCo-4o0LDGZwNvlJH71z7COm-B5swH9bIAoT2-YWQdhXXqlxnboW0Lh_1ng",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAydGI5eg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02tb9z&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0376l8",
+      "name": "Trelew",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -43.2493016,
+        "longitude": -65.3076351
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTfMkgVakglgDxWrUcGpih9qGo0pcJCZZqjxyFRfbO0Ywe5HuGD0qA-A_3PTihKT4AKpEOzf1-00cjyN1k6mnYQpCtkSWgemD6qKFKzrw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzNzZsOA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0376l8&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/033b_r",
+      "name": "Boa Vista",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": 2.8206339,
+        "longitude": -60.6737553
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRtCKdaklPGgvdW0dJHBt6PstrKZ6Oxk0WJcuQpReu1-R2HNBfBYojBHu1IAUOWwm2qvBndH_oZmB4PrR7QqRcowPdj4gjJS4EUjq9K0A",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzM2Jfcg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F033b_r&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/03dz8s",
+      "name": "Rio Branco",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -9.9740249,
+        "longitude": -67.8098191
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcR_59kjf06zlGG4mvCMamOUDT4uglRy7fJ_RAnDQDOc4sJLymld4YC-q2mQ8Zu7ZjMnhwt0ObGRCejLgfxmd0VVtdT3pp5oVJmnKhADNg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzZHo4cw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F03dz8s&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/078lsb",
+      "name": "Parintins",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -2.6319989,
+        "longitude": -56.7331138
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSomtC0X6zPftgaOKUui047MbjB_H2etHvhXV5HUtL6hDxrNI0QXWEIZOznSYRJxZFki_Tz4DTe5X8ilVmMylhzUb_LcalPdCVbWTXm-w",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-21",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE0agcIARIDQ0xUGhUSCjIwMjctMDMtMjFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA3OGxzYg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F078lsb&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&outbound_date=2027-03-14&return_date=2027-03-21&type=1"
+    },
+    {
+      "destination_id": "/m/03t9s7",
+      "name": "Rio Grande",
+      "country": "Argentina",
+      "gps_coordinates": {
+        "latitude": -53.7860374,
+        "longitude": -67.7002243
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRwHI_pbTyCxhNmjFcyTLu1DoE0knZiYgT5glWC_GKxgfFetz7Er7oeoBtwIwL3KVr6Ca-3JCBr_KiCbXUVPIyp_SvsHBx2qgrKCK1yYdc",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzdDlzNw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F03t9s7&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/09by84",
+      "name": "Sinop",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -11.8543783,
+        "longitude": -55.5102602
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQNnLPInJwB3sC3zx4Xat9ip0Zf76q6n9h1VZRupveAYcE_3OwvsqrO-eCdyN-QRqEVkf2f9HF2ZR1q-kjP57-2dJiUjip59deb_M-X0w",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5Ynk4NA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F09by84&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/08f35k",
+      "name": "Rondonópolis",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -16.469331,
+        "longitude": -54.6284739
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTK7-Nq7_1Pw3tTeHAqf0lSf4wRZcfHm64a8tmGgzKipzYEesmKWTQh7bsOy75GBxHBlN40AmufHQ1UzF5MDPN08VKaOK1EmWMGRr7Ge18",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZjM1aw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F08f35k&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    },
+    {
+      "destination_id": "/m/0f6__m",
+      "name": "Alta Floresta",
+      "country": "Brazil",
+      "gps_coordinates": {
+        "latitude": -9.8682193,
+        "longitude": -56.0834811
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcS9Gt9JkUw1zsaMGLKzoxmjmaRXfHHiqVGetu3ylnAzNDZnlGtwYWgdJGm-YOBOmaoE57DGr2QTdXOIf6EjrvmWMwYoSnoJKe6J0qjJbg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBmNl9fbQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0f6__m&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&type=1"
+    }
+  ]
+}

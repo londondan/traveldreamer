@@ -1,0 +1,1583 @@
+{
+  "search_metadata": {
+    "id": "6b0c69e49bc9c95e6334745f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/kw5qiXf1vupjj2NA-h7Ih9SGGN3srCHwfzcB2-81dNk/6b0c69e49bc9c95e6334745f.json",
+    "markdown_endpoint": "https://serpapi.com/searches/kw5qiXf1vupjj2NA-h7Ih9SGGN3srCHwfzcB2-81dNk/6b0c69e49bc9c95e6334745f.md",
+    "created_at": "2026-11-29 18:07:32 UTC",
+    "processed_at": "2026-11-29 18:07:32 UTC",
+    "google_travel_explore_url": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAKCAQIQApgBAQ",
+    "raw_html_file": "https://serpapi.com/searches/kw5qiXf1vupjj2NA-h7Ih9SGGN3srCHwfzcB2-81dNk/6b0c69e49bc9c95e6334745f.html",
+    "prettify_html_file": "https://serpapi.com/searches/kw5qiXf1vupjj2NA-h7Ih9SGGN3srCHwfzcB2-81dNk/6b0c69e49bc9c95e6334745f.prettify",
+    "total_time_taken": 8.18
+  },
+  "search_parameters": {
+    "engine": "google_travel_explore",
+    "hl": "en",
+    "gl": "us",
+    "type": "1",
+    "departure_id": "CLT",
+    "month": "0",
+    "travel_duration": 2,
+    "adults": 1,
+    "currency": "USD"
+  },
+  "destinations": [
+    {
+      "destination_id": "/m/0f2v0",
+      "name": "Miami",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 25.7616798,
+        "longitude": -80.1917902
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhlHkMsMziRb7h4PsDzIzUkoDmYShx02v4iBLFDtotsN9Ax1mGEk9Vs97xFoAnGmkK_NRKJtJVBu45TUJ_LBwFPOWqAgpbzSPadIoSpw",
+      "destination_airport": {
+        "code": "FLL"
+      },
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-19",
+      "flight_price": 43,
+      "flight_duration": 141,
+      "number_of_stops": 0,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTExagcIARIDQ0xUGhUSCjIwMjctMDEtMTlyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmMnYw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0f2v0&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-11&return_date=2027-01-19&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0rj0z",
+      "name": "Fort Lauderdale",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 26.1224386,
+        "longitude": -80.1373174
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGUA9rFhtXj4X_bvaO_xWVrp6z-SwvEZLEtvwgYFJWyM7hAVl-2XcIvIQKijTZgfssNT5OkFP7iAye7vkmkP-QL671RNajzTMX4C6hKg",
+      "destination_airport": {
+        "code": "FLL"
+      },
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-19",
+      "flight_price": 43,
+      "flight_duration": 141,
+      "number_of_stops": 0,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTExagcIARIDQ0xUGhUSCjIwMjctMDEtMTlyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzByajB6",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0rj0z&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-11&return_date=2027-01-19&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0cv3w",
+      "name": "Las Vegas",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 36.171563,
+        "longitude": -115.1391009
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu92znS_LNcf-AXv--tTB8NqlNSESpb9FmWerXxvY1AJRwqHluyG2zDEgBLgxVEVWpuYPwEE2JVxB0MhBzOU_YK6AXQfqD-Il3YAovBg",
+      "destination_airport": {
+        "code": "LAS"
+      },
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-20",
+      "flight_price": 327,
+      "flight_duration": 408,
+      "number_of_stops": 1,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTExagcIARIDQ0xUGhUSCjIwMjctMDEtMjByBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjdjN3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0cv3w&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-11&return_date=2027-01-20&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/030qb3t",
+      "name": "Los Angeles",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 34.0549076,
+        "longitude": -118.242643
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTARk3fg4JrXocEwFZ__Vu1gTQq_0fAQykb5FfW16JDWxFEvSzsdWXG8thXEjtdTNrnGpD6L0OVyiRFQb3xGcQk6R1qWqf3S-SjvkZccA",
+      "destination_airport": {
+        "code": "LAX"
+      },
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-16",
+      "flight_price": 257,
+      "flight_duration": 421,
+      "number_of_stops": 1,
+      "airline": "Delta",
+      "airline_code": "DL",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA5agcIARIDQ0xUGhUSCjIwMjctMDEtMTZyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBECoOCAMSCi9tLzAzMHFiM3Q",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F030qb3t&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-09&return_date=2027-01-16&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/01cx_",
+      "name": "Boston",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 42.3555076,
+        "longitude": -71.0565364
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0Ijatew2hxV7jkGPAsiRB3H6Re26hsTSKIbl1Vlr-M6UhlpRY7lT9qi_6dpEY7pVOrIAsm2jRfiXY6iHIkMUjjxmZdGPGR1plRHOtzA",
+      "destination_airport": {
+        "code": "BOS"
+      },
+      "start_date": "2027-02-08",
+      "end_date": "2027-02-17",
+      "flight_price": 316,
+      "flight_duration": 235,
+      "number_of_stops": 1,
+      "airline": "Frontier and Southwest",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTA4agcIARIDQ0xUGhUSCjIwMjctMDItMTdyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxY3hf",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01cx_&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-02-08&return_date=2027-02-17&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0f2tj",
+      "name": "New Orleans",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 29.9508941,
+        "longitude": -90.0758356
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKcy-JaJJGCVBb1Pkn7ORTrgBF93OIwDFCc3JU32Ka5bfQK0h-llHXP5vIKLXqHXYUya-E6Bw_m-JWEePfd2zQ8SMJhLYy-nyW5g6LzQ",
+      "destination_airport": {
+        "code": "MSY"
+      },
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-20",
+      "flight_price": 447,
+      "flight_duration": 124,
+      "number_of_stops": 0,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTEzagcIARIDQ0xUGhUSCjIwMjctMDMtMjByBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmMnRq",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0f2tj&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-03-13&return_date=2027-03-20&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0d9jr",
+      "name": "Seattle",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 47.6061389,
+        "longitude": -122.3328481
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSAiBpSv2yUgizRXFmwGP3MTh6M7DGi6u5WgjN5zbRJ9jD42_UzeQNdCTyuPiU5fj8jF1Podav6__a_A",
+      "destination_airport": {
+        "code": "SEA"
+      },
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-27",
+      "flight_price": 450,
+      "flight_duration": 495,
+      "number_of_stops": 1,
+      "airline": "Frontier and Southwest",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTIwagcIARIDQ0xUGhUSCjIwMjctMDItMjdyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkOWpy",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0d9jr&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-02-20&return_date=2027-02-27&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0d6lp",
+      "name": "San Francisco",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 37.7749295,
+        "longitude": -122.4194155
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb3M4B-mwVbnbCg6A-uHJ50Yqot_FqJt5CFqZ05KpfufPCKnMWlqgbieVpj1kd7zhr8xgADYXDvTFPuFz9z_Po42wjClju7n8vBoFD9A",
+      "destination_airport": {
+        "code": "SFO"
+      },
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-17",
+      "flight_price": 388,
+      "flight_duration": 466,
+      "number_of_stops": 1,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTExagcIARIDQ0xUGhUSCjIwMjctMDEtMTdyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkNmxw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0d6lp&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-11&return_date=2027-01-17&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/02_286",
+      "name": "New York",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 40.7127753,
+        "longitude": -74.0059728
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSy0LlOnvIOKZvVBa0YMy-1LPf54ANwcklVvu2RrMCQaCFtmMJmktOtpCLF8ax9ZPKSjInoe3DlCOfBKpmC53nnRpMtZ5qDHyCZJzRPg",
+      "destination_airport": {
+        "code": "LGA"
+      },
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-20",
+      "flight_price": 108,
+      "flight_duration": 111,
+      "number_of_stops": 0,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTExagcIARIDQ0xUGhUSCjIwMjctMDEtMjByBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyXzI4Ng",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02_286&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-11&return_date=2027-01-20&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/013yq",
+      "name": "Atlanta",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 33.7501275,
+        "longitude": -84.3885209
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJcNkmexDz0rCu-7-0YJxrxK3NHqgqxUPA1C0qPvCDWhAnwiP19PFPLWtxsLqtWO_AeB7NxseBEBBvUeZ2yKofiZWde-xYITCvjffRew",
+      "destination_airport": {
+        "code": "ATL"
+      },
+      "start_date": "2027-02-27",
+      "end_date": "2027-03-08",
+      "flight_price": 115,
+      "flight_duration": 404,
+      "number_of_stops": 1,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTI3agcIARIDQ0xUGhUSCjIwMjctMDMtMDhyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxM3lx",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F013yq&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-02-27&return_date=2027-03-08&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0dclg",
+      "name": "Philadelphia",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 39.9525839,
+        "longitude": -75.1652215
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT07F49RT1tqvCRdJ-7cG65bnbxsNJOZt2niYKz6rJvRCen3Z8E3biDPAfqVImpyItLoMeyTgQTFLgTZ2hkWffzaggtG4CkYtVX5VpsaQ",
+      "destination_airport": {
+        "code": "PHL"
+      },
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-18",
+      "flight_price": 142,
+      "flight_duration": 104,
+      "number_of_stops": 1,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA5agcIARIDQ0xUGhUSCjIwMjctMDEtMThyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkY2xn",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0dclg&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-09&return_date=2027-01-18&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/02cl1",
+      "name": "Denver",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 39.7392358,
+        "longitude": -104.990251
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQsldpQbHhRtEH2RkyVQPYzYmB9kzqzGZkO6MMgyiAMU6XGtCpyu-O1x7V0-GV9HyUUnMZNOY53zXEkCaT5z97sj5r45K4JLAGw3zR7g",
+      "destination_airport": {
+        "code": "DEN"
+      },
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-29",
+      "flight_price": 228,
+      "flight_duration": 235,
+      "number_of_stops": 0,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTIyagcIARIDQ0xUGhUSCjIwMjctMDEtMjlyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAyY2wx",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02cl1&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-22&return_date=2027-01-29&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/071vr",
+      "name": "San Diego",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 32.715738,
+        "longitude": -117.1610838
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWdRnCnA_7DkojrSakc7HFLSxr7nUHYpZMHwUnc6h0Gdge67NClnTorOL-Daze0sXU3QOgG5mAK9MsEq-EM6hk1PvnQzRJLjN1Neepkg",
+      "destination_airport": {
+        "code": "SAN"
+      },
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-25",
+      "flight_price": 404,
+      "flight_duration": 438,
+      "number_of_stops": 1,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTE5agcIARIDQ0xUGhUSCjIwMjYtMTItMjVyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3MXZy",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F071vr&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-19&return_date=2026-12-25&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/05jbn",
+      "name": "Nashville",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 36.1626638,
+        "longitude": -86.7816016
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYmdqtS9aVjruOTl7F-iplOC2NZJpJRsa-Fpcx_Csa_r4_Di3IUUgcK54uCn8Dl8Rdk9CNiQgkw1IllIx8p4Q6NXQXifrZk2lH8iTItQ",
+      "destination_airport": {
+        "code": "BNA"
+      },
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-13",
+      "flight_price": 234,
+      "flight_duration": 304,
+      "number_of_stops": 1,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDQ0xUGhUSCjIwMjctMDEtMTNyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1amJu",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F05jbn&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-07&return_date=2027-01-13&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0ply0",
+      "name": "Orlando",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 28.5383832,
+        "longitude": -81.3789269
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcS3xnYk_lGP7Z8SnXNwAITWUnFAzk9EgdltcnifbUZ4YmM98UmHYrvAcE2BdOo4UqiROPXA25uWGlUJbglqLWoptWA76kEGZm09ppMA8A",
+      "destination_airport": {
+        "code": "MCO"
+      },
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-09",
+      "flight_price": 75,
+      "flight_duration": 111,
+      "number_of_stops": 0,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTAzagcIARIDQ0xUGhUSCjIwMjYtMTItMDlyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBwbHkw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0ply0&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-03&return_date=2026-12-09&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/01_d4",
+      "name": "Chicago",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 41.88325,
+        "longitude": -87.6323879
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJMxpnOjhPrxERWX-ArNulerDUMCP8pP6LE52vhHPK3QhmiftGGZsUyHM7HQ_Z8Ja1ZkAWje5IDSzlz3rianoBqOBuatJwnj4pUyEZlA",
+      "destination_airport": {
+        "code": "ORD"
+      },
+      "start_date": "2027-02-15",
+      "end_date": "2027-02-23",
+      "flight_price": 268,
+      "flight_duration": 139,
+      "number_of_stops": 1,
+      "airline": "Frontier and United",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTE1agcIARIDQ0xUGhUSCjIwMjctMDItMjNyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxX2Q0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01_d4&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-02-15&return_date=2027-02-23&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0rh6k",
+      "name": "Washington, D.C.",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 38.9072873,
+        "longitude": -77.0369274
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG0OK4wTkRsqDVobvhtBOPZMDsUETpgJ7jPzOA--4D-HL-0BVkyp4S9gvw7CBWMKyfFVS0lLRn7pmR-Q",
+      "destination_airport": {
+        "code": "BWI"
+      },
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-06",
+      "flight_price": 178,
+      "flight_duration": 90,
+      "number_of_stops": 1,
+      "airline": "Frontier and Southwest",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTMxagcIARIDQ0xUGhUSCjIwMjctMDEtMDZyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzByaDZr",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0rh6k&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-31&return_date=2027-01-06&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0vzm",
+      "name": "Austin",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 30.267153,
+        "longitude": -97.7430608
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzygn7hi_n902Emd0nYwScfyBxJanvyQKi2mxcoNgMS1BsOwBhKzucEGHtmGxgveqcvsadXDC0xRr4G-nyuBML3jn9kyI6HmFuP6TD2Q",
+      "destination_airport": {
+        "code": "AUS"
+      },
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-28",
+      "flight_price": 395,
+      "flight_duration": 300,
+      "number_of_stops": 1,
+      "airline": "Frontier and Southwest",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTIwagcIARIDQ0xUGhUSCjIwMjYtMTItMjhyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzB2em0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0vzm&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-20&return_date=2026-12-28&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0h7h6",
+      "name": "Toronto",
+      "country": "Canada",
+      "gps_coordinates": {
+        "latitude": 43.6548253,
+        "longitude": -79.388447
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYoaDkFWO8Zv4BUtmfOHDd3QvGJZci9lqWZfFVV90hiu-LIfCYQxG7KdPHrsY1qybwY_7HsDhO2sgzed6ynG04_NxiRZQlZhjUvR8K3A",
+      "destination_airport": {
+        "code": "YYZ"
+      },
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-25",
+      "flight_price": 473,
+      "flight_duration": 129,
+      "number_of_stops": 0,
+      "airline": "American and Air Canada",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTE3agcIARIDQ0xUGhUSCjIwMjYtMTItMjVyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoN2g2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0h7h6&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-17&return_date=2026-12-25&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/02frhbc",
+      "name": "Portland",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 45.515232,
+        "longitude": -122.6783853
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9DFzK-XeKaBSFxXbFROGXsZk7YZGHoTAQxZ43-PVeL_gYPJj025sdmGi6uV1CeeQy8Q9I1QkSIwIqPOH6T2bj5oZEpHLGhRS8fYqWGw",
+      "destination_airport": {
+        "code": "PDX"
+      },
+      "start_date": "2027-01-28",
+      "end_date": "2027-02-04",
+      "flight_price": 442,
+      "flight_duration": 455,
+      "number_of_stops": 1,
+      "airline": "Frontier and Southwest",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTI4agcIARIDQ0xUGhUSCjIwMjctMDItMDRyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBECoOCAMSCi9tLzAyZnJoYmM",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02frhbc&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-28&return_date=2027-02-04&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/052p7",
+      "name": "Montreal",
+      "country": "Canada",
+      "gps_coordinates": {
+        "latitude": 45.5018869,
+        "longitude": -73.5673919
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfgyOr7-LOIbU9sq3k1psofK9TzTDkBTb0xIO3dRQqY9MaHbXRNHOt2qF0UJpQjc9iapxjWubyLGUKMxcZ2-TGJgp6kwof9VTORjzJgQ",
+      "start_date": "2027-04-08",
+      "end_date": "2027-04-14",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTA4agcIARIDQ0xUGhUSCjIwMjctMDQtMTRyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1MnA3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F052p7&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-04-08&return_date=2027-04-14&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/03l2n",
+      "name": "Houston",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 29.7600771,
+        "longitude": -95.3701108
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLSVtDuQcEdJJS8RjGeZ5FuHs5RjCwjfwibZIvdVAvcV1TKpYtARXx7kWVQoPKbpKoEqcNtBRZsQ98h3-PnOGuNsC2fni2txiMCMVrtQ",
+      "destination_airport": {
+        "code": "IAH"
+      },
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-12",
+      "flight_price": 187,
+      "flight_duration": 185,
+      "number_of_stops": 1,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA0agcIARIDQ0xUGhUSCjIwMjctMDEtMTJyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAzbDJu",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F03l2n&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-04&return_date=2027-01-12&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0gkgp",
+      "name": "Charleston",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 32.7833163,
+        "longitude": -79.9319664
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4s_H-QqeKok5hV6x-tqeaEaLYiztFQXNrD2hNAylocLI0sqj55HcKwfc1EACnuEbG0Qm_vyAtu4eyl--uojll1kBR-4pOD6H9gevaYw",
+      "destination_airport": {
+        "code": "CHS"
+      },
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-23",
+      "flight_price": 347,
+      "flight_duration": 64,
+      "number_of_stops": 0,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTE3agcIARIDQ0xUGhUSCjIwMjYtMTItMjNyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBna2dw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0gkgp&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-17&return_date=2026-12-23&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0f2rq",
+      "name": "Dallas",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 32.7766642,
+        "longitude": -96.7969879
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbHmpLzR2Njm15dx_j_L2njPjHSZULRbl9LdB_Qb_PGQrfiGVRO1sDN3t7J6Aa3QfouUysAO42bmCdvJUpOfb4exFPDt1qQqzuA6EQKA",
+      "destination_airport": {
+        "code": "DFW"
+      },
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-13",
+      "flight_price": 189,
+      "flight_duration": 200,
+      "number_of_stops": 1,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTA2agcIARIDQ0xUGhUSCjIwMjctMDItMTNyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmMnJx",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0f2rq&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-02-06&return_date=2027-02-13&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0f2w0",
+      "name": "San Antonio",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 29.4251905,
+        "longitude": -98.4945922
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEIUBJuIa1h9KQZlupmYHjs3ViSKJXgwqJbgVbY8qU5Rxt2_HKYcscF3Up5govUW7oC6Y-7L4jTLEufYu12RcsM5ysiQq0ZkGvuvmi0w",
+      "destination_airport": {
+        "code": "SAT"
+      },
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-16",
+      "flight_price": 334,
+      "flight_duration": 310,
+      "number_of_stops": 1,
+      "airline": "Frontier and Southwest",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA5agcIARIDQ0xUGhUSCjIwMjctMDEtMTZyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmMncw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0f2w0&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-09&return_date=2027-01-16&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0d35y",
+      "name": "Phoenix",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 33.4482948,
+        "longitude": -112.0725488
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzlmJiBnd1MroBffESp3yiYMSOJntlzNPNwMWnn8SG8TKG_op8z3qXHfXbXFK_cIZCqboMa7FepMb_orcjRaUKjtnQffWJzlBVP1NY2g",
+      "destination_airport": {
+        "code": "PHX"
+      },
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-25",
+      "flight_price": 360,
+      "flight_duration": 410,
+      "number_of_stops": 1,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTE5agcIARIDQ0xUGhUSCjIwMjYtMTItMjVyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkMzV5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0d35y&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-19&return_date=2026-12-25&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0pmp2",
+      "name": "Québec City",
+      "country": "Canada",
+      "gps_coordinates": {
+        "latitude": 46.8130816,
+        "longitude": -71.2074596
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSe7Tz7T61AzbmX7RmAAA2tEeTrwOn_vBoUiWiqyhqZL8gNGCs-8Yu6fAWOYKCDxuyEGYsNgbAWnn57hg",
+      "destination_airport": {
+        "code": "YQB"
+      },
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-06",
+      "flight_price": 572,
+      "flight_duration": 280,
+      "number_of_stops": 1,
+      "airline": "Air Canada and United",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTMxagcIARIDQ0xUGhUSCjIwMjctMDEtMDZyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBwbXAy",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0pmp2&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-31&return_date=2027-01-06&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0n1rj",
+      "name": "Tampa",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 27.9516896,
+        "longitude": -82.4587527
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOnQ4SLeJ6rvncy6TM9KXTzObp3W6fobZgCHZCiXr6jqGl9FLcAUmqyvJjf6M3tAyq96hwIaSXec0UlqRbr3w339cc0anHQkA_UQ8MMA",
+      "destination_airport": {
+        "code": "TPA"
+      },
+      "start_date": "2026-12-26",
+      "end_date": "2027-01-02",
+      "flight_price": 345,
+      "flight_duration": 103,
+      "number_of_stops": 0,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTI2agcIARIDQ0xUGhUSCjIwMjctMDEtMDJyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBuMXJq",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0n1rj&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-26&return_date=2027-01-02&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0lhn5",
+      "name": "Savannah",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 32.0808989,
+        "longitude": -81.091203
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5ZdAU76v-frdvr-isrCstY-8DpZqEP3Bt_84GHkeWxizmtspFV3Z0vJncwATMOyjY9g1i6ZpunrWYqkRbNSk6ATf30XFmFALIrm_4Sg",
+      "destination_airport": {
+        "code": "SAV"
+      },
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-23",
+      "flight_price": 347,
+      "flight_duration": 74,
+      "number_of_stops": 0,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTE3agcIARIDQ0xUGhUSCjIwMjYtMTItMjNyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBsaG41",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0lhn5&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-17&return_date=2026-12-23&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0ydpd",
+      "name": "Asheville",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 35.5975104,
+        "longitude": -82.5460563
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcQ7ZgSGr640hyrtlnlpztG-GnlAeHnhWeVnAyRpkVzYiOuBdv41Y7hK8uTf99U8Ge79Lg_j5ijt42scpiayOWswHMnInYwnGz5rhwnA",
+      "destination_airport": {
+        "code": "AVL"
+      },
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-12",
+      "flight_price": 405,
+      "flight_duration": 65,
+      "number_of_stops": 0,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTA1agcIARIDQ0xUGhUSCjIwMjYtMTItMTJyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzB5ZHBk",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0ydpd&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-05&return_date=2026-12-12&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/06wxw",
+      "name": "St. Louis",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 38.627428,
+        "longitude": -90.1982439
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm5EIlNrFutoEkhQH8N1azti53oHilYxZt7boDU_53GmLNDFPxjvGCQT6xPC9aWKzQDmJSGlJvxWpu0QgAPPvy3ov4vvRvgNPGFEu2Og",
+      "destination_airport": {
+        "code": "STL"
+      },
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-06",
+      "flight_price": 247,
+      "flight_duration": 123,
+      "number_of_stops": 0,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTMxagcIARIDQ0xUGhUSCjIwMjctMDEtMDZyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2d3h3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06wxw&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-31&return_date=2027-01-06&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0r3tq",
+      "name": "Palm Springs",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 33.8232286,
+        "longitude": -116.5106191
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZLfw77kgP57dLOlr76GJKYRmeIF5hTxOmAmw9ov85f6blQYZjITWwclDPFIgetF8ddW9I1WG8xGEwuFHNmid0Gty7veh90LJoT6EeEg",
+      "destination_airport": {
+        "code": "PSP"
+      },
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-16",
+      "flight_price": 267,
+      "flight_duration": 438,
+      "number_of_stops": 1,
+      "airline": "United",
+      "airline_code": "UA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA5agcIARIDQ0xUGhUSCjIwMjctMDEtMTZyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzByM3Rx",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0r3tq&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-09&return_date=2027-01-16&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/05ksh",
+      "name": "Ottawa",
+      "country": "Canada",
+      "gps_coordinates": {
+        "latitude": 45.4200572,
+        "longitude": -75.7003397
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIqq_MlCKzxi1sK6K0N71EoXQiiPemuYdwP3p7UD051XU9vauNeBXf1ojWfJmeL46ByVJV6g2chFLM7NQc4YefQujpxAYNw5bQupyKQg",
+      "destination_airport": {
+        "code": "YOW"
+      },
+      "start_date": "2027-02-11",
+      "end_date": "2027-02-17",
+      "flight_price": 663,
+      "flight_duration": 312,
+      "number_of_stops": 1,
+      "airline": "Air Canada and United",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTExagcIARIDQ0xUGhUSCjIwMjctMDItMTdyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1a3No",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F05ksh&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-02-11&return_date=2027-02-17&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0rp46",
+      "name": "Key West",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 24.5550593,
+        "longitude": -81.7799871
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoYB2Afxu8S4OgK498fWik9FjhEeP91eN3JUni8rtygCFIm247nE2Ii_0MsUkJU_397-79jgxCsSdH97jKmUJ4r02PmIS8iNx3t1zR6Q",
+      "destination_airport": {
+        "code": "EYW"
+      },
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-09",
+      "flight_price": 595,
+      "flight_duration": 133,
+      "number_of_stops": 0,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTAyagcIARIDQ0xUGhUSCjIwMjctMDEtMDlyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBycDQ2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0rp46&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-02&return_date=2027-01-09&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/068p2",
+      "name": "Pittsburgh",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 40.4386612,
+        "longitude": -79.9972352
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7FzfDWvHEzYO5jDepcC48LM2Mu_9EFkRQYPbCA1UjHJIdvh51KElSTx5UD7F7m71NA6YYdjcgkXgNg5i9AYeOoSTVdFQ0exvTB_s6Ag",
+      "destination_airport": {
+        "code": "PIT"
+      },
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-09",
+      "flight_price": 290,
+      "flight_duration": 86,
+      "number_of_stops": 1,
+      "airline": "American and Frontier",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTMxagcIARIDQ0xUGhUSCjIwMjctMDEtMDlyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2OHAy",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F068p2&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-31&return_date=2027-01-09&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/094jv",
+      "name": "Baltimore",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 39.2905023,
+        "longitude": -76.6104072
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVbSvuQzxS9gWvhPMwASEAQ4pN9RC1bauyj3AOj6DuANiG8_DA5S-R5GgpEILE0I6PjHHPeHJ7Dv8pf9lVo_gKDKk0RGfOoec2EBcGIw",
+      "destination_airport": {
+        "code": "BWI"
+      },
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-06",
+      "flight_price": 178,
+      "flight_duration": 90,
+      "number_of_stops": 1,
+      "airline": "Frontier and Southwest",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTMxagcIARIDQ0xUGhUSCjIwMjctMDEtMDZyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5NGp2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F094jv&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-31&return_date=2027-01-06&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0r62v",
+      "name": "Santa Barbara",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 34.420285,
+        "longitude": -119.698935
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDVUmAzCFNn5ffTIXtxBs6cMqiJ3HpOIpP7KtHIqOVvoxM93d4DRFfqNU27M0aMbAuimHcjkIp8l31qI-T_WRKaA",
+      "destination_airport": {
+        "code": "SBA"
+      },
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-13",
+      "flight_price": 503,
+      "flight_duration": 553,
+      "number_of_stops": 2,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDQ0xUGhUSCjIwMjctMDEtMTNyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzByNjJ2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0r62v&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-07&return_date=2027-01-13&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0f2r6",
+      "name": "Salt Lake City",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 40.7605601,
+        "longitude": -111.8881397
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgCBt43Y9JWMNW7T-saSrEKCXAGtyEp3EC63ucyjKW1yxbPJExTfr2UtuuHr63TFw9reStlMMfdoBNVN4eAaMnKiJKzTWZa-9ge4W1QA",
+      "destination_airport": {
+        "code": "SLC"
+      },
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-27",
+      "flight_price": 347,
+      "flight_duration": 390,
+      "number_of_stops": 1,
+      "airline": "Frontier and Southwest",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTIwagcIARIDQ0xUGhUSCjIwMjctMDItMjdyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmMnI2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0f2r6&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-02-20&return_date=2027-02-27&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/02dtg",
+      "name": "Detroit",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 42.3297182,
+        "longitude": -83.0424533
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5QAjgb1ZVmPlgBCChjOHo0qGsyvTGS4KaZ0g7THCq2GjLghY26MMhVKeOiNt7AdxopetKVKGFP9E8yEVY4gV8oy1T5SkTuS7zmeU2TQ",
+      "destination_airport": {
+        "code": "DTW"
+      },
+      "start_date": "2027-03-20",
+      "end_date": "2027-03-27",
+      "flight_price": 433,
+      "flight_duration": 113,
+      "number_of_stops": 0,
+      "airline": "Delta",
+      "airline_code": "DL",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTIwagcIARIDQ0xUGhUSCjIwMjctMDMtMjdyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAyZHRn",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02dtg&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-03-20&return_date=2027-03-27&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0fpzwf",
+      "name": "Minneapolis",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 44.977753,
+        "longitude": -93.2650108
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQgKPq5OvfOuwk9RCvQq9ApeB5ikeTqAfHJwdBr63N_77oAfP_CLM8Fvdjne3g6QILIAwoCdhHMvaLKdQyXnisztEeqfvzQ2dCckqSOCA",
+      "destination_airport": {
+        "code": "MSP"
+      },
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-20",
+      "flight_price": 299,
+      "flight_duration": 167,
+      "number_of_stops": 1,
+      "airline": "Frontier and Sun Country Airlines",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTE0agcIARIDQ0xUGhUSCjIwMjctMDItMjByBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzBmcHp3Zg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fpzwf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-02-14&return_date=2027-02-20&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0f25y",
+      "name": "Santa Fe",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 35.6894307,
+        "longitude": -105.9381944
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRh3ufpwMQLO1NlCtTpNgdb_b0WsNizUrrV-bkoczVxKhQriNlivwrtw-i5cNt1gbjouk4UNuhSeoKnozRo5E3E5DyWfna5r3-f1eMPTg",
+      "destination_airport": {
+        "code": "SAF"
+      },
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-31",
+      "flight_price": 377,
+      "flight_duration": 494,
+      "number_of_stops": 1,
+      "airline": "United",
+      "airline_code": "UA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTI0agcIARIDQ0xUGhUSCjIwMjYtMTItMzFyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmMjV5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0f25y&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-24&return_date=2026-12-31&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/07ypt",
+      "name": "Victoria",
+      "country": "Canada",
+      "gps_coordinates": {
+        "latitude": 48.4284207,
+        "longitude": -123.3656444
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXxvv2ni_q-qR7jTqued-jgMULnc30PRVvF4seCuOlgsjYyRx6rmunBbRZHY2SrEyGDyh8639Gtp-ICZtNrYKQoVtcrkgz8ZnJjZkEew",
+      "destination_airport": {
+        "code": "YYJ"
+      },
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-22",
+      "flight_price": 700,
+      "flight_duration": 655,
+      "number_of_stops": 2,
+      "airline": "Delta and WestJet",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTE2agcIARIDQ0xUGhUSCjIwMjctMDEtMjJyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3eXB0",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F07ypt&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-16&return_date=2027-01-22&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/04f_d",
+      "name": "Kansas City",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 39.0997265,
+        "longitude": -94.5785667
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4U73bHdjOvChXftJ34d6_sh62OM32F4QXTyo4CanrvgLTgJKFv1rtiJWrhai6wxHXinSULywjlXDB8n1u4ruQEJh68HSHoT57RycOxg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0Zl9k",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04f_d&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0c_m3",
+      "name": "Memphis",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 35.1485812,
+        "longitude": -90.0518955
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCrSOvrTqF-B0PIexLF_OrJZ2GDz8Glr7Pn9n5-n6GjuiAItJyhVHlSOsVstigIVGttNGp1c0L2IEHB9OBGdndEL9sWZMPB6XyeF7TBA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjX20z",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0c_m3&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0f04v",
+      "name": "San Jose",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 37.33874,
+        "longitude": -121.8852525
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlf_jWv-_Z7QmQw4COa4f69BMFrT9gGuaB9sqVAPM5JlTisqrAm33QKyHHSlm1vP6qBSRXm_mJtYWWLjqr49APMo4EXlD8s1_bpg550Q",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmMDR2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0f04v&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/07bcn",
+      "name": "Sacramento",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 38.5781342,
+        "longitude": -121.4944209
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdlk_MuMDN1zBXb2_qcuzSKgnU2FRPbCi-xtQREHwU7wyKzPI8nUxqGplIpQTdg1TKh06gmDTiSZmMlje1R_OZnsl_lghOCNphxv_HvQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3YmNu",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F07bcn&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0djd3",
+      "name": "Albuquerque",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 35.0843859,
+        "longitude": -106.650422
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbjRZIrlCQRHVZ3HfXkLypu3Fciy3q_yPjJHEmbuGMToqCYYn1POuh_aaaSDojtNdl2C4Gmaly2-O1o5jb-KKcxXnk6Ctmy5TLV81FfQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkamQz",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0djd3&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0ftxw",
+      "name": "Indianapolis",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 39.76909,
+        "longitude": -86.158018
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMwg7y9UQF_BBMbeWG0FJkqCN2xlRQHPqQzkV1afaCTv9NaAdujXL6-yA1d4Gs26eNOYiyjVAl46esmP969PdnLmSFwyNO2g84L8pNZA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmdHh3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0ftxw&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0f__1",
+      "name": "Louisville",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 38.2468618,
+        "longitude": -85.7663724
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5eflMi_Xa37AKLDf_RW7rUjdpOO8JjYnDoeORS5T5I5Ed7F3wwgMt7jwR733xjL-YOm41Rd_aMsCAK9YS673a5MZVdRKfv64jKBpS_w",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmX18x",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0f__1&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0dyl9",
+      "name": "Milwaukee",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 43.0410344,
+        "longitude": -87.9096783
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwRKPuJ3bdjzpnU_on69_cpREz-RSY4zFhcL0Zh3vedttjU6WRqaDq9pnJlyZ3tYg4zOB_ZwwdpaXk9y4h4-hNgEybDgl1PP5Ud1B9Gw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkeWw5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0dyl9&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/06_kh",
+      "name": "Santa Monica",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 34.0118828,
+        "longitude": -118.4915504
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmNnwn98FgIgHn5CJdLCFHuTSUt0KA9mOjEf9aPsrS4HH12DXF9OO_JXi4XpnwG_uAa9ZALwtBsSETh296YwkBmm5G6kaABHWlTtCzoA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2X2to",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06_kh&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0fw2y",
+      "name": "Madison",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 43.0721661,
+        "longitude": -89.4007501
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcWfcAgkUIS7gqe-kl8mLR7TFw_aWFh4ahYFasgHNtd7h1kSASthgZOgQpPjau1d5invesAVe8tOWc8zpK2J-9ZDGe4hQ2_CgMGwIUcQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmdzJ5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fw2y&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0fvzg",
+      "name": "Oklahoma City",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 35.4688692,
+        "longitude": -97.519539
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSveVEcqt4BJ9KQp04_4CqEkHYkrU8poDNx_JsE_udWBBq0GXccTHJq8ItSUNvGKJVh7wDFc0HxBd86OPOwmH0-drM6w7AeF-ijVcY2Jg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmdnpn",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fvzg&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/019fh",
+      "name": "Buffalo",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 42.8869004,
+        "longitude": -78.8788896
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN6grO8T7BzBD_aBdvN_50E9Yg0Y2pU7SU2IQexK_B4BsYQWvhNAbkJr7nJcvM618ZHkWaycgL2Hpq4T2elzG1W69Eenvd7RRbFsL-bg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxOWZo",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F019fh&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0lphb",
+      "name": "Birmingham",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 33.5185892,
+        "longitude": -86.8103567
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2u180IbEsyXsJpxscCeptjv5DnqIwXfeJpiccB2m2dmvw9IoHIXKV4vW7mPzEkeTTluUlaC02PXJBbIs1jb7A5fLZKQS-wUmDg0Wf6A",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBscGhi",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0lphb&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/099ty",
+      "name": "Boise",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 43.6150186,
+        "longitude": -116.2023137
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd0kkpn67Rp_FZFMavMBCV13bvmce4rFXcQDOPbID8nPcuhwk4EIXNvq5TzVtTCJkmF3q01rjSvqeB_y4b47tU7fF23gfBvGW1DEgv7Q",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5OXR5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F099ty&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0rp8x",
+      "name": "Destin",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 30.389606,
+        "longitude": -86.4836234
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8ud8QunDkeAboOWQAb8T697nEN7opYlt4q78bfnooF9vvTYzzuhGh-FSxC0uNQNArgzehgG_5DxeqGv_TJpbtwGAHxcmLy-dKVTbPqg",
+      "destination_airport": {
+        "code": "VPS"
+      },
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-23",
+      "flight_price": 346,
+      "flight_duration": 117,
+      "number_of_stops": 0,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTE3agcIARIDQ0xUGhUSCjIwMjYtMTItMjNyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBycDh4",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0rp8x&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-17&return_date=2026-12-23&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/011gtj",
+      "name": "Jackson",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 43.4799291,
+        "longitude": -110.7624282
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJUhLdrQjl29BHrJofL_QXZ2gxgFXIYHU8KSRChpIoZeal07dpKsavSmnG_-78TXV1O-seyiSM4c-J5K2UTF7kMIAJSaqbnM44QVYEEg",
+      "destination_airport": {
+        "code": "JAC"
+      },
+      "start_date": "2027-01-03",
+      "end_date": "2027-01-12",
+      "flight_price": 541,
+      "flight_duration": 424,
+      "number_of_stops": 1,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTAzagcIARIDQ0xUGhUSCjIwMjctMDEtMTJyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxMWd0ag",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F011gtj&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-03&return_date=2027-01-12&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/02g06k",
+      "name": "Bar Harbor",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 44.3875617,
+        "longitude": -68.2042989
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSF9UTsOhKfjoa5GrpojXA2lRiYm-VfZUEcu2hWZEaybWYE5uk7kfLkMh_y5m_KH1nFoKL1EmusBKsxm2BuCtGmyQZACwsm_MLZVzizsA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyZzA2aw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02g06k&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0gv10",
+      "name": "Nantucket",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 41.2853251,
+        "longitude": -70.0988002
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJyPfFY1gAZIPjQgR9DF-Snyo6FjRWr-Boqc8hd-P3y2-COzvpEE6tzsnlYTuWDlGY4c8SG9Nua_OLqPTMZB204salE7hP7_xMPwZ_hg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBndjEw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0gv10&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0100mt",
+      "name": "El Paso",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 31.7618778,
+        "longitude": -106.4850217
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLk8kTGOSRFS5pyWFlh4L5aLsb8TbcZYYKoeecFvNMsQ_Hu7TH9Sp-vYX7yGnAbyAXgdFksdQnLqLkvPU4WPC238vjQ5oXn4t8At3dAw",
+      "destination_airport": {
+        "code": "ELP"
+      },
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-27",
+      "flight_price": 358,
+      "flight_duration": 356,
+      "number_of_stops": 1,
+      "airline": "American and Frontier",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTIwagcIARIDQ0xUGhUSCjIwMjctMDItMjdyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxMDBtdA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0100mt&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-02-20&return_date=2027-02-27&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/02j3w",
+      "name": "Des Moines",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 41.5896139,
+        "longitude": -93.6163963
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrFeQc68JjqSYJZkTYeSmo4g4Z_8rB2rWB469RbTBsCOlKUFUGAlmst15s98CI-gmc6LQLbv3pyv6luq9vJMFuMdWllvYeXlle6aNo-A",
+      "destination_airport": {
+        "code": "DSM"
+      },
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-14",
+      "flight_price": 431,
+      "flight_duration": 255,
+      "number_of_stops": 1,
+      "airline": "Frontier and Southwest",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDQ0xUGhUSCjIwMjctMDEtMTRyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAyajN3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02j3w&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-07&return_date=2027-01-14&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/010v8k",
+      "name": "Spokane",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 47.6579711,
+        "longitude": -117.4235319
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFn5bdcpTXkyJ4Yu66GK84TNO89xqQsFMfX51k1qTT7_zGtvl65UIaNgyKY2VaiX3xHV2QPP-b0iGwC-RLSItsSuY8o_wu94RKGhQh1Q",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxMHY4aw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F010v8k&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0x1y7",
+      "name": "Bozeman",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 45.6793119,
+        "longitude": -111.037259
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuAMfjkrYMNCLnUYNB7MD-cwyfYNu9qOJzkn0wPQ4Sk5Z_cDMcsvi6StRZIADVoK29ZFPlVKeRpm0OoRlsz9NJD85WRGcsWP4GX5b0Sg",
+      "destination_airport": {
+        "code": "BZN"
+      },
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-13",
+      "flight_price": 476,
+      "flight_duration": 414,
+      "number_of_stops": 1,
+      "airline": "United",
+      "airline_code": "UA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDQ0xUGhUSCjIwMjctMDEtMTNyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzB4MXk3",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0x1y7&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-07&return_date=2027-01-13&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/013n0n",
+      "name": "Corpus Christi",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 27.7963877,
+        "longitude": -97.4030121
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8W4nmiP4Sq7nHKv-FrEOOAu7Z38-mQDcmVWgRQpLv1jsOAR0_7ze6qJTKW3MpuoM3O20eCcplWe3JWQiAFwZ2gEaXfv0Th5Pd5povww",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxM24wbg",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F013n0n&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0tbql",
+      "name": "Wichita",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 37.693452,
+        "longitude": -97.3382202
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjVD65ytCRdQGQ8sFGJsWK_9mz13n9HPZWxcpx4UTNwokeG3JAgSCod5NgSwGl0dc2h6NM_c1E4SkJO-DnqE5oP5wtYHaNmVfWIIPVXQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzB0YnFs",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0tbql&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0h1k6",
+      "name": "Duluth",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 46.7844571,
+        "longitude": -92.1055411
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtnfwwFFc2Q_CXFkZaZNzXA7sADcivoZj64kLPRsUPJezb5py3GBPa8HTSz6_j7Kug6cdQjQyb_-h4lV34RbhVxpOZzvdZHa6YQqf-uQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoMWs2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0h1k6&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/02n49j",
+      "name": "Mazatlán",
+      "country": "Mexico",
+      "gps_coordinates": {
+        "latitude": 23.2494148,
+        "longitude": -106.4111425
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBs0I8zYEbU6vmnxtDheAjL88S9qbKM-9FD9Sv78tuAQV26EZ6w2DGLUmJEN35xbygWRAvLBqv-VQLiknIx-kvnVxM7ZLwOm0Eurc-kg",
+      "destination_airport": {
+        "code": "MZT"
+      },
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-29",
+      "flight_price": 797,
+      "flight_duration": 1007,
+      "number_of_stops": 1,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTIzagcIARIDQ0xUGhUSCjIwMjctMDEtMjlyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAybjQ5ag",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F02n49j&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-23&return_date=2027-01-29&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/013n60",
+      "name": "Amarillo",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 35.2069816,
+        "longitude": -101.8320065
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3n_b-_x7O-K3SY4WoJIuvx8UZszd94_itwLy-zdNaG5iYSXw4FbDEMjRJx6NqTggYpkXVNPJTtxRdx0-CydaijJKLin6L9ZF6AbIV3g",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxM242MA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F013n60&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/09snz",
+      "name": "Bellingham",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 48.7519112,
+        "longitude": -122.4786854
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSF5SSA2CMVXL1jjV-wWrZRQGQb-bkwQJTpEyXyG_2uMAyQzYgI7T5f9Paocvx58JWyfKZiCFTJeMa_AOdzimovikKYB0oODro0Nhl0ng",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5c256",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F09snz&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0b2h3",
+      "name": "Monterrey",
+      "country": "Mexico",
+      "gps_coordinates": {
+        "latitude": 25.6866142,
+        "longitude": -100.3161126
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjAlEMfrRBCYdPpbsFAF85BRbEDIPQiObFPKs7usGpdLO1ett5NY08ai5G-7fyX_AwNHNOZsN3HnqbtAfrKxAhstRYrvwBd2At7SXntQ",
+      "destination_airport": {
+        "code": "MTY"
+      },
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-13",
+      "flight_price": 678,
+      "flight_duration": 339,
+      "number_of_stops": 1,
+      "airline": "Air Canada and United",
+      "airline_code": "multi",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDQ0xUGhUSCjIwMjctMDEtMTNyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBiMmgz",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0b2h3&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-07&return_date=2027-01-13&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0_rwf",
+      "name": "Rapid City",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 44.0805434,
+        "longitude": -103.2310149
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-mnWAuCX1TzDRxuAXp0pR_hJTcJUlkVcGJAVVArW_QoEpdVWrpNrhzw-2OQkK8LgrKbdSXSThiSIqqL4BLBakxB5-v_qCCB5MSjhe_Q",
+      "destination_airport": {
+        "code": "RAP"
+      },
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-10",
+      "flight_price": 406,
+      "flight_duration": 364,
+      "number_of_stops": 1,
+      "airline": "United",
+      "airline_code": "UA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA0agcIARIDQ0xUGhUSCjIwMjctMDEtMTByBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBfcndm",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0_rwf&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-04&return_date=2027-01-10&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0x44q",
+      "name": "Billings",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 45.7827769,
+        "longitude": -108.5045938
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbhZ2iFGZMfhAIFFvBQbJIPBbrPOOYF1fiPPtLrpr6qtJAyFrDcMjdntYqNAi0Abu-UcvMyRnynzhL705fog6WgG5kYINjorAig4AfTQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzB4NDRx",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0x44q&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/010h4j",
+      "name": "St. George",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 37.0965278,
+        "longitude": -113.5684164
+      },
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2nTqS9KTDYJF3A4cF4QT9BF6PPmYzZ6iMtHpXoWZ9vAOv6C1hMs5UTSIcyzwR0SEN9mVyZpcJ0UuKee8bgRCrsc1CZFUjCEx6keuP9A",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxMGg0ag",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F010h4j&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0310cy",
+      "name": "San José del Cabo",
+      "country": "Mexico",
+      "gps_coordinates": {
+        "latitude": 23.1419009,
+        "longitude": -109.6899775
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzgrK9nhRb8U2OOcjCU3AxMKcS5yU27AFSV-s0BwhPxRfCogWd6HAZZweaXswbGzAGY2q4IcjzcTF07a6-yW0q5ZApYSbQLJmwtAxOEw",
+      "destination_airport": {
+        "code": "SJD"
+      },
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-06",
+      "flight_price": 638,
+      "flight_duration": 477,
+      "number_of_stops": 1,
+      "airline": "Delta",
+      "airline_code": "DL",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTMxagcIARIDQ0xUGhUSCjIwMjctMDEtMDZyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzMTBjeQ",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0310cy&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-31&return_date=2027-01-06&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/011g76",
+      "name": "Cody",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 44.5263422,
+        "longitude": -109.0565308
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPxOqAOukU2yYt2qpGq51OZB0Cem7agcWRrz-HE5O6ujvrOtuvO1rjdshKEzpcBJZ7SO_I1yfarv_xXyvRtpE8BqQM_gA_1Hdd9dE9pA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxMWc3Ng",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F011g76&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/04x5l8",
+      "name": "Loreto",
+      "country": "Mexico",
+      "gps_coordinates": {
+        "latitude": 26.0117564,
+        "longitude": -111.3477531
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4R0mISbHhpvCjCCFaSYjRi3hOOYGiaMcFwglLlmm9GFyuh7XfpYAwMPdPtVtnxn1pVZ2OWf9mkIUrv1PVf0vLulWQ06RdEscXi0ZP5Q",
+      "destination_airport": {
+        "code": "LTO"
+      },
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-15",
+      "flight_price": 765,
+      "flight_duration": 1160,
+      "number_of_stops": 1,
+      "airline": "American",
+      "airline_code": "AA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA5agcIARIDQ0xUGhUSCjIwMjctMDEtMTVyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA0eDVsOA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F04x5l8&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-09&return_date=2027-01-15&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0fvyz",
+      "name": "Bismarck",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 46.8041643,
+        "longitude": -100.7877616
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToLasH_RMNtVAKpWfTtkewZujByF3em8ASxvVAmBwcQzKD9kQTv6W4tdGVKVASMl6iiVeXONVc3MsRlC22vF6wvQ6WmFMd9ruOQj-xOg",
+      "destination_airport": {
+        "code": "BIS"
+      },
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-20",
+      "flight_price": 383,
+      "flight_duration": 322,
+      "number_of_stops": 1,
+      "airline": "Delta",
+      "airline_code": "DL",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTE0agcIARIDQ0xUGhUSCjIwMjctMDEtMjByBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmdnl6",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0fvyz&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2027-01-14&return_date=2027-01-20&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0_z91",
+      "name": "Brownsville",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 25.9017472,
+        "longitude": -97.4974838
+      },
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_56OVIP2V5n-fVN_VMrzsU2qp_giRgtaqiF9kvcDEXJa4IJ--Ulywf5xCpBvu_E0v7RlmEtj2O5aeQ7LdQqQX_pYDWmRHnhLguZRRdw",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBfejkx",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0_z91&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/06jdl",
+      "name": "Roswell",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 33.3942528,
+        "longitude": -104.5226958
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-jzNqLRlZsMCOyQQ5b0yxg-B6Be5tBtswTiad3imaugXXwAaVvnLY81oFXKl4eRexv4D_lh-DFi92ZHowkmuEaduN8NDS1-M18EWZeA",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2amRs",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F06jdl&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0xv2j",
+      "name": "Carlsbad",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 32.4203395,
+        "longitude": -104.2289925
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStQZBYx_NPBF-5J3TIPx7LZ5GL1JjgSSg_fL_k7FLmAxw6myQfd8V9C8762wtRx0TvTO3jFpasUP1jTN1IQfaxZwGXzxoUzgLBX59qDg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzB4djJq",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0xv2j&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0yp21",
+      "name": "Grand Forks",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 47.9252568,
+        "longitude": -97.0328547
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQXOa7myurLhmvaIZcQusHPOwU9l2D0Ip6jZWEItZ-hYKP3CF-UZw3nbQvFPQ3M4628BnL_VGfWBBRPmIVMXt6nlWLw7IHFPBlmpaHFg",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzB5cDIx",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0yp21&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/01gc8c",
+      "name": "Timmins",
+      "country": "Canada",
+      "gps_coordinates": {
+        "latitude": 48.4761506,
+        "longitude": -81.3282732
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTpJGdlJbV4Xsk3Tz-rtHsk2FsQ-UMQ69m4_xn9XkMjzT86Wlgxpof-VPW1VL29JQv0pt3yjlaNLLK0XcL7IUpL3ZREDfrFOCzwJt4eAQ",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxZ2M4Yw",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F01gc8c&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0w439",
+      "name": "International Falls",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 48.6023149,
+        "longitude": -93.4040679
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQPoz7UD46FVXMlaV2bduYn0SCDnoNUhdNTyGWdbzrsMaPvFjLPHfwbc8AZx1gFbh2X-1ZYlVwbqkNdBfJoflN2074nOZulz4FoyWm21Q",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzB3NDM5",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0w439&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/0x246",
+      "name": "Havre",
+      "country": "United States",
+      "gps_coordinates": {
+        "latitude": 48.549999,
+        "longitude": -109.6840887
+      },
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSdN3WVnAf1ulqhNcoOA8CZVJZVx3s_BMTN5XzctXR40bFVbS6zl1W2tCSNfRPI0FaKi5lclkLmGr3K6OTAID1dbPiuTODtpTXd1cjVJHU",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoJagcIARIDQ0xUGglyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzB4MjQ2",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F0x246&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&travel_duration=2&type=1"
+    },
+    {
+      "destination_id": "/m/031v18",
+      "name": "San Salvador Island",
+      "country": "Bahamas",
+      "gps_coordinates": {
+        "latitude": 24.0775546,
+        "longitude": -74.4760088
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSatsD5Q-894If6gDypQSY1ubzogz6uJP-iZQjJigKxbLSPWnMyHJqTAfZa3vs2iKxj18n5EqgdKfsrGYTctVU0Zp0y5BZKaleyOJSWyg",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-09",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=USD&tfs=CBwQAxoVEgoyMDI2LTEyLTAzagcIARIDQ0xUGhUSCjIwMjYtMTItMDlyBwgBEgNDTFRAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAzMXYxOA",
+      "serpapi_link": "https://serpapi.com/search.json?adults=1&arrival_id=%2Fm%2F031v18&currency=USD&departure_id=CLT&engine=google_travel_explore&gl=us&hl=en&month=0&outbound_date=2026-12-03&return_date=2026-12-09&travel_duration=2&type=1"
+    }
+  ]
+}

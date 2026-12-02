@@ -1,0 +1,19 @@
+#cloud-config
+# First-boot setup for the Travel Dreamer test VM. Mirrors the Pi: New York time, NTP,
+# journald size cap (A7), Python 3 with venv. Ubuntu 24.04 stands in for Raspberry Pi OS.
+timezone: America/New_York
+package_update: true
+packages:
+  - python3-venv
+  - python3-pip
+  - git
+  - rsync
+  - sqlite3
+write_files:
+  - path: /etc/systemd/journald.conf.d/traveldreamer.conf
+    content: |
+      [Journal]
+      SystemMaxUse=50M
+runcmd:
+  - systemctl restart systemd-journald
+  - timedatectl set-ntp true
