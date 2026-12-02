@@ -10,6 +10,7 @@ import argparse
 import random
 from datetime import date, timedelta
 
+from . import content
 from .config import load_config
 from .display import PngDisplay
 from .exclusions import Exclusions
@@ -34,10 +35,12 @@ def simulate_day(day: date, display, cfg: dict | None = None) -> list:
     window = target_window(day, cfg["windows"], cfg["selection"]["lead_days"])
     new, old = _trio_for(day, by_region, pcfg, ex), _trio_for(day - timedelta(days=1), by_region, pcfg, ex)
     shown = []
+    known_for = content.load()
     for r in redraws_for_day(day, cfg["schedule"]["timezone"]):
         is_new = r.at.hour >= 3
         updated = f"{day:%b} {day.day}, 3:00 AM" if is_new else f"{day - timedelta(days=1):%b} {(day - timedelta(days=1)).day}, 3:00 AM"
-        img = render_screen(r.slot, new if is_new else old, window, updated, False, origin, cfg["origin"]["code"])
+        img = render_screen(r.slot, content.rename(new if is_new else old), window, updated, False, origin, cfg["origin"]["code"],
+                            known_for)
         if display.show(img):
             shown.append(r)
     return shown

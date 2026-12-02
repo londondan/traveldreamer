@@ -172,3 +172,11 @@ Proposed defaults, treated as decided unless Dan objects: S5.10 skip the refresh
 | --- | --- | --- |
 | S8.3 Git remote (replaces round 12) | **Public GitHub repo**, `londondan/traveldreamer`, so it can be shared. The Pi can pull over HTTPS without a deploy key. | Dan's choice |
 | Repository layout | **`hardware/`** for selected parts, assembly and installation; **`software/`** for code, tests, config and deploy scripts. Specs and plans stay at the top level. | Dan's choice |
+
+## 2026-12-02 (round 21: finishing the screen)
+
+| Plan item | Decision | Basis |
+| --- | --- | --- |
+| A6 content storage | "Known for" lines and display names live in `software/content/known_for.txt`, copied into `destination_content` on each run. First draft covers the fixture destinations; **not yet reviewed by Dan**. | Built 2026-12-02 |
+| D6 weather | Open-Meteo, read once per scheduled redraw; a reading up to 3 hours old covers an outage, otherwise the line is left off. Credit in the README. | Built 2026-12-02 |
+

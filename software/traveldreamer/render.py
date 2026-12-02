@@ -80,38 +80,40 @@ def _draw_list(d, trio, active):
         cy = y + rh // 2
         d.ellipse([12, cy - 12, 36, cy + 12], fill=SLOT_COLOURS[i], outline=WHITE if on else BLACK, width=2)
         _text(d, (24, cy), str(i + 1), "bold", 16, WHITE, "mm")
-        _text(d, (50, cy - 14), t.name, "display", 32, fg, "lm", maxw=265)
+        _text(d, (50, y + 36), t.name, "display", 40, fg, "ls", maxw=265)
         sub = f"{t.country} · {fmt_dur(t.duration_min)}" if t.duration_min else t.country
-        _text(d, (50, cy + 18), sub, "body", 16, fg, "lm", maxw=265, min_size=14)
-        _text(d, (MAPW - 12, cy), f"${t.price:,}", "display", 44, fg, "rm", maxw=150)
+        _text(d, (50, y + 63), sub, "body", 16, fg, "ls", maxw=265, min_size=14)
+        _text(d, (MAPW - 12, cy), f"${t.price:,}", "display", 52, fg, "rm", maxw=150)
 
 
 def _draw_poster(img, d, t, i, window, origin_code, known_for, weather):
     d.rectangle([PX0, 0, W, 120], fill=SLOT_COLOURS[i])
     _text(d, (W - 10, 8), window_label(window), "body", 16, WHITE, "ra", maxw=PW - 20, min_size=12)
-    _text(d, (PX0 + 12, 84), t.name, "display", 48, WHITE, "ls", maxw=PW - 24, min_size=40)
-    _text(d, (PX0 + 12, 112), t.country, "body", 22, YELLOW, "ls", maxw=PW - 24, min_size=16)
-    _text(d, (PX0 + 12, 206), f"${t.price:,}", "display", 84, BLACK, "ls", maxw=PW - 24, min_size=40)
-    _text(d, (PX0 + 14, 212), "per person, round trip", "body", 16, BLACK)
+    _text(d, (PX0 + 12, 88), t.name, "display", 60, WHITE, "ls", maxw=PW - 24, min_size=40)
+    _text(d, (PX0 + 12, 112), t.country, "bold", 18, YELLOW, "ls", maxw=PW - 24, min_size=16)
+    _text(d, (PX0 + 12, 195), f"${t.price:,}", "display", 80, BLACK, "ls", maxw=PW - 24, min_size=40)
+    _text(d, (PX0 + 14, 218), "per person, round trip", "body", 16, BLACK, "ls")
     if known_for:
         for k, (text, icon) in enumerate(known_for[:3]):
-            y = 244 + k * 26
+            cy = 242 + k * 28
             ic = icons.load(icon) if icon else None
             if ic:
-                img.paste(ic, (PX0 + 12, y), ic)
+                img.paste(ic, (PX0 + 12, cy - 12), ic)
             else:
-                d.ellipse([PX0 + 16, y + 6, PX0 + 24, y + 14], fill=SLOT_COLOURS[i])
-            _text(d, (PX0 + 40, y), text, "body", 18, BLACK, maxw=PW - 50, min_size=14)
+                d.ellipse([PX0 + 20, cy - 4, PX0 + 28, cy + 4], fill=SLOT_COLOURS[i])
+            _text(d, (PX0 + 44, cy), text, "body", 18, BLACK, "lm", maxw=KNOWN_W, min_size=16)
     else:                                              # S7: no cached text yet
-        _text(d, (PX0 + 14, 246), f"{t.name}, {t.country}", "body", 18, BLACK, maxw=PW - 28, min_size=14)
-        _text(d, (PX0 + 14, 272), f"{fmt_dur(t.duration_min)} flight from {origin_code}", "body", 18, BLACK,
-              maxw=PW - 28, min_size=14)
+        _text(d, (PX0 + 14, 250), f"{t.name}, {t.country}", "body", 18, BLACK, "lm", maxw=PW - 28, min_size=16)
+        _text(d, (PX0 + 14, 278), f"{fmt_dur(t.duration_min)} flight from {origin_code}", "body", 18, BLACK, "lm",
+              maxw=PW - 28, min_size=16)
+    d.line([PX0 + 12, 316, W - 12, 316], fill=BLACK)
     if weather:
-        _text(d, (PX0 + 14, 322), weather, "body", 16, BLACK, maxw=PW - 28, min_size=12)
-    lines = [" · ".join(x for x in (fmt_dur(t.duration_min), fmt_stops(t.stops)) if x),
-             t.airline or "", f"{origin_code} to {t.code}"]
+        _text(d, (PX0 + 14, 330), weather, "bold", 16, BLACK, "lm", maxw=PW - 28, min_size=13)
+    # the fallback text above already gives the flight time, so do not repeat it
+    flight = " · ".join(x for x in (fmt_dur(t.duration_min) if known_for else "", fmt_stops(t.stops)) if x)
+    lines = [x for x in (flight, t.airline, f"{origin_code} to {t.code}") if x]
     for k, line in enumerate(lines):
-        _text(d, (PX0 + 14, 350 + k * 24), line, "body", 16, BLACK, maxw=QR_X - PX0 - 20, min_size=12)
+        _text(d, (PX0 + 14, 370 + k * 26), line, "body", 16, BLACK, "lm", maxw=QR_X - PX0 - 20, min_size=13)
     if window:
         q = qr_image(flights_url(origin_code, t.code, window.start, window.end), 100)
         img.paste(q, (W - q.width - 8, 448 - q.height))
@@ -119,6 +121,7 @@ def _draw_poster(img, d, t, i, window, origin_code, known_for, weather):
 
 PW = W - PX0
 QR_X = W - 8 - 100
+KNOWN_W = PW - 52                      # room for one "known for" line beside its icon
 
 
 def render_screen(slot: int, trio=None, window=None, updated: str = "", stale: bool = False,

@@ -131,7 +131,7 @@ About 16 redraws a day. Main viewing windows: 5–8 AM and 9–11 PM. The stale 
 1. ~~Slot order~~ Closed: Europe is slot 1 on Europe days, so Europe is up overnight, at 5 and 6 AM and 9 AM, and slot 3 (a non-Europe pick) is up for the 9–11 PM window.
 2. SerpApi terms on showing fare data on a personal device (concept 1.10) are not yet read.
 3. Weather: whether Open-Meteo gives a useful "typical for the month" figure beyond current temperature is not yet confirmed (concept 1.11); V0 shows current temperature only.
-4. Icon and font licences (checked from memory only).
+4. ~~Icon and font licences~~ Closed 2026-12-02: licence files downloaded and stored with the fonts (SIL OFL 1.1) and icons (MIT).
 5. ~~Which Pi~~ Closed: Zero WH, Adafruit 3708 (Zero 2 W later if it comes back). Open: check the Zero WH header against the Inky's fit and the frame depth (hardware plan H13), and confirm 32-bit Pi OS Lite runs Python 3.11 with Pillow and the `inky` library.
 6. Frame, mat and wall or shelf (hardware plan H1–H3).
 

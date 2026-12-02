@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
 
-from . import store
+from . import content, store, weather
 from .clock import SystemClock
 from .config import load_config, load_env
 from .db import connect
@@ -89,7 +89,8 @@ def _fetch_and_pick(now, cfg, conn, client, quota, ex, res: TickResult) -> None:
         log.warning("no trio could be picked today")
 
 
-def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions | None = None) -> TickResult:
+def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions | None = None,
+         weather_client=None) -> TickResult:
     res = TickResult()
     origin = (cfg["origin"]["lat"], cfg["origin"]["lon"])
     q = cfg["quota"]
@@ -112,9 +113,18 @@ def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions
     window = store.latest_window(conn)
     r = current_redraw(now, cfg["schedule"]["timezone"])
     res.slot, res.warming_up = r.slot, not trio
+    trio = content.rename(trio)
+    codes = [t.code for t in trio]
+    content.sync(conn, codes)
+    forecast = {}
+    if trio and weather_client:
+        home = cfg["origin"]["code"]
+        places = {home: origin, **{t.code: t.pos for t in trio}}
+        temps = weather.temperatures(conn, weather_client, places, now, r.at)
+        forecast = weather.lines(temps, codes, home, cfg["origin"]["name"])
     img = render_screen(r.slot, trio or None, window, f"{last:%b} {last.day}, {last:%-I:%M %p}" if last else "",
                         res.stale, origin, cfg["origin"]["code"],
-                        store.known_for(conn, [t.code for t in trio]))
+                        store.known_for(conn, codes), forecast)
     res.refreshed = display.show(img)
     return res
 
@@ -126,6 +136,10 @@ def make_client(cfg: dict):
     return FixtureClient()
 
 
+def make_weather_client(cfg: dict):
+    return weather.OpenMeteoClient() if cfg["weather"]["source"] == "openmeteo" else None
+
+
 def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     ap = argparse.ArgumentParser()
@@ -133,7 +147,8 @@ def main() -> None:
     a = ap.parse_args()
     cfg = load_config()
     now = datetime.fromisoformat(a.now) if a.now else SystemClock(cfg["schedule"]["timezone"]).now()
-    res = tick(now, cfg, connect(cfg["storage"]["db_path"]), make_display(cfg), make_client(cfg))
+    res = tick(now, cfg, connect(cfg["storage"]["db_path"]), make_display(cfg), make_client(cfg),
+               weather_client=make_weather_client(cfg))
     log.info("tick %s: %s", now.isoformat(timespec="minutes"), res)
 
 

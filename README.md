@@ -30,6 +30,10 @@ It uses a color e-ink panel, so it reflects room light like a print, doesn't glo
 - **Hardware:** core parts selected; the frame is still to be chosen.
 - **Instructions:** assembly and installation are first drafts, to be confirmed with the parts in hand.
 
+## Credits
+
+Weather data by [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). Fonts: Archivo and Big Shoulders Display (SIL OFL 1.1). Icons: [Tabler](https://github.com/tabler/tabler-icons) (MIT). Map: Natural Earth (public domain).
+
 ## Checking in changes
 
 Run the [tests](software/README.md#tests), then from the top folder:

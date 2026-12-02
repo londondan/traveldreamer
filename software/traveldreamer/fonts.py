@@ -1,6 +1,6 @@
 """Font loading (R6). Bundled OFL fonts first, then system fonts, then Pillow's built-in font.
 
-Drop the files listed in assets/fonts/README.md into assets/fonts/ and they are used automatically.
+See assets/fonts/README.md for sources and licences.
 """
 from __future__ import annotations
 

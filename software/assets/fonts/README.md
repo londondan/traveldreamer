@@ -1,11 +1,11 @@
 # Fonts (R6)
 
-Bundled fonts go here; the renderer uses them when present and falls back to system fonts otherwise.
+Bundled from Google Fonts. The renderer uses them when present and falls back to system fonts otherwise.
 
-| Role | Expected file | Source | Licence |
+| Role | File | Family | Licence |
 | --- | --- | --- | --- |
-| display (cities, prices) | `BigShouldersDisplay-Bold.ttf` | Google Fonts, Big Shoulders Display | SIL OFL 1.1 |
-| body | `Archivo-Regular.ttf` | Google Fonts, Archivo | SIL OFL 1.1 |
-| body bold | `Archivo-Bold.ttf` | Google Fonts, Archivo | SIL OFL 1.1 |
+| display (cities, prices) | `BigShouldersDisplay-Bold.ttf` | Big Shoulders Display | SIL OFL 1.1, `OFL-BigShouldersDisplay.txt` |
+| body | `Archivo-Regular.ttf` | Archivo | SIL OFL 1.1, `OFL-Archivo.txt` |
+| body bold | `Archivo-Bold.ttf` | Archivo | SIL OFL 1.1, `OFL-Archivo.txt` |
 
-Keep each family's OFL.txt next to the files. Check the licences before shipping (requirements section 11, item 4).
+Keep each family's OFL file next to the fonts.

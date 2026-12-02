@@ -2,6 +2,7 @@
 
 [origin]
 code = "CLT"
+name = "Charlotte"
 lat = 35.2140
 lon = -80.9431
 
@@ -56,6 +57,9 @@ bearing_max = 60           # degrees required between picks about 2,000 km apart
 km_start = 2000
 km_per_deg = 60            # required gap falls 1 degree per this many km, reaching 0 near 5,600 km
 min_origin_km = 1500       # skip destinations closer than this to CLT (domestic hops)
+
+[weather]
+source = "openmeteo"       # current temperatures, free and keyless; "off" to leave the line out
 
 [fetch]
 # "fixtures" replays saved API JSON and spends no quota. Set "serpapi" for real fares (needs SERPAPI_KEY in .env).
