@@ -6,7 +6,7 @@ requires-python = ">=3.9"
 dependencies = ["Pillow", "qrcode", "tomli; python_version < '3.11'"]
 
 [project.optional-dependencies]
-dev = ["pytest"]
+dev = ["pytest", "pyshp"]
 pi = ["inky[rpi]"]
 
 [project.scripts]

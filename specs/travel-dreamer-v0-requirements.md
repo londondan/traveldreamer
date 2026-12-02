@@ -7,7 +7,7 @@ Status: draft for Dan's review, 2026-12-01. Built from the concept doc (`specs/t
 An always-on e-ink frame in the house that shows three inspiring round-trip flights from Charlotte (CLT) with current prices, on a world map plus one poster per destination.
 
 **V0 is done when:**
-1. A laptop renders correct 800×480 screens from real fare data (this is already started: `prototypes/render_mock.py`).
+1. A laptop renders correct 800×480 screens from real fare data (this is already started: `software/prototypes/render_mock.py`).
 2. The true-size mock passes the legibility test from 2 m (phone sized to the panel; provisional, see 9).
 3. The software runs on the Pi for 7 days untouched, with every scheduled fetch and redraw happening and no manual fixes.
 
@@ -26,7 +26,7 @@ Hardware is bought only after item 2 passes.
 | Display | Pimoroni Inky Impression 7.3" (2025 Spectra 6), 800×480, 6 colours (black, white, red, yellow, green, blue), visible area about 160×96 mm, about 28 s per full refresh |
 | Computer | **Raspberry Pi Zero WH** (original Zero W, pre-soldered header; single-core 1 GHz ARMv6, 512 MB, 2.4 GHz Wi-Fi), Adafruit 3708, $16. 32-bit Raspberry Pi OS Lite |
 | Upgrade path | A Pi Zero 2 W drops in later with no other change (same size and header) |
-| Stock | On 2026-12-01 the Zero WH was in stock at Adafruit (45 units); the Zero 2 W was out of stock at Adafruit, SparkFun and PiShop.us, and Digi-Key was unconfirmed. Pi 3A+ was out of stock; full-size Pis are too deep for the frame. Details in `plans/hardware-shopping-list.md` |
+| Stock | On 2026-12-01 the Zero WH was in stock at Adafruit (45 units); the Zero 2 W was out of stock at Adafruit, SparkFun and PiShop.us, and Digi-Key was unconfirmed. Pi 3A+ was out of stock; full-size Pis are too deep for the frame. Details in `hardware/shopping-list.md` |
 | Power | 5 V USB, no battery, no fan |
 
 ## 4. Data and fares
@@ -48,14 +48,14 @@ Picks are made once a day at the morning fetch and stay fixed until the next one
 | Req | Requirement |
 | --- | --- |
 | S1 | Candidates: priced, at most **$1,800** per person, not excluded, not picked in the last **30 days**. All three configurable. |
-| S2 | **Exclusions** (editable file `config/excluded_countries.json`): US State Department Level 4 countries (24 as of 2026-11-30), plus Russia and Belarus always, plus Mexican airports in the six Level 4 states. Never relaxed. |
+| S2 | **Exclusions** (editable file `software/config/excluded_countries.json`): US State Department Level 4 countries (24 as of 2026-11-30), plus Russia and Belarus always, plus Mexican airports in the six Level 4 states. Never relaxed. |
 | S3 | Each day a Europe day is drawn with probability `p_europe` = **0.8** (tunable toward 0.66). Europe day: two non-Europe picks first, then the Europe pick last; the Europe pick is then **slot 1** and the two others take slots 2 and 3 in the order picked. Non-Europe day: three non-Europe picks, slots in the order picked. |
 | S4 | Picks are fully random among valid candidates (no price ranking). |
 | S5 | **Spread rule** between every pair of picks: at least **3,500 km** apart, and a bearing gap from CLT of at least 60° for destinations about 2,000 km apart, falling 1° per 60 km further and reaching 0 around 5,600 km. Tunable. |
 | S6 | **Fallback ladder** when a trio cannot be completed, in order: the third slot may be any compatible region (e.g. Cairo, Dubai); allow repeats inside the 30-day window; relax the spread rule to distance only; show two picks. Price cap and exclusions never relax. |
 | S7 | Destination without cached text is allowed and shows the fallback line (city, country, flight time). |
 
-The prototypes `prototypes/spread_rule.py` and `prototypes/daily_picker.py` are the reference behaviour (strict rule worked on about 96–99% of simulated days).
+The prototypes `software/prototypes/spread_rule.py` and `software/prototypes/daily_picker.py` are the reference behaviour (strict rule worked on about 96–99% of simulated days).
 
 ## 6. Display
 

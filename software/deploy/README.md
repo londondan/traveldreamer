@@ -1,5 +1,7 @@
 # Deploy and test environments
 
+Run the commands on this page from the `software/` folder.
+
 | Where | Purpose | How |
 | --- | --- | --- |
 | Laptop | Logic, render, full-day and year simulations | `.venv/bin/python -m pytest`, `python -m traveldreamer.simulate`, `python -m traveldreamer.simulate_year` |
@@ -30,4 +32,4 @@ Secrets are never copied to the VM. When the fetcher exists, put a test key in `
 ## Notes
 
 - Units use `__APP__` and `__USER__` placeholders; `deploy/install-units.sh` fills them for whichever user and folder it runs from, so the same files work on the VM and the Pi.
-- The redraw service currently runs the day simulator as a placeholder until the real `tick` entry point exists.
+- The redraw service runs `python -m traveldreamer.tick` every hour from 00:00 to 20:00.

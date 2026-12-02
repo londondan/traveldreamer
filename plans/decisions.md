@@ -27,11 +27,11 @@ Closed questions, with the plan item they resolve. Newest at the bottom.
 | Plan item | Decision | Basis |
 | --- | --- | --- |
 | S9.3 exclusions | **Exclude Russia and Belarus always, plus every country the US State Department currently advises against (Ukraine etc.).** Which levels count (Level 4 only, or Levels 3 and 4) is still open. Stored as an editable exclude list (`excluded_countries`), refreshed by hand from travel.state.gov. | Dan's request. The official page blocks automated reads (bot check), so the list must be pasted or built from a secondary source |
-| S3.1 far-apart rule | **Anchor on bearing, relaxed by distance** (the further apart, the smaller the bearing gap needed). Exact numbers still being tuned; see the prototype. | Dan's idea; `prototypes/spread_rule.py` |
+| S3.1 far-apart rule | **Anchor on bearing, relaxed by distance** (the further apart, the smaller the bearing gap needed). Exact numbers still being tuned; see the prototype. | Dan's idea; `software/prototypes/spread_rule.py` |
 | S3.x pick order | **Pick the two non-Europe destinations first and Europe last.** The Europe slot then fits whatever was chosen. | Dan's proposal; tested in the prototype |
 
-| S9.3 exclusion levels | **Level 4 only** (24 countries as of 2026-11-30, in `config/excluded_countries.json`), plus Russia and Belarus (already on it). Level 3 countries (Colombia, UAE, Israel, Qatar, Kenya and others) stay allowed. | Dan's choice; list from secondary trackers, not the official page |
-| S9.3 Mexico | **Exclude Mexican airports in the six Level 4 states** (Colima, Guerrero, Michoacán, Sinaloa, Tamaulipas, Zacatecas), mapped by hand by IATA code in `config/excluded_countries.json`. The rest of Mexico stays allowed. | Dan's choice; state list from news sources (last seen Oct 6, 2026), not the official page |
+| S9.3 exclusion levels | **Level 4 only** (24 countries as of 2026-11-30, in `software/config/excluded_countries.json`), plus Russia and Belarus (already on it). Level 3 countries (Colombia, UAE, Israel, Qatar, Kenya and others) stay allowed. | Dan's choice; list from secondary trackers, not the official page |
+| S9.3 Mexico | **Exclude Mexican airports in the six Level 4 states** (Colima, Guerrero, Michoacán, Sinaloa, Tamaulipas, Zacatecas), mapped by hand by IATA code in `software/config/excluded_countries.json`. The rest of Mexico stays allowed. | Dan's choice; state list from news sources (last seen Oct 6, 2026), not the official page |
 
 ## 2026-11-30 (round 3: scoring and timing)
 
@@ -47,7 +47,7 @@ Closed questions, with the plan item they resolve. Newest at the bottom.
 | Plan item | Decision | Basis |
 | --- | --- | --- |
 | S2.5 price cap | **$1,800 per person**, round trip (configurable). | Dan's choice |
-| S3.3 Europe weighting | **Europe is a probability, not a guarantee.** Each day a Europe day is drawn with probability `p_europe` (start at **0.8**, tune toward 0.66). Two non-Europe picks first, Europe last. On non-Europe days all three picks are non-Europe, which gives Middle East/North Africa picks a regular home. | Dan's idea; simulated in `prototypes/daily_picker.py` |
+| S3.3 Europe weighting | **Europe is a probability, not a guarantee.** Each day a Europe day is drawn with probability `p_europe` (start at **0.8**, tune toward 0.66). Two non-Europe picks first, Europe last. On non-Europe days all three picks are non-Europe, which gives Middle East/North Africa picks a regular home. | Dan's idea; simulated in `software/prototypes/daily_picker.py` |
 | S3.6 fallback ladder (updated) | When a Europe day cannot be completed: (1) the third slot may be any compatible destination, e.g. Cairo or Dubai; (2) allow repeats inside the no-repeat window; (3) relax the spread rule to distance only; (4) show two picks. Price cap and exclusions never relax. | Simulated: strict rule works about 96–99% of days |
 | S3.1 spread rule (numbers) | Distance floor 3,500 km between any two picks; required bearing gap 60° at 2,000 km, falling 1° per 60 km, zero from about 5,600 km. | Prototype; tune later |
 
@@ -147,7 +147,7 @@ Proposed defaults, treated as decided unless Dan objects: S5.10 skip the refresh
 | --- | --- | --- |
 | Inky Impression 7.3" | In stock at PiShop.us, $84.95 (Adafruit out of stock). | Retailer page read 2026-12-01 |
 | Pi | Zero 2 W out of stock at Adafruit, SparkFun, PiShop.us; Digi-Key unconfirmed (blocked my read). Pi 3A+ out of stock at PiShop.us. **Zero WH in stock at Adafruit, $16**; proposed as the stop-gap, swappable for a Zero 2 W later. | Retailer pages; Dan to choose |
-| SerpApi terms, weather, licences | Closed: see `plans/hardware-shopping-list.md`. | ToS page, Open-Meteo docs, Fontsource and GitHub |
+| SerpApi terms, weather, licences | Closed: see `hardware/shopping-list.md`. | ToS page, Open-Meteo docs, Fontsource and GitHub |
 | Frame | Open: FISKBO-size is too shallow; need a deeper 5x7 shadow box. | Dimensions from Adafruit and IKEA listings |
 
 ## 2026-12-01 (round 18: true-size legibility test)
@@ -165,3 +165,10 @@ Proposed defaults, treated as decided unless Dan objects: S5.10 skip the refresh
 | Order now | Inky Impression 7.3" (PiShop.us), Zero WH and 5 V 2.5 A power supply (Adafruit), 32 GB microSD. Dan places the orders. | Dan |
 | Frame | **Deferred.** Dan wants to try a larger, boxier frame with a mat around the panel; interior must be deep enough for the Pi, the display board and the power supply. Choose once the parts arrive and can be measured. | Dan's choice |
 | Outlet | There is an outlet behind the frame position; Dan may sink (recess) it into the wall so the plug sits flatter. | Dan |
+
+## 2026-12-02 (round 20: repository)
+
+| Plan item | Decision | Basis |
+| --- | --- | --- |
+| S8.3 Git remote (replaces round 12) | **Public GitHub repo**, `londondan/traveldreamer`, so it can be shared. The Pi can pull over HTTPS without a deploy key. | Dan's choice |
+| Repository layout | **`hardware/`** for selected parts, assembly and installation; **`software/`** for code, tests, config and deploy scripts. Specs and plans stay at the top level. | Dan's choice |
