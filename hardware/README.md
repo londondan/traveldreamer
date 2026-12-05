@@ -4,9 +4,9 @@ The parts for the frame and how to put them together.
 
 | Document | What's in it |
 | --- | --- |
-| [Assembly](assembly.md) | Putting the display, computer and frame together (draft) |
-| [Installation](installation.md) | Setting up the Pi and the software, and hanging the frame (draft) |
-| [Shopping list](shopping-list.md) | Where to buy, prices and stock as checked on Dec 1, 2026 |
+| [Assembly manual](assembly.md) | Step-by-step build, from parts to a framed picture on the wall (draft) |
+| [Installation](installation.md) | Setting up the Pi and the software (draft) |
+| [Shopping list](shopping-list.md) | Where to buy, prices and stock, last checked Dec 5, 2026 |
 | [Purchase plan](purchase-plan.md) | The earlier pre-purchase plan, kept for background. The selections below replace it where they differ |
 
 ## Selected parts
@@ -14,12 +14,13 @@ The parts for the frame and how to put them together.
 | Part | Selection | Price when checked |
 | --- | --- | --- |
 | Display | [Pimoroni Inky Impression 7.3" (2025 edition, Spectra 6, 800×480)](https://www.pishop.us/product/inky-impression-7-3-2025-edition/), PIM773 | $84.95 |
-| Computer | [Raspberry Pi Zero WH](https://www.adafruit.com/product/3708) (pre-soldered header) | $16.00 |
-| Power | [5 V 2.5 A supply with micro-USB cable](https://www.adafruit.com/product/1995) | $8.25 |
+| Computer | [Raspberry Pi Zero W](https://www.adafruit.com/product/3400) (no header) | $15.00 |
+| Header | 2×20 male header strip, soldered on ([add-on with the board](https://www.adafruit.com/product/3400)) | $0.95 |
+| Power | 20 W USB-C charger (model to be recorded) plus a short USB-C to micro-USB cable | |
 | Storage | 32 GB microSD, name brand | about $10 |
 | Frame | **Not yet chosen** (see below) | about $5–20 |
 
-A Raspberry Pi Zero 2 W can replace the Zero WH later; it has the same size and header. The Zero WH was chosen because it was in stock.
+A Raspberry Pi Zero 2 W can replace the Zero W later; it has the same size and takes the same header. The Zero W was chosen because it was in stock and keeps the build slim.
 
 ## Key dimensions
 

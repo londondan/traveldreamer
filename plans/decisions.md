@@ -180,3 +180,18 @@ Proposed defaults, treated as decided unless Dan objects: S5.10 skip the refresh
 | A6 content storage | "Known for" lines and display names live in `software/content/known_for.txt`, copied into `destination_content` on each run. First draft covers the fixture destinations; **not yet reviewed by Dan**. | Built 2026-12-02 |
 | D6 weather | Open-Meteo, read once per scheduled redraw; a reading up to 3 hours old covers an outage, otherwise the line is left off. Credit in the README. | Built 2026-12-02 |
 
+
+## 2026-12-05 (round 22: computer, replaces the round 19 Pi choice)
+
+| Plan item | Decision | Basis |
+| --- | --- | --- |
+| Pi | **Raspberry Pi Zero W without header (Adafruit, $15), header soldered by Dan** (2x20, 40 joints). | Zero WH sold out; Dan can solder and prefers the slim build over a Pi 3 B+ |
+| Power | Slim flat charger (Nimble Wally Ultra 30W) plus a short USB-C to micro-USB cable proposed; **not yet confirmed**. | Dan wants a minimal profile at the outlet |
+
+## 2026-12-05 (round 23: ordered)
+
+| Plan item | Decision | Basis |
+| --- | --- | --- |
+| Order | **Ordered:** Pi Zero W, Inky Impression 7.3", a 20 W charger, a USB-C to micro-USB cable. | Dan |
+| Power (settles round 22) | **20 W USB-C charger** instead of the proposed 30 W Nimble; model not recorded. Check `vcgencmd get_throttled` after setup. | Dan's choice |
+| Also bought | 2x20 header strip; microSD card. | Dan confirmed |

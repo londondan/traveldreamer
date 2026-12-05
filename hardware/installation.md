@@ -1,61 +1,171 @@
 # Installation
 
-> **Draft, not yet tested on a Pi.** The deploy scripts are written, but these steps have not been run on the real hardware.
+Setting up the Pi and the software. The [assembly manual](assembly.md) says when to do each part.
+
+> **Draft, not yet tested on a Pi.** These steps have not been run on the real hardware.
 
 ## 1. Prepare the SD card
 
-With Raspberry Pi Imager, write **Raspberry Pi OS Lite (32-bit)** to the card. In its settings, set a username and password, your Wi-Fi network (2.4 GHz) and time zone, and turn on SSH.
+On a laptop, use [Raspberry Pi Imager](https://www.raspberrypi.com/software/):
+
+1. Device: **Raspberry Pi Zero W**.
+2. Operating system: **Raspberry Pi OS Lite (32-bit)** (it may be under "Raspberry Pi OS (other)"). The 64-bit versions do not run on a Zero W.
+3. Storage: your microSD card. Everything on it will be erased.
+4. Customisation: set hostname `traveldreamer`, a username and password, your Wi-Fi network (2.4 GHz only) and country, time zone `America/New_York`, and turn on SSH.
+5. Write the card and wait for verification to finish.
 
 ## 2. Prepare the Pi
 
-Connect over SSH. Turn on SPI and I2C with `sudo raspi-config` (under Interface Options), then install the tools:
+Connect over SSH:
 
 ```bash
-sudo apt update && sudo apt install -y git python3-venv
+ssh YOURUSER@traveldreamer.local
+```
+
+Update, and install the system packages:
+
+```bash
+sudo apt update && sudo apt full-upgrade -y
+```
+
+```bash
+sudo apt install -y git python3-venv libopenblas0-pthread libgfortran5 libwebpmux3 libwebpdemux2 liblcms2-2 libopenjp2-7
+```
+
+Turn on SPI and I2C, which the screen uses:
+
+```bash
+sudo raspi-config nonint do_spi 0
+```
+
+```bash
+sudo raspi-config nonint do_i2c 0
+```
+
+Let the screen library control its own chip-select pin:
+
+```bash
+echo "dtoverlay=spi0-0cs" | sudo tee -a /boot/firmware/config.txt
+```
+
+```bash
+sudo reboot
 ```
 
 ## 3. Get the software
+
+Log in again after the reboot. On a Zero W the install is slow; let it finish.
 
 ```bash
 git clone https://github.com/londondan/traveldreamer.git ~/traveldreamer
 ```
 
 ```bash
-cd ~/traveldreamer/software
+cd ~/traveldreamer/software && python3 -m venv .venv && .venv/bin/pip install -e '.[pi]'
 ```
+
+Run the remaining commands from `~/traveldreamer/software`.
+
+## 4. Test the screen with saved data
+
+This uses fare results saved in the repo, so it needs no key and spends no search quota. Switch the output to the screen:
 
 ```bash
-python3 -m venv .venv && .venv/bin/pip install -e '.[pi]'
+sed -i 's/^backend = "png"/backend = "inky"/' config.toml
 ```
 
-## 4. Configure
+Draw one screen, pretending it is 11 AM today:
 
-- Copy `.env.example` to `.env` and add your [SerpApi](https://serpapi.com/) key.
-- In `config.toml`, set `backend = "inky"` under `[display]` and `source = "serpapi"` under `[fetch]`.
-- Check the `[origin]` airport and the `[[windows]]` travel dates.
+```bash
+.venv/bin/python -m traveldreamer.tick --now "$(date +%F)T11:00:00$(date +%:z)"
+```
 
-`config.toml` is tracked by Git, so these local edits can block a later update if the same file changes in the repo.
+The panel flashes for about half a minute, then shows three destinations. The log line should include `refreshed=True`.
 
-## 5. Start it
+Then delete the test data, so saved fares never mix with real ones:
 
-Run one update by hand:
+```bash
+rm -r ~/traveldreamer/software/data
+```
+
+## 5. Switch to live fares
+
+Create the secrets file, and add your [SerpApi](https://serpapi.com/) key after `SERPAPI_KEY=`:
+
+```bash
+cp .env.example .env && chmod 600 .env && nano .env
+```
+
+Use saved data no longer:
+
+```bash
+sed -i 's/^source = "fixtures"/source = "serpapi"/' config.toml
+```
+
+Check the `[origin]` airport and the `[[windows]]` travel dates in `config.toml`. This file is tracked by Git, so these local edits can block a later update if the same file changes in the repo.
+
+Fetch once by hand. This uses up to 3 of your monthly searches. Fares are only fetched from 3 AM to 11 AM; **if it is later than 11 AM**, use:
+
+```bash
+.venv/bin/python -m traveldreamer.tick --now "$(date +%F)T11:00:00$(date +%:z)"
+```
+
+If it is between 3 AM and 11 AM, use:
 
 ```bash
 .venv/bin/python -m traveldreamer.tick
 ```
 
-Then install the hourly timer:
+Between midnight and 3 AM, wait until 3.
+
+## 6. Start the hourly timer
 
 ```bash
 deploy/install-units.sh
 ```
 
-## 6. Updating later
+Keep the logs from filling the card:
+
+```bash
+sudo mkdir -p /etc/systemd/journald.conf.d && printf '[Journal]\nSystemMaxUse=100M\n' | sudo tee /etc/systemd/journald.conf.d/size.conf && sudo systemctl restart systemd-journald
+```
+
+## 7. Check it
+
+The next run should be on the next hour (there are none from 9 PM to midnight):
+
+```bash
+systemctl list-timers traveldreamer-redraw.timer
+```
+
+Read the log:
+
+```bash
+journalctl -u traveldreamer-redraw -n 30 --no-pager
+```
+
+Check the power supply (`throttled=0x0` is good):
+
+```bash
+vcgencmd get_throttled
+```
+
+Finally, restart with `sudo reboot` and confirm the timer is still listed.
+
+## 8. Remote access (optional)
+
+To reach the frame from outside your home, install [Tailscale](https://tailscale.com/download/linux) and sign in with your own account:
+
+```bash
+curl -fsSL https://tailscale.com/install.sh | sh
+```
+
+```bash
+sudo tailscale up
+```
+
+## Updating later
 
 ```bash
 cd ~/traveldreamer/software && deploy/deploy.sh
 ```
-
-## 7. Hang it
-
-Place the frame near an outlet, within Wi-Fi range, where you can read it from a few feet away.
