@@ -28,4 +28,6 @@ def quantize(img: Image.Image) -> Image.Image:
 
 
 def colours_used(img: Image.Image) -> set:
-    return {c for _, c in img.convert("RGB").getcolors(maxcolors=1 << 24)}
+    rgb = img.convert("RGB")
+    # cap at the pixel count: Pillow reserves memory for maxcolors, and the Pi only has 512 MB
+    return {c for _, c in rgb.getcolors(maxcolors=rgb.width * rgb.height)}

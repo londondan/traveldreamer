@@ -22,12 +22,14 @@ The VM is Ubuntu 24.04 (Python 3.12), not Raspberry Pi OS (Python 3.11), and 1 C
 
 | Drill | Command | Expect |
 | --- | --- | --- |
-| Wi-Fi or API loss | `vm.sh offline` ... `vm.sh online` | Last good trio stays up; stale dot after 36 h |
+| Wi-Fi or API loss | `vm.sh offline` ... `vm.sh online` (also fails fixture fetches, via `data/fail_fetch`) | Last good trio stays up; stale dot after 36 h |
 | Stale marker, DST | `vm.sh set-date "2027-03-14 01:59:50"`, then `vm.sh ntp-on` | Correct redraws across the change |
 | Cold boot | `vm.sh reboot` | Timer enabled and active with no help |
 | Code push | edit, `vm.sh sync` | Tests still pass in the VM (`vm.sh setup`) |
 
 Secrets are never copied to the VM. When the fetcher exists, put a test key in `~/traveldreamer/.env` inside the VM by hand.
+
+Run all of these in one go, with PASS/FAIL output, then reset the VM for the soak: `deploy/vm/drills.sh`.
 
 ## Notes
 

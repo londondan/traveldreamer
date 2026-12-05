@@ -213,3 +213,12 @@ def test_serpapi_client_builds_request_and_reports_errors():
         SerpApiClient("KEY", {}, "CLT", lambda u, p: {"error": "Invalid API key"}).explore("europe", date(2027, 3, 14), date(2027, 3, 21))
     with pytest.raises(FetchError):
         SerpApiClient("", {}, "CLT")
+
+
+def test_outage_flag_fails_fixture_fetches(tmp_path):
+    flag = tmp_path / "fail_fetch"
+    client = FixtureClient(fail_flag=flag)
+    client.explore("europe", date(2027, 3, 14), date(2027, 3, 21))
+    flag.touch()
+    with pytest.raises(FetchError):
+        client.explore("europe", date(2027, 3, 14), date(2027, 3, 21))

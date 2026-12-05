@@ -45,12 +45,18 @@ class SerpApiClient:
 
 
 class FixtureClient:
-    """Replays saved fixtures (real API JSON). Used for laptop/VM soak runs."""
+    """Replays saved fixtures (real API JSON). Used for laptop/VM soak runs.
 
-    def __init__(self, fixture_dir: Path | None = None):
+    Outage drill: while the file data/fail_fetch exists, every fetch fails.
+    """
+
+    def __init__(self, fixture_dir: Path | None = None, fail_flag: Path | None = None):
         from .config import ROOT
         from .simulate_year import FIXTURE_FILES
         self.dir, self.files = Path(fixture_dir or ROOT / "fixtures"), FIXTURE_FILES
+        self.fail_flag = Path(fail_flag or ROOT / "data" / "fail_fetch")
 
     def explore(self, region: str, outbound: date, ret: date) -> dict:
+        if self.fail_flag.exists():
+            raise FetchError(f"simulated outage ({self.fail_flag} exists)")
         return json.loads((self.dir / self.files[region]).read_text())
