@@ -80,19 +80,30 @@ def _draw_list(d, trio, active):
         cy = y + rh // 2
         d.ellipse([12, cy - 12, 36, cy + 12], fill=SLOT_COLOURS[i], outline=WHITE if on else BLACK, width=2)
         _text(d, (24, cy), str(i + 1), "bold", 16, WHITE, "mm")
-        _text(d, (50, y + 36), t.name, "display", 40, fg, "ls", maxw=265)
+        _text(d, (50, y + 36), t.name, "display", LIST_NAME[0], fg, "ls", maxw=LIST_NAME[1])
         sub = f"{t.country} · {fmt_dur(t.duration_min)}" if t.duration_min else t.country
         _text(d, (50, y + 63), sub, "body", 16, fg, "ls", maxw=265, min_size=14)
         _text(d, (MAPW - 12, cy), f"${t.price:,}", "display", 52, fg, "rm", maxw=150)
 
 
-def _draw_poster(img, d, t, i, window, origin_code, known_for, weather):
+def _draw_stamp(d, deal):
+    """Red pill beside 'per person, round trip': a flat fill, no rotation, so it stays crisp (R5)."""
+    text = f"{deal.pct}% below usual"
+    f = fonts.get("bold", 15)
+    w = int(d.textlength(text, font=f)) + 16
+    d.rectangle([W - 12 - w, 200, W - 12, 224], fill=PAL["red"])
+    d.text((W - 12 - w // 2, 212), text, font=f, fill=WHITE, anchor="mm")
+
+
+def _draw_poster(img, d, t, i, window, origin_code, known_for, weather, deal=None, typical=None):
     d.rectangle([PX0, 0, W, 120], fill=SLOT_COLOURS[i])
     _text(d, (W - 10, 8), window_label(window), "body", 16, WHITE, "ra", maxw=PW - 20, min_size=12)
-    _text(d, (PX0 + 12, 88), t.name, "display", 60, WHITE, "ls", maxw=PW - 24, min_size=40)
+    _text(d, (PX0 + 12, 88), t.name, "display", POSTER_NAME[0], WHITE, "ls", maxw=POSTER_NAME[1], min_size=POSTER_NAME[2])
     _text(d, (PX0 + 12, 112), t.country, "bold", 18, YELLOW, "ls", maxw=PW - 24, min_size=16)
     _text(d, (PX0 + 12, 195), f"${t.price:,}", "display", 80, BLACK, "ls", maxw=PW - 24, min_size=40)
     _text(d, (PX0 + 14, 218), "per person, round trip", "body", 16, BLACK, "ls")
+    if deal:
+        _draw_stamp(d, deal)
     if known_for:
         for k, (text, icon) in enumerate(known_for[:3]):
             cy = 242 + k * 28
@@ -108,26 +119,39 @@ def _draw_poster(img, d, t, i, window, origin_code, known_for, weather):
               maxw=PW - 28, min_size=16)
     d.line([PX0 + 12, 316, W - 12, 316], fill=BLACK)
     if weather:
-        _text(d, (PX0 + 14, 330), weather, "bold", 16, BLACK, "lm", maxw=PW - 28, min_size=13)
+        _text(d, (PX0 + 14, 328 if typical else 330), weather, "bold", 16, BLACK, "lm", maxw=PW - 28, min_size=13)
+    if typical:                                        # V1 E2: under the current temperature, or in its place
+        _text(d, (PX0 + 14, 349 if weather else 330), typical, "body", 16, BLACK, "lm", maxw=PW - 28, min_size=13)
     # the fallback text above already gives the flight time, so do not repeat it
     flight = " · ".join(x for x in (fmt_dur(t.duration_min) if known_for else "", fmt_stops(t.stops)) if x)
     lines = [x for x in (flight, t.airline, f"{origin_code} to {t.code}") if x]
     for k, line in enumerate(lines):
-        _text(d, (PX0 + 14, 370 + k * 26), line, "body", 16, BLACK, "lm", maxw=QR_X - PX0 - 20, min_size=13)
+        _text(d, (PX0 + 14, 380 + k * 24), line, "body", 16, BLACK, "lm", maxw=QR_X - PX0 - 20, min_size=13)
     if window:
         q = qr_image(flights_url(origin_code, t.code, window.start, window.end), 100)
         img.paste(q, (W - q.width - 8, 448 - q.height))
 
 
 PW = W - PX0
+LIST_NAME = (40, 265)                  # city name in the map-pane list: start size, width
+POSTER_NAME = (60, PW - 24, 40)        # city name in the poster header: start size, width, smallest size
+
+
+def name_fits(name: str) -> bool:
+    """True when the city name shows in full in both places (list row and poster header), without an ellipsis."""
+    return (fonts.fit("display", name, LIST_NAME[0], LIST_NAME[1])[1] == name
+            and fonts.fit("display", name, POSTER_NAME[0], POSTER_NAME[1], POSTER_NAME[2])[1] == name)
 QR_X = W - 8 - 100
 KNOWN_W = PW - 52                      # room for one "known for" line beside its icon
 
 
 def render_screen(slot: int, trio=None, window=None, updated: str = "", stale: bool = False,
                   origin=DEFAULT_ORIGIN, origin_code: str = "CLT", content: dict | None = None,
-                  weather: dict | None = None) -> Image.Image:
-    """content: airport code -> [(text, icon_tag), ...] (up to 3). weather: airport code -> one line."""
+                  weather: dict | None = None, deals: dict | None = None,
+                  typical: dict | None = None) -> Image.Image:
+    """content: airport code -> [(text, icon_tag), ...] (up to 3). weather: airport code -> one line.
+    deals: airport code -> deals.Deal, only for destinations that earned a stamp.
+    typical: airport code -> 'Usually 50–64°F in March' (climate.lines)."""
     img = Image.new("RGB", (W, H), WHITE)
     d = _draw(img)
     if trio:
@@ -137,7 +161,8 @@ def render_screen(slot: int, trio=None, window=None, updated: str = "", stale: b
         _draw_list(d, trio, active)
         d.line([MAPW, 0, MAPW, H], fill=BLACK, width=2)
         t = trio[active]
-        _draw_poster(img, d, t, active, window, origin_code, (content or {}).get(t.code), (weather or {}).get(t.code))
+        _draw_poster(img, d, t, active, window, origin_code, (content or {}).get(t.code), (weather or {}).get(t.code),
+                     (deals or {}).get(t.code), (typical or {}).get(t.code))
     else:                                              # R10: same layout, no prices
         img.paste(basemap.get(), (0, 0))
         d = _draw(img)

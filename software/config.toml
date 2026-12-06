@@ -11,6 +11,8 @@ backend = "png"            # "png" on laptop/VM, "inky" on the Pi
 png_dir = "out"
 width = 800
 height = 480
+typical_weather = true       # "Usually 50-64°F in March" under the current temperature (content/typical_weather.txt)
+season_hooks = true         # third "known for" line becomes a season hook when one exists for the window month
 
 [schedule]
 timezone = "America/New_York"
@@ -22,6 +24,17 @@ no_repeat_days = 30
 p_europe = 0.8
 min_km = 3500
 lead_days = 90
+
+[deals]
+# "Below usual" stamp (V1 H1-H4): needs this many earlier days of the same window's prices.
+enabled = true
+min_pct = 0.15             # stamp only when at least this far below the median of earlier days
+min_days = 5
+lookback_days = 30
+# Google price insights: one google_flights search per picked destination per day (about 90 a month on top
+# of the region fetches). Gives a stamp from day one, from Google's own two-month history. Off until chosen.
+google_insights = false
+insights_min_points = 14   # earlier days Google must show before we trust its history
 
 [quota]
 monthly_limit = 250
