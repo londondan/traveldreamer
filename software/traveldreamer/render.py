@@ -5,6 +5,7 @@ nearest-colour mapping is a safety net rather than a fix-up.
 """
 from __future__ import annotations
 
+import logging
 from datetime import date
 
 from PIL import Image, ImageDraw
@@ -13,11 +14,15 @@ from . import basemap, fonts, icons
 from .palette import PAL, quantize
 from .qr import flights_url, qr_image
 
+log = logging.getLogger(__name__)
 W, H, MAPW, MAPH = 800, 480, basemap.MAPW, basemap.MAPH
 PX0 = MAPW + 2                         # poster pane starts after the 2 px divider
 SLOT_COLOURS = [PAL["red"], PAL["blue"], PAL["green"]]
 DEFAULT_ORIGIN = (35.2140, -80.9431)   # CLT
 BLACK, WHITE, YELLOW = PAL["black"], PAL["white"], PAL["yellow"]
+# map style -> (arc width, active arc width, white edge around each arc in px). The edge keeps the dark
+# blue and green arcs apart from the coastlines on the real panel, where black and navy look alike.
+ARCS = {"borders": (2, 3, 0), "coast": (3, 4, 1)}
 
 
 def fmt_dur(mins) -> str:
@@ -49,8 +54,9 @@ def _text(d, xy, text, role, size, fill, anchor="la", maxw=None, min_size=None):
     d.text(xy, text, font=f, fill=fill, anchor=anchor)
 
 
-def _draw_map(img, trio, active, origin):
-    img.paste(basemap.get(), (0, 0))
+def _draw_map(img, trio, active, origin, style="borders"):
+    img.paste(basemap.get(style), (0, 0))
+    arc_w, arc_w_active, arc_case = ARCS[style]
     d = _draw(img)
     clt = basemap.proj(*origin)
     for i, t in enumerate(trio):
@@ -59,7 +65,10 @@ def _draw_map(img, trio, active, origin):
         pts = [((1 - u) ** 2 * clt[0] + 2 * (1 - u) * u * mx + u * u * p[0],
                 (1 - u) ** 2 * clt[1] + 2 * (1 - u) * u * my + u * u * p[1])
                for u in (k / 40 for k in range(41))]
-        d.line(pts, fill=SLOT_COLOURS[i], width=3 if i == active else 2)
+        w = arc_w_active if i == active else arc_w
+        if arc_case:
+            d.line(pts, fill=WHITE, width=w + 2 * arc_case)
+        d.line(pts, fill=SLOT_COLOURS[i], width=w)
     for i, t in enumerate(trio):                       # dots on top of every arc
         p = basemap.proj(*t.pos)
         r = 9 if i == active else 7
@@ -148,15 +157,19 @@ KNOWN_W = PW - 52                      # room for one "known for" line beside it
 def render_screen(slot: int, trio=None, window=None, updated: str = "", stale: bool = False,
                   origin=DEFAULT_ORIGIN, origin_code: str = "CLT", content: dict | None = None,
                   weather: dict | None = None, deals: dict | None = None,
-                  typical: dict | None = None) -> Image.Image:
+                  typical: dict | None = None, map_style: str = "borders") -> Image.Image:
     """content: airport code -> [(text, icon_tag), ...] (up to 3). weather: airport code -> one line.
     deals: airport code -> deals.Deal, only for destinations that earned a stamp.
-    typical: airport code -> 'Usually 50–64°F in March' (climate.lines)."""
+    typical: airport code -> 'Usually 50–64°F in March' (climate.lines).
+    map_style: "borders" (white land, country borders) or "coast" (yellow land, coastlines only)."""
+    if map_style not in basemap.STYLES:                # a typo in config.toml must not stop the screen drawing
+        log.warning("unknown map_style %r; using 'borders'", map_style)
+        map_style = "borders"
     img = Image.new("RGB", (W, H), WHITE)
     d = _draw(img)
     if trio:
         active = (slot - 1) % len(trio)
-        _draw_map(img, trio, active, origin)
+        _draw_map(img, trio, active, origin, map_style)
         d = _draw(img)
         _draw_list(d, trio, active)
         d.line([MAPW, 0, MAPW, H], fill=BLACK, width=2)
@@ -164,7 +177,7 @@ def render_screen(slot: int, trio=None, window=None, updated: str = "", stale: b
         _draw_poster(img, d, t, active, window, origin_code, (content or {}).get(t.code), (weather or {}).get(t.code),
                      (deals or {}).get(t.code), (typical or {}).get(t.code))
     else:                                              # R10: same layout, no prices
-        img.paste(basemap.get(), (0, 0))
+        img.paste(basemap.get(map_style), (0, 0))
         d = _draw(img)
         clt = basemap.proj(*origin)
         d.rectangle([clt[0] - 5, clt[1] - 5, clt[0] + 5, clt[1] + 5], fill=BLACK, outline=WHITE)
