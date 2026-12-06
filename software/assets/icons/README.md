@@ -1,6 +1,6 @@
 # Icons (R6)
 
-[Tabler Icons](https://github.com/tabler/tabler-icons) (MIT, see `LICENSE-tabler.txt`), outline style, rasterised to 24x24 black-on-transparent PNGs
+[Tabler Icons](https://github.com/tabler/tabler-icons) (MIT, see `LICENSE-tabler.txt`), outline style, rasterised to 28x28 black-on-transparent PNGs (2 px strokes, hard edges, no greys)
 and named by tag. These file names are the vocabulary for `content/known_for.json`. A missing icon falls back
 to a coloured bullet.
 
@@ -38,3 +38,7 @@ to a coloured bullet.
 | `volcano` | volcano |
 | `wildlife` | paw |
 | `wine` | glass-full |
+
+The SVG sources are in `svg/`. To rebuild the PNGs (macOS only, uses Quick Look to draw the SVGs):
+
+    python -m traveldreamer.icons_build
