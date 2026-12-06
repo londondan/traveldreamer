@@ -168,7 +168,8 @@ def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions
     img = render_screen(r.slot, trio or None, window, f"{last:%b} {last.day}, {last:%-I:%M %p}" if last else "",
                         res.stale, origin, cfg["origin"]["code"],
                         known, forecast, deals.for_codes(conn, codes, cfg),
-                        climate.lines(codes, window) if cfg.get("display", {}).get("typical_weather", True) else {})
+                        climate.lines(codes, window) if cfg.get("display", {}).get("typical_weather", True) else {},
+                        cfg.get("display", {}).get("map_style", "borders"))
     res.refreshed = display.show(img)
     return res
 
