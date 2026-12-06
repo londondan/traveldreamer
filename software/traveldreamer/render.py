@@ -10,7 +10,7 @@ from datetime import date
 
 from PIL import Image, ImageDraw
 
-from . import basemap, fonts, icons
+from . import basemap, fonts, icons, smooth
 from .palette import PAL, quantize
 from .qr import flights_url, qr_image
 
@@ -22,6 +22,7 @@ DEFAULT_ORIGIN = (35.2140, -80.9431)   # CLT
 BLACK, WHITE, YELLOW = PAL["black"], PAL["white"], PAL["yellow"]
 # map style -> (arc width, active arc width, white edge around each arc in px). The edge keeps the dark
 # blue and green arcs apart from the coastlines on the real panel, where black and navy look alike.
+SMOOTH_SHAPES = True                   # arcs and dots drawn at 4x and shrunk back (see smooth.py)
 ARCS = {"borders": (2, 3, 0), "coast": (3, 4, 1)}
 
 
@@ -66,18 +67,27 @@ def _draw_map(img, trio, active, origin, style="borders"):
                 (1 - u) ** 2 * clt[1] + 2 * (1 - u) * u * my + u * u * p[1])
                for u in (k / 40 for k in range(41))]
         w = arc_w_active if i == active else arc_w
-        if arc_case:
-            d.line(pts, fill=WHITE, width=w + 2 * arc_case)
-        d.line(pts, fill=SLOT_COLOURS[i], width=w)
+        if SMOOTH_SHAPES:
+            if arc_case:
+                smooth.stroke(img, pts, w + 2 * arc_case, WHITE)
+            smooth.stroke(img, pts, w, SLOT_COLOURS[i])
+        else:
+            if arc_case:
+                d.line(pts, fill=WHITE, width=w + 2 * arc_case)
+            d.line(pts, fill=SLOT_COLOURS[i], width=w)
     for i, t in enumerate(trio):                       # dots on top of every arc
         p = basemap.proj(*t.pos)
         r = 9 if i == active else 7
-        d.ellipse([p[0] - r, p[1] - r, p[0] + r, p[1] + r], fill=SLOT_COLOURS[i], outline=BLACK, width=2)
+        if SMOOTH_SHAPES:
+            smooth.disk(img, p[0], p[1], r, BLACK)
+            smooth.disk(img, p[0], p[1], r - 2, SLOT_COLOURS[i])
+        else:
+            d.ellipse([p[0] - r, p[1] - r, p[0] + r, p[1] + r], fill=SLOT_COLOURS[i], outline=BLACK, width=2)
         _text(d, p, str(i + 1), "bold", 12, WHITE, "mm")
     d.rectangle([clt[0] - 5, clt[1] - 5, clt[0] + 5, clt[1] + 5], fill=BLACK, outline=WHITE)
 
 
-def _draw_list(d, trio, active):
+def _draw_list(img, d, trio, active):
     rh = (H - MAPH) // 3
     for i, t in enumerate(trio):
         y = MAPH + i * rh
@@ -87,7 +97,11 @@ def _draw_list(d, trio, active):
             d.rectangle([0, y, MAPW - 1, y + rh - 1], fill=BLACK)
         d.line([0, y, MAPW, y], fill=BLACK)
         cy = y + rh // 2
-        d.ellipse([12, cy - 12, 36, cy + 12], fill=SLOT_COLOURS[i], outline=WHITE if on else BLACK, width=2)
+        if SMOOTH_SHAPES:
+            smooth.disk(img, 24, cy, 12, WHITE if on else BLACK)
+            smooth.disk(img, 24, cy, 10, SLOT_COLOURS[i])
+        else:
+            d.ellipse([12, cy - 12, 36, cy + 12], fill=SLOT_COLOURS[i], outline=WHITE if on else BLACK, width=2)
         _text(d, (24, cy), str(i + 1), "bold", 16, WHITE, "mm")
         _text(d, (50, y + 36), t.name, "display", LIST_NAME[0], fg, "ls", maxw=LIST_NAME[1])
         sub = f"{t.country} · {fmt_dur(t.duration_min)}" if t.duration_min else t.country
@@ -115,27 +129,29 @@ def _draw_poster(img, d, t, i, window, origin_code, known_for, weather, deal=Non
         _draw_stamp(d, deal)
     if known_for:
         for k, (text, icon) in enumerate(known_for[:3]):
-            cy = 242 + k * 28
+            cy = KNOWN_Y0 + k * KNOWN_STEP
             ic = icons.load(icon) if icon else None
             if ic:
-                img.paste(ic, (PX0 + 12, cy - 12), ic)
+                img.paste(ic, (PX0 + 12, cy - ic.height // 2), ic)
             else:
                 d.ellipse([PX0 + 20, cy - 4, PX0 + 28, cy + 4], fill=SLOT_COLOURS[i])
-            _text(d, (PX0 + 44, cy), text, "body", 18, BLACK, "lm", maxw=KNOWN_W, min_size=16)
+            _text(d, (PX0 + KNOWN_X, cy), text, "body", 18, BLACK, "lm", maxw=KNOWN_W, min_size=16)
     else:                                              # S7: no cached text yet
         _text(d, (PX0 + 14, 250), f"{t.name}, {t.country}", "body", 18, BLACK, "lm", maxw=PW - 28, min_size=16)
         _text(d, (PX0 + 14, 278), f"{fmt_dur(t.duration_min)} flight from {origin_code}", "body", 18, BLACK, "lm",
               maxw=PW - 28, min_size=16)
-    d.line([PX0 + 12, 316, W - 12, 316], fill=BLACK)
+    d.line([PX0 + 12, SEP_Y, W - 12, SEP_Y], fill=BLACK)
     if weather:
-        _text(d, (PX0 + 14, 328 if typical else 330), weather, "bold", 16, BLACK, "lm", maxw=PW - 28, min_size=13)
+        _text(d, (PX0 + 14, WEATHER_Y), weather, "bold", 16, BLACK, "lm", maxw=PW - 28, min_size=13)
     if typical:                                        # V1 E2: under the current temperature, or in its place
-        _text(d, (PX0 + 14, 349 if weather else 330), typical, "body", 16, BLACK, "lm", maxw=PW - 28, min_size=13)
+        # stop short of the QR code, which starts at QR_X from y=348: a long month name shrinks the text a little
+        _text(d, (PX0 + 14, TYPICAL_Y if weather else WEATHER_Y), typical, "body", 16, BLACK, "lm",
+              maxw=QR_X - PX0 - 18, min_size=12)
     # the fallback text above already gives the flight time, so do not repeat it
     flight = " · ".join(x for x in (fmt_dur(t.duration_min) if known_for else "", fmt_stops(t.stops)) if x)
     lines = [x for x in (flight, t.airline, f"{origin_code} to {t.code}") if x]
     for k, line in enumerate(lines):
-        _text(d, (PX0 + 14, 380 + k * 24), line, "body", 16, BLACK, "lm", maxw=QR_X - PX0 - 20, min_size=13)
+        _text(d, (PX0 + 14, DETAILS_Y0 + k * 24), line, "body", 16, BLACK, "lm", maxw=QR_X - PX0 - 20, min_size=13)
     if window:
         q = qr_image(flights_url(origin_code, t.code, window.start, window.end), 100)
         img.paste(q, (W - q.width - 8, 448 - q.height))
@@ -151,7 +167,12 @@ def name_fits(name: str) -> bool:
     return (fonts.fit("display", name, LIST_NAME[0], LIST_NAME[1])[1] == name
             and fonts.fit("display", name, POSTER_NAME[0], POSTER_NAME[1], POSTER_NAME[2])[1] == name)
 QR_X = W - 8 - 100
-KNOWN_W = PW - 52                      # room for one "known for" line beside its icon
+KNOWN_X = 46                           # text starts this far into the poster pane, after a 28 px icon
+KNOWN_W = PW - KNOWN_X - 12            # room for one "known for" line beside its icon
+KNOWN_Y0, KNOWN_STEP = 240, 30         # centre of the first "known for" row, and the row spacing
+SEP_Y = 320                            # rule between the "known for" rows and the weather
+WEATHER_Y, TYPICAL_Y = 334, 353
+DETAILS_Y0 = 384                       # first line of flight details (duration, airline, route)
 
 
 def render_screen(slot: int, trio=None, window=None, updated: str = "", stale: bool = False,
@@ -171,7 +192,7 @@ def render_screen(slot: int, trio=None, window=None, updated: str = "", stale: b
         active = (slot - 1) % len(trio)
         _draw_map(img, trio, active, origin, map_style)
         d = _draw(img)
-        _draw_list(d, trio, active)
+        _draw_list(img, d, trio, active)
         d.line([MAPW, 0, MAPW, H], fill=BLACK, width=2)
         t = trio[active]
         _draw_poster(img, d, t, active, window, origin_code, (content or {}).get(t.code), (weather or {}).get(t.code),
