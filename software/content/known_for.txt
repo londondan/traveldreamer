@@ -135,3 +135,12 @@ GEO Georgetown: Kaieteur Falls flights [nature]; Rainforest wildlife [wildlife];
 CUZ Cusco: Gateway to Machu Picchu [monument]; Inca stonework [castle]; Andean treks [hike]
 LIM Lima: Ceviche [fish]; Clifftop Miraflores [beach]; Larco Museum [art]
 MVD Montevideo: Rambla seaside walk [beach]; Mercado grills [food]; Candombe drums [music]
+
+# Added 2026-12-06: priced just over the cap in the Dec 1-2 snapshot, so they become eligible when fares drop.
+# Drafted by Claude from general knowledge. Not yet reviewed.
+HND Tokyo: Shibuya crossing at night [lights]; Counter-seat sushi [fish]; Senso-ji temple [temple]
+KIX Osaka: Dotonbori neon lights [lights]; Takoyaki street food [food]; Osaka Castle [castle]
+CNX Chiang Mai: Old city temples [temple]; Elephant sanctuaries [wildlife]; Khao soi noodles [food]
+KTM Kathmandu: Boudhanath stupa [temple]; Himalayan views [mountain]; Durbar Square [monument]
+BJL Banjul: Kachikally crocodile pool [wildlife]; River Gambia boat trips [boat]; Albert Market [market]
+FLW Flores: Hydrangea-lined roads [garden]; Waterfalls and lakes [nature]; Whale watching [wildlife]

@@ -55,6 +55,14 @@ A simulated full day, written to `out/day/`:
 
 Current temperatures come from [Open-Meteo](https://open-meteo.com/) (free for non-commercial use, no key; data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). A tick sends it only the coordinates of the origin and the three destinations. Set `source = "off"` under `[weather]` in `config.toml` to turn it off.
 
+The "Usually 51–64°F in March" line comes from [typical_weather.txt](content/typical_weather.txt), made once on a laptop from Open-Meteo's historical archive (ERA5 data, 2018 to 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), free for non-commercial use) and never fetched by the frame. After new destinations show up in fares, add their figures (only coordinates are sent):
+
+```bash
+.venv/bin/python -m traveldreamer.climate
+```
+
+Set `typical_weather = false` under `[display]` to hide the line.
+
 ## Secrets
 
 The default settings use saved data and need no key. For live fares, copy `.env.example` to `.env`, add your SerpApi key, and set `source = "serpapi"` in `config.toml`. Never commit `.env`; when you add a setting, put its name without a value in `.env.example`.

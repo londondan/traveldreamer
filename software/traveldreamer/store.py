@@ -57,6 +57,12 @@ def region_fetched(conn, day: date, region: str) -> bool:
                         ).fetchone() is not None
 
 
+def endpoint_tried(conn, day: date, endpoint: str) -> bool:
+    """Any call to `endpoint` on this local day, successful or not (so a failing call is not retried hourly)."""
+    return conn.execute("SELECT 1 FROM api_usage WHERE endpoint=? AND substr(at, 1, 10)=?",
+                        (endpoint, day.isoformat())).fetchone() is not None
+
+
 _FARE_SQL = ("SELECT f.destination_code, d.city, d.country, f.region, f.price, d.lat, d.lon, f.stops,"
              " f.duration_min, f.airline, f.search_url, f.fetched_at FROM fare_quote f"
              " JOIN destination d ON d.code = f.destination_code")

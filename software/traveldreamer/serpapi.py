@@ -44,6 +44,19 @@ class SerpApiClient:
         return data
 
 
+    def insights(self, code: str, outbound: date, ret: date) -> dict:
+        """One google_flights search for CLT to `code`: Google's price level and daily price history."""
+        params = {"engine": "google_flights", "departure_id": self.origin, "arrival_id": code, "type": "1",
+                  "outbound_date": outbound.isoformat(), "return_date": ret.isoformat(),
+                  "adults": 1, "currency": "USD", "hl": "en", "gl": "us", "api_key": self.key}
+        data = self.get_json(ENDPOINT, params)
+        if data.get("error"):
+            raise FetchError(str(data["error"]))
+        if "price_insights" not in data:
+            raise FetchError("response has no price insights")
+        return data
+
+
 class FixtureClient:
     """Replays saved fixtures (real API JSON). Used for laptop/VM soak runs.
 

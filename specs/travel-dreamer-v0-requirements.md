@@ -24,9 +24,9 @@ Hardware is bought only after item 2 passes.
 | Item | Assumption |
 | --- | --- |
 | Display | Pimoroni Inky Impression 7.3" (2025 Spectra 6), 800×480, 6 colours (black, white, red, yellow, green, blue), visible area about 160×96 mm, about 28 s per full refresh |
-| Computer | **Raspberry Pi Zero WH** (original Zero W, pre-soldered header; single-core 1 GHz ARMv6, 512 MB, 2.4 GHz Wi-Fi), Adafruit 3708, $16. 32-bit Raspberry Pi OS Lite |
+| Computer | Raspberry Pi Zero W with a soldered 2x20 header (chosen 2026-12-05); a Zero 2 W or other 40-pin Pi can replace it. Wi-Fi 2.4 GHz |
 | Upgrade path | A Pi Zero 2 W drops in later with no other change (same size and header) |
-| Stock | On 2026-12-01 the Zero WH was in stock at Adafruit (45 units); the Zero 2 W was out of stock at Adafruit, SparkFun and PiShop.us, and Digi-Key was unconfirmed. Pi 3A+ was out of stock; full-size Pis are too deep for the frame. Details in `hardware/shopping-list.md` |
+| Stock | On 2026-12-05 the Zero W (no header) was in stock at Adafruit (3400, $15); the Zero WH had sold out and the Zero 2 W was still unavailable at Adafruit and PiShop.us. Details in `hardware/shopping-list.md` |
 | Power | 5 V USB, no battery, no fan |
 
 ## 4. Data and fares
@@ -105,7 +105,7 @@ About 16 redraws a day. Main viewing windows: 5–8 AM and 9–11 PM. The stale 
 
 **pytest on:** window selection (date table), spread rule, repeat avoidance, quota counter, stale marker; plus a render smoke test (PNG is 800×480 and uses only the six palette colours).
 
-**Test environments.** Logic, render and the full-day simulation run on the laptop. Until the Pi arrives, deployment, systemd timers, timezone and failure drills run in an ARM64 Linux VM on the laptop with the PNG display. Speed, memory, SPI and the panel itself can only be checked on the Zero WH.
+**Test environments.** Logic, render and the full-day simulation run on the laptop. Until the Pi arrives, deployment, systemd timers, timezone and failure drills run in an ARM64 Linux VM on the laptop with the PNG display. Speed, memory, SPI and the panel itself can only be checked on the Zero W.
 
 **Acceptance for V0:**
 1. All pytest tests pass.
@@ -119,7 +119,7 @@ About 16 redraws a day. Main viewing windows: 5–8 AM and 9–11 PM. The stale 
 
 | Risk | Handling |
 | --- | --- |
-| Pi Zero 2 W unavailable | Decided: build on the Zero WH (in stock). It is slower (single core, ARMv6), so measure the render and fetch time on the real board and keep Pillow work light (cache the colour mapping, pre-render the map once). Swap in a Zero 2 W when it returns |
+| Pi Zero 2 W unavailable | Decided: build on the Zero W (in stock). It is slower (single core, ARMv6), so measure the render and fetch time on the real board and keep Pillow work light (cache the colour mapping, pre-render the map once). Swap in a Zero 2 W when it returns |
 | One API provider, no fallback | The stale marker and last-good-trio behaviour; fallback API is V1 |
 | Level 4 and Mexico lists came from secondary sources | Dan to verify against travel.state.gov and refresh by hand |
 | 30-day no-repeat nearly exhausts a pool of about 120 destinations from one snapshot | Ladder step 2; should ease with daily data |
@@ -132,7 +132,7 @@ About 16 redraws a day. Main viewing windows: 5–8 AM and 9–11 PM. The stale 
 2. SerpApi terms on showing fare data on a personal device (concept 1.10) are not yet read.
 3. Weather: whether Open-Meteo gives a useful "typical for the month" figure beyond current temperature is not yet confirmed (concept 1.11); V0 shows current temperature only.
 4. ~~Icon and font licences~~ Closed 2026-12-02: licence files downloaded and stored with the fonts (SIL OFL 1.1) and icons (MIT).
-5. ~~Which Pi~~ Closed: Zero WH, Adafruit 3708 (Zero 2 W later if it comes back). Open: check the Zero WH header against the Inky's fit and the frame depth (hardware plan H13), and confirm 32-bit Pi OS Lite runs Python 3.11 with Pillow and the `inky` library.
+5. ~~Which Pi~~ Closed 2026-12-05: Zero W, Adafruit 3400, header soldered by Dan (Zero 2 W later if it comes back). Open: check the soldered header against the Inky's fit and the frame depth (hardware plan H13), and confirm 32-bit Pi OS Lite runs the needed Python with Pillow and the `inky` library.
 6. Frame, mat and wall or shelf (hardware plan H1–H3).
 
 ## 12. Differences from the concept doc

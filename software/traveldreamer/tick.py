@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
 
-from . import content, store, weather
+from . import climate, content, deals, insights, store, weather
 from .clock import SystemClock
 from .config import load_config, load_env
 from .db import connect
@@ -44,6 +44,7 @@ class TickResult:
     stale: bool = False
     warming_up: bool = False
     quota_blocked: bool = False
+    insights: list = field(default_factory=list)    # destinations whose Google price insights were stored
 
 
 def _fetch_and_pick(now, cfg, conn, client, quota, ex, res: TickResult) -> None:
@@ -89,6 +90,42 @@ def _fetch_and_pick(now, cfg, conn, client, quota, ex, res: TickResult) -> None:
         log.warning("no trio could be picked today")
 
 
+def _fetch_insights(now, cfg, conn, client, quota, res: TickResult) -> None:
+    """One google_flights search per picked destination per day (V1 H-series), off unless configured.
+
+    Each destination gets one attempt a day, successful or not, so a failing route cannot burn quota hourly.
+    """
+    if not deals.settings(cfg)["google_insights"] or not hasattr(client, "insights"):
+        return
+    today = now.date()
+    try:
+        window = target_window(today, cfg["windows"], cfg["selection"]["lead_days"])
+    except NoWindowError:
+        return
+    wid = store.upsert_window(conn, window)
+    for code in store.pick_codes(conn, today):
+        endpoint = f"insight:{code}"
+        if store.endpoint_tried(conn, today, endpoint):
+            continue
+        try:
+            quota.check(now)
+        except QuotaExceeded as e:
+            log.error("quota: %s", e)
+            res.quota_blocked = True
+            return
+        try:
+            ins = insights.parse(client.insights(code, window.start, window.end))
+            if ins is None:
+                raise ValueError("no usable price insights in the response")
+        except Exception as e:
+            log.warning("insights %s failed: %s", code, e)
+            quota.record(now, endpoint, ok=False)
+            continue
+        insights.save(conn, code, wid, now, ins)
+        quota.record(now, endpoint, ok=True)
+        res.insights.append(code)
+
+
 def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions | None = None,
          weather_client=None) -> TickResult:
     res = TickResult()
@@ -106,6 +143,9 @@ def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions
     if FETCH_FIRST_HOUR <= now.hour <= FETCH_LAST_HOUR and not store.pick_codes(conn, today):
         _fetch_and_pick(now, cfg, conn, client, quota, ex, res)
 
+    if FETCH_FIRST_HOUR <= now.hour <= FETCH_LAST_HOUR and store.pick_codes(conn, today):
+        _fetch_insights(now, cfg, conn, client, quota, res)
+
     day = store.latest_pick_day(conn, today)
     trio = [store.latest_fare(conn, c, origin) for c in store.pick_codes(conn, day)] if day else []
     last = store.last_fetch_time(conn)
@@ -122,9 +162,13 @@ def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions
         places = {home: origin, **{t.code: t.pos for t in trio}}
         temps = weather.temperatures(conn, weather_client, places, now, r.at)
         forecast = weather.lines(temps, codes, home, cfg["origin"]["name"])
+    known = store.known_for(conn, codes)
+    if cfg.get("display", {}).get("season_hooks", True):
+        known = content.with_hooks(known, window)
     img = render_screen(r.slot, trio or None, window, f"{last:%b} {last.day}, {last:%-I:%M %p}" if last else "",
                         res.stale, origin, cfg["origin"]["code"],
-                        store.known_for(conn, codes), forecast)
+                        known, forecast, deals.for_codes(conn, codes, cfg),
+                        climate.lines(codes, window) if cfg.get("display", {}).get("typical_weather", True) else {})
     res.refreshed = display.show(img)
     return res
 
