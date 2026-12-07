@@ -11,7 +11,7 @@ backend = "png"            # "png" on laptop/VM, "inky" on the Pi
 png_dir = "out"
 width = 800
 height = 480
-map_style = "coast"          # "coast": yellow land, coastlines only; "borders": the V0 white map with country borders
+map_style = "coast"          # "coast": yellow land, coastlines only; "borders": the V0 white map with country borders; "soft", "softer": no outline, shore fades out
 typical_weather = true       # "Usually 50-64°F in March" under the current temperature (content/typical_weather.txt)
 season_hooks = true         # third "known for" line becomes a season hook when one exists for the window month
 
