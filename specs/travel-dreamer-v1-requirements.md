@@ -61,7 +61,7 @@ The order matters. Better image fidelity is a V1 item, but it is the last one, a
 | C2 | **Batch generation on the laptop** for the missing destinations, in the same format and the same tone rules (V0 R7), merged into `content/known_for.txt` for Dan to skim. Still no live LLM call on the Pi. |
 | C3 | Dan reviews the file once. A `reviewed` marker per line lets us tell reviewed copy from drafted copy. |
 | C4 | **City names** (built): the content file's name wins; for a destination with no line, provider noise is stripped ("Tromsø Municipality" shows "Tromsø", "Federal Territory of Kuala Lumpur" shows "Kuala Lumpur"; "City" and "Island" are left alone because they can be the real name). A test checks that every name in the content file, and every name in the saved fares, shows in full in both the list row and the poster header, with no ellipsis; the coverage report flags any live name that would be cut off. |
-| C5 | Content tests: every line fits its width at the poster font size (already checked) and every tag exists as an icon. Add: no duplicate tags on one poster. |
+| C5 | Content tests: every line fits its width at the poster font size and every tag exists as an icon (both checked). Added 2026-12-09: no poster repeats an icon tag, hooks included (Nairobi had two `wildlife`; 38 season hooks matched an icon already on their poster and were given a different one). |
 | C6 | New icons only if two or more destinations need one that the set lacks (the set is about 33). Same licence rule as V0 R6. |
 
 ### W3. Deal stamp and price history
@@ -76,7 +76,7 @@ The order matters. Better image fidelity is a V1 item, but it is the last one, a
 | H4 | Window changes (Spring to Summer around mid-December) start a fresh history for the new window. The stamp for a new window stays off until H1 is met. Do not compare across windows. |
 | H5 | **Optional bias:** once a stamp exists, allow it to raise a destination's draw weight (for example ×2 for a stamped candidate) inside the spread rule and the 30-day repeat window. Off by default; V0's fully random choice (S4) stays the baseline until Dan turns it on. |
 | H6 | A **history report** command (`python -m traveldreamer.history`, built): for each destination and window, the count, the median, and the latest price. Used to check the stamp by hand on a sample of 10 before the stamp ships. |
-| H7 | Retention: parsed fare rows kept forever (V0 A3). Add a check that the database stays under 100 MB with a warning at 80%. |
+| H7 | Retention: parsed fare rows kept forever (V0 A3). **Size check** (built 2026-12-09, `dbsize.py`): a log warning and one phone notice at 80 MB of 100 MB and another at 100 MB (`[storage] max_mb`); `python -m traveldreamer.dbsize` prints the size. |
 | H8 | **Google price insights (optional, built, off by default).** One SerpApi `google_flights` search per picked destination per day returns Google's low/typical/high label, typical range and about 60 daily prices for that route and window. When enabled (`google_insights = true` in `[deals]`), the stamp compares the route's price with the median of Google's earlier days (excluding the latest), needing at least 14 earlier points, so it works from day one. The price and its baseline come from the same call. If Google's history is usable, its answer is final, including no stamp; if it is too short or stale (more than 2 days) or for another window, own history (H1) decides. One attempt per destination per day, success or not; it respects the quota hard stop. Cost about 90 searches a month on top of about 90 for regions, so about 180 of 250. First live test 2026-12-06: CLT to LIS, Mar 14 to 21 2027 returned `price_level` typical, typical range $560 to $1,050, 61 daily points, median $784 against $784 today. Response saved as `software/fixtures/google_flights_CLT_LIS.json`. |
 
 ### W4. Resilience and alerts
@@ -106,10 +106,10 @@ The order matters. Better image fidelity is a V1 item, but it is the last one, a
 
 | Req | Requirement |
 | --- | --- |
-| O1 | `deploy.sh` runs the full test suite before pushing to the Pi and refuses on failure. |
+| O1 | `deploy.sh` runs the full test suite after pulling and before restarting (built 2026-12-09). It refuses a checkout with local changes; if the tests fail it puts the checkout back on the commit that was running, restarts nothing, and exits 1, because the hourly timer runs straight from the folder. Tested against a throwaway git pair. |
 | O2 | A **screen archive:** keep the last 30 days of final PNGs (small, e-ink flat) on the Pi so Dan can see what was on the wall when his wife says "that one was nice". |
 | O3 | A `traveldreamer pick-why` command prints, for a given date, the candidates, the draws, and which ladder step was used (V0 S6), for debugging odd trios. |
-| O4 | Config validation on start: reject bad windows, a negative price cap, and an unknown region with a clear log line, and keep the last good config running. |
+| O4 | **Config validation** (built 2026-12-09, `config_check.py`): the tick checks `config.toml` first (bad or overlapping windows, a non-positive price cap, an unknown region or timezone, a bad backend, TOML syntax errors) and on any error runs on the last good copy (`data/config.lastgood.toml`), logs each problem and sends one phone notice. An unknown map style is only a warning. With no good copy the tick stops and the screen keeps its picture. `python -m traveldreamer.config_check` checks the file by hand. |
 
 ## 5. Phasing
 
