@@ -117,3 +117,24 @@ def test_preview_sheets_have_the_expected_sizes():
     assert side_by_side(img, gap=12).size == (800, 480 * 2 + 12)
     sheet = contact_sheet([("a", img), ("b", img), ("c", img)], cols=2, pad=10, label_h=20)
     assert sheet.size == (2 * 800 + 3 * 10, 2 * (480 + 20) + 3 * 10)
+
+
+def test_soft_styles_have_no_black_and_fade_the_shore():
+    coast, soft, softer = (basemap.get(s) for s in ("coast", "soft", "softer"))
+    for m in (soft, softer):
+        assert colours_used(m) == {PAL["white"], PAL["yellow"]}
+    land = lambda m: sum(1 for c in m.getdata() if c == PAL["yellow"])
+    assert land(soft) > land(coast) and land(softer) > land(soft)       # the fringe adds yellow dots in the sea
+    mid_atlantic = (165, 80, 185, 110)           # about 60W-45W, 35N-20N
+    assert count(soft, PAL["yellow"], mid_atlantic) == 0                 # open sea stays clean
+
+
+def test_soft_fringe_is_a_checkerboard_one_pixel_from_land():
+    coast, soft = basemap.get("coast"), basemap.get("soft")
+    land = {(x, y) for x in range(480) for y in range(250) if coast.getpixel((x, y)) != PAL["white"]}
+    fringe = {(x, y) for x in range(480) for y in range(250)
+              if soft.getpixel((x, y)) == PAL["yellow"]} - {p for p in land if soft.getpixel(p) == PAL["yellow"]}
+    assert fringe
+    for x, y in list(fringe)[:2000]:
+        assert (x + y) % 2 == 0                                              # checkerboard phase
+        assert any((x + dx, y + dy) in land for dx in (-1, 0, 1) for dy in (-1, 0, 1))   # touches land

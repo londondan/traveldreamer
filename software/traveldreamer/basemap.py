@@ -4,7 +4,7 @@ The Pi only loads the PNG. Rebuild with:  python -m traveldreamer.basemap   (nee
 """
 from __future__ import annotations
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 from .config import ROOT
 from .palette import PAL
@@ -12,9 +12,12 @@ from .palette import PAL
 MAPW, MAPH = 480, 250
 LAT0, LAT1 = 78, -56          # Antarctica dropped
 PATH = ROOT / "assets" / "basemap.png"            # the "borders" style (the V0 look)
-# name -> (land colour, draw country borders, file). "coast" is yellow land with coastlines only.
-STYLES = {"borders": (PAL["white"], True, PATH),
-          "coast": (PAL["yellow"], False, ROOT / "assets" / "basemap_coast.png")}
+# name -> (land colour, draw country borders, file, shore fade). "coast" is yellow land with coastlines only;
+# "soft" and "softer" have no outline: the land edge dissolves into the sea in a pixel-by-pixel pattern.
+STYLES = {"borders": (PAL["white"], True, PATH, 0),
+          "coast": (PAL["yellow"], False, ROOT / "assets" / "basemap_coast.png", 0),
+          "soft": (PAL["yellow"], False, ROOT / "assets" / "basemap_soft.png", 1),
+          "softer": (PAL["yellow"], False, ROOT / "assets" / "basemap_softer.png", 2)}
 SHAPES = ROOT / "assets" / "naturalearth" / "naturalearth_lowres"
 
 
@@ -22,11 +25,15 @@ def proj(lat: float, lon: float, w: int = MAPW, h: int = MAPH) -> tuple:
     return (lon + 180) / 360 * w, (LAT0 - lat) / (LAT0 - LAT1) * h
 
 
-def build(land: tuple = PAL["white"], edge: int = 1, borders: bool = True) -> Image.Image:
+def build(land: tuple = PAL["white"], edge: int = 1, borders: bool = True, fade: int = 0) -> Image.Image:
     """The base map. Defaults give the shipped look: white land, 1 px black country borders.
 
     borders=False draws coastlines only: every country is first drawn black with a thick edge, then all
     the countries are filled with the land colour on top, so only the outer edge of each landmass stays black.
+
+    fade=1 or 2 draws no outline at all. Land is flat colour and the sea next to it gets a checkerboard fringe
+    of the land colour (fade=2 adds a sparser second fringe), which the eye blends into a soft shore. The
+    pattern uses only the land colour and white, so there are no new colours.
     """
     import shapefile  # pyshp, laptop only
 
@@ -39,6 +46,8 @@ def build(land: tuple = PAL["white"], edge: int = 1, borders: bool = True) -> Im
             pts = [proj(la, lo) for lo, la in s.points[parts[i]:parts[i + 1]]]
             if len(pts) > 2:
                 rings.append(pts)
+    if fade:
+        return _faded(rings, land, fade)
     if borders:
         for pts in rings:
             d.polygon(pts, fill=land, outline=PAL["black"])
@@ -53,9 +62,29 @@ def build(land: tuple = PAL["white"], edge: int = 1, borders: bool = True) -> Im
     return img
 
 
+def _faded(rings: list, land: tuple, fade: int) -> Image.Image:
+    mask = Image.new("L", (MAPW, MAPH), 0)
+    md = ImageDraw.Draw(mask)
+    for pts in rings:
+        md.polygon(pts, fill=255)
+    mask = mask.point(lambda v: 255 if v > 127 else 0)
+    ring1 = ImageChops.subtract(mask.filter(ImageFilter.MaxFilter(3)), mask)
+    dots = [(ring1, lambda x, y: (x + y) % 2 == 0)]
+    if fade >= 2:
+        ring2 = ImageChops.subtract(mask.filter(ImageFilter.MaxFilter(5)), mask.filter(ImageFilter.MaxFilter(3)))
+        dots.append((ring2, lambda x, y: x % 2 == 0 and y % 2 == 0))
+    img = Image.new("RGB", (MAPW, MAPH), PAL["white"])
+    img.paste(land, (0, 0), mask)
+    for ring, keep in dots:
+        pattern = Image.new("L", (MAPW, MAPH), 0)
+        pattern.putdata([255 if keep(x, y) else 0 for y in range(MAPH) for x in range(MAPW)])
+        img.paste(land, (0, 0), ImageChops.multiply(ring, pattern))
+    return img
+
+
 def build_style(style: str) -> Image.Image:
-    land, borders, _ = STYLES[style]
-    return build(land, 1, borders)
+    land, borders, _, fade = STYLES[style]
+    return build(land, 1, borders, fade)
 
 
 def get(style: str = "borders") -> Image.Image:
@@ -71,6 +100,6 @@ def get(style: str = "borders") -> Image.Image:
 
 
 if __name__ == "__main__":
-    for name, (_, _, path) in STYLES.items():
+    for name, (_, _, path, _) in STYLES.items():
         build_style(name).save(path)
         print("wrote", path)
