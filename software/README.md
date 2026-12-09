@@ -84,3 +84,12 @@ python -m traveldreamer.quota      # searches used per month, and where this mon
 ```
 
 The search stop is 225 a month. `config.toml` can lower it but never raise it above 225.
+
+## Looking back, and debugging a pick (V1 O2, O3)
+
+```bash
+python -m traveldreamer.archive                    # the last 30 days of screens, newest first
+python -m traveldreamer.archive 2027-01-10         # one day as a contact sheet (sheet_2027-01-10.png)
+python -m traveldreamer.pickwhy 2027-01-10         # why that day's trio was what it was
+```
+

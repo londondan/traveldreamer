@@ -35,6 +35,11 @@ class PickerConfig:
                    spread=SpreadRule(s["min_km"], sp["bearing_max"], sp["km_start"], sp["km_per_deg"]))
 
 
+LADDER = {1: "strict: fresh candidates, full spread rule", 2: "last slot may be any compatible region",
+          3: "repeats allowed, Europe only", 4: "spread relaxed to distance only, repeats allowed",
+          5: "two picks only"}
+
+
 @dataclass(frozen=True)
 class DayPick:
     slots: tuple          # Destinations in slot order (slot 1 first); 2 or 3 long, empty if nothing works
@@ -47,10 +52,20 @@ def regions_for_day(rnd: random.Random) -> list:
     return [EUROPE] + rnd.sample(ROTATING, 2)
 
 
-def eligible(dests, cfg: PickerConfig, exclusions: Exclusions | None = None) -> list:
+def exclusion_reason(d, cfg: PickerConfig, exclusions: Exclusions | None = None) -> str | None:
+    """Why a destination can never be picked today, or None when it is eligible (used by `pickwhy`)."""
     ex = exclusions or Exclusions()
-    return [d for d in dests
-            if d.price <= cfg.max_price and d.dist >= cfg.min_origin_km and not ex.blocks(d)]
+    if d.price > cfg.max_price:
+        return f"over the ${cfg.max_price} price cap"
+    if d.dist < cfg.min_origin_km:
+        return f"closer than {cfg.min_origin_km:.0f} km"
+    if ex.blocks(d):
+        return "on the never-show list"
+    return None
+
+
+def eligible(dests, cfg: PickerConfig, exclusions: Exclusions | None = None) -> list:
+    return [d for d in dests if exclusion_reason(d, cfg, exclusions) is None]
 
 
 def _triple(cands, ok, rnd, tries):
@@ -94,8 +109,13 @@ def _europe_last(lvl, non, eu_all, today_all, fresh, strict, loose, rnd, tries):
 
 
 def pick_day(dests, last_shown: dict, today: date, rnd: random.Random, cfg: PickerConfig,
-             exclusions: Exclusions | None = None) -> DayPick:
-    """last_shown maps airport code -> date it was last in a trio."""
+             exclusions: Exclusions | None = None, trace: list | None = None) -> DayPick:
+    """last_shown maps airport code -> date it was last in a trio.
+
+    `trace`, when a list is given, collects plain sentences saying what was drawn and which ladder steps
+    failed (V1 O3). It never changes the pick: the random numbers are drawn in the same order either way.
+    """
+    note = trace.append if trace is not None else (lambda _s: None)
     pool = eligible(dests, cfg, exclusions)
     fresh = lambda d: (today - last_shown[d.code]).days >= cfg.no_repeat_days if d.code in last_shown else True
     non = [d for d in pool if d.region != EUROPE and fresh(d)]
@@ -103,15 +123,20 @@ def pick_day(dests, last_shown: dict, today: date, rnd: random.Random, cfg: Pick
     strict = cfg.spread.ok
     loose = cfg.spread.distance_only().ok
 
-    europe_day = rnd.random() < cfg.p_europe
+    draw = rnd.random()
+    europe_day = draw < cfg.p_europe
+    note(f"Europe draw {draw:.3f} against p_europe {cfg.p_europe}: {'Europe day' if europe_day else 'non-Europe day'}")
     if not europe_day:
         t = _triple(non, strict, rnd, cfg.tries_non_europe)
         if t:
+            note(f"non-Europe triple found in {len(non)} fresh candidates: {', '.join(d.code for d in t)}")
             return DayPick(tuple(t), 0, False)
+        note(f"no spread-compatible non-Europe triple among {len(non)} fresh candidates: falling back to the Europe ladder")
         europe_day = True  # nothing to show without Europe either: fall through the ladder
 
     for lvl in range(1, 6):
         t = _europe_last(lvl, non, eu_all, pool, fresh, strict, loose, rnd, cfg.tries_europe)
+        note(f"ladder step {lvl} ({LADDER[lvl]}): " + (f"picked {', '.join(d.code for d in t)}" if t else "nothing fits"))
         if t:
             if len(t) == 3:
                 t = [t[2], t[0], t[1]]   # S3: the last-picked pick takes slot 1
