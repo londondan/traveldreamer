@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
 
-from . import alerts, climate, content, dbsize, deals, insights, store, weather
+from . import alerts, archive, climate, content, dbsize, deals, insights, store, weather
 from .clock import SystemClock
 from .config import load_env
 from .config_check import ConfigError, load_checked, problem_key
@@ -175,6 +175,8 @@ def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions
                         climate.lines(codes, window) if cfg.get("display", {}).get("typical_weather", True) else {},
                         cfg.get("display", {}).get("map_style", "borders"))
     res.refreshed = display.show(img)
+    if res.refreshed:                                   # V1 O2: keep a copy of every screen that reached the panel
+        archive.save(img, now, r.slot, codes, cfg)
     return res
 
 
