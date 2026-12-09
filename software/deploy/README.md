@@ -6,7 +6,7 @@ Run the commands on this page from the `software/` folder.
 | --- | --- | --- |
 | Laptop | Logic, render, full-day and year simulations | `.venv/bin/python -m pytest`, `python -m traveldreamer.simulate`, `python -m traveldreamer.simulate_year` |
 | ARM64 VM (Multipass) | systemd timers, timezone and NTP, cold boot, deploy, failure drills, 7-day soak, using `PngDisplay` | `deploy/vm/vm.sh create` |
-| Pi Zero WH | Speed, memory, SPI, the real panel | `deploy/deploy.sh` on the Pi |
+| Pi Zero WH | Speed, memory, SPI, the real panel | `deploy/deploy.sh` on the Pi (pulls, runs the tests, restarts only if they pass; otherwise rolls back) |
 
 ## VM quick start
 

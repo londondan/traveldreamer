@@ -89,3 +89,14 @@ def test_tick_adds_content_and_weather_and_stays_idempotent(tmp_path):
     assert run(at(3)).refreshed and w.calls == 1
     assert conn.execute("SELECT COUNT(*) FROM destination_content").fetchone()[0] == 3
     assert not run(at(3) + timedelta(minutes=20)).refreshed and w.calls == 1
+
+
+def test_no_poster_repeats_an_icon_tag():
+    """V1 C5: two lines with the same picture look like a mistake. A season hook takes the third line's place,
+    so it must differ from the first two lines' icons as well."""
+    for code, three in content.load().items():
+        tags = [t for _, t in three]
+        assert len(set(tags)) == 3, (code, tags)
+    known = content.load()
+    for (code, month), (_, tag) in content.load_hooks().items():
+        assert code not in known or tag not in [t for _, t in known[code][:2]], (code, month, tag)

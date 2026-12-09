@@ -15,9 +15,10 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
 
-from . import alerts, climate, content, deals, insights, store, weather
+from . import alerts, climate, content, dbsize, deals, insights, store, weather
 from .clock import SystemClock
-from .config import load_config, load_env
+from .config import load_env
+from .config_check import ConfigError, load_checked, problem_key
 from .db import connect
 from .display import make_display
 from .exclusions import Exclusions
@@ -151,7 +152,8 @@ def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions
     trio = [store.latest_fare(conn, c, origin) for c in store.pick_codes(conn, day)] if day else []
     last = store.last_fetch_time(conn)
     res.stale = is_stale(last, now, cfg["schedule"]["stale_after_hours"])
-    res.alerts = alerts.check_stale(conn, notifier, last, now, cfg) + alert_levels(conn, notifier, now, q)
+    res.alerts = (alerts.check_stale(conn, notifier, last, now, cfg) + alert_levels(conn, notifier, now, q)
+                  + dbsize.check(conn, notifier, now, cfg))
     window = store.latest_window(conn)
     r = current_redraw(now, cfg["schedule"]["timezone"])
     res.slot, res.warming_up = r.slot, not trio
@@ -192,10 +194,18 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--now", help="ISO time override, for testing")
     a = ap.parse_args()
-    cfg = load_config()
+    try:
+        cfg, problems = load_checked()                  # V1 O4: a bad edit never takes the frame down
+    except ConfigError as e:
+        log.error("%s", e)
+        raise SystemExit(1)
     now = datetime.fromisoformat(a.now) if a.now else SystemClock(cfg["schedule"]["timezone"]).now()
-    res = tick(now, cfg, connect(cfg["storage"]["db_path"]), make_display(cfg), make_client(cfg),
-               weather_client=make_weather_client(cfg), notifier=alerts.make_notifier(cfg))
+    conn, notifier = connect(cfg["storage"]["db_path"]), alerts.make_notifier(cfg)
+    if problems:
+        alerts.send_once(conn, notifier, problem_key(problems), now, "Travel Dreamer: config.toml rejected",
+                         "Running on the last good copy. " + "; ".join(problems)[:400])
+    res = tick(now, cfg, conn, make_display(cfg), make_client(cfg),
+               weather_client=make_weather_client(cfg), notifier=notifier)
     log.info("tick %s: %s", now.isoformat(timespec="minutes"), res)
 
 

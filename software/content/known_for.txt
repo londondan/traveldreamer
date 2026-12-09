@@ -9,7 +9,7 @@
 CAI Cairo: Pyramids of Giza [pyramid]; Nile sailboat evenings [boat]; Khan el-Khalili bazaar [market]
 ADD Addis Ababa: Coffee ceremonies [coffee]; Injera feasts [food]; Ethio-jazz nights [music]
 ACC Accra: Makola Market [market]; Atlantic beaches [beach]; Highlife music [music]
-NBO Nairobi: Safari at the city's edge [wildlife]; Orphaned baby elephants [wildlife]; Kenyan coffee [coffee]
+NBO Nairobi: Safari at the city's edge [wildlife]; Orphaned baby elephants [nature]; Kenyan coffee [coffee]
 MRU Mauritius: Turquoise lagoons [beach]; Le Morne mountain hikes [mountain]; Creole street food [food]
 CMN Casablanca: Hassan II Mosque [mosque]; Ocean corniche walks [beach]; Art Deco streets [city]
 RAK Marrakesh: Maze-like souks [market]; Jardin Majorelle [garden]; Atlas Mountain day trips [mountain]

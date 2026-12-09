@@ -52,6 +52,8 @@ stale_hours = [36, 72]     # a notice at each of these many hours without a succ
 
 [storage]
 db_path = "data/traveldreamer.db"
+max_mb = 100               # a log line and a phone notice at 80% of this, and again at 100% (V1 H7)
+warn_fraction = 0.80
 
 # Travel windows: name, start, end (ISO dates). Add next year's before they run out.
 [[windows]]
