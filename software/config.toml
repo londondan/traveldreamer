@@ -41,6 +41,14 @@ insights_min_points = 14   # earlier days Google must show before we trust its h
 monthly_limit = 250
 hard_stop = 225            # block calls at this count
 warn_fraction = 0.70
+alert_fractions = [0.70, 0.90]   # phone notice when the month first reaches each; also one when calls stop
+# The stop can be lowered here but never raised above 225 (traveldreamer/quota.py), so a typo cannot overspend.
+
+[alerts]
+# Phone notices through ntfy (V1 R1, R3). Needs NTFY_TOPIC in .env (the topic name is the secret); off without it.
+enabled = true
+server = "https://ntfy.sh"
+stale_hours = [36, 72]     # a notice at each of these many hours without a successful fetch
 
 [storage]
 db_path = "data/traveldreamer.db"

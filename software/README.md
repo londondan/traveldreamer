@@ -70,3 +70,17 @@ The default settings use saved data and need no key. For live fares, copy `.env.
 ## Installing on the frame
 
 See [hardware installation](../hardware/installation.md).
+
+## Phone alerts and the search quota (V1 R1, R3)
+
+Alerts go to your phone through [ntfy](https://ntfy.sh). Install the ntfy app, subscribe to a long random topic
+name, and put the same name in `.env` as `NTFY_TOPIC=...` (the topic name is the only secret: anyone who knows
+it can read the notices). Without it alerts stay off. You get a notice when no fresh fares have arrived for 36
+hours and again at 72, and when the month's SerpApi searches reach 70% and 90% of the plan and when fetching
+stops. Each is sent once.
+
+```bash
+python -m traveldreamer.quota      # searches used per month, and where this month is heading
+```
+
+The search stop is 225 a month. `config.toml` can lower it but never raise it above 225.

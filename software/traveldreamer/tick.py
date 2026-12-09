@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
 
-from . import climate, content, deals, insights, store, weather
+from . import alerts, climate, content, deals, insights, store, weather
 from .clock import SystemClock
 from .config import load_config, load_env
 from .db import connect
@@ -23,7 +23,7 @@ from .display import make_display
 from .exclusions import Exclusions
 from .fares import parse_explore
 from .picker import PickerConfig, pick_day, regions_for_day
-from .quota import QuotaCounter, QuotaExceeded
+from .quota import QuotaCounter, QuotaExceeded, alert_levels
 from .render import render_screen
 from .schedule import current_redraw
 from .serpapi import FixtureClient, SerpApiClient
@@ -45,6 +45,7 @@ class TickResult:
     warming_up: bool = False
     quota_blocked: bool = False
     insights: list = field(default_factory=list)    # destinations whose Google price insights were stored
+    alerts: list = field(default_factory=list)      # phone notices sent this tick (stale hours, quota levels)
 
 
 def _fetch_and_pick(now, cfg, conn, client, quota, ex, res: TickResult) -> None:
@@ -127,11 +128,11 @@ def _fetch_insights(now, cfg, conn, client, quota, res: TickResult) -> None:
 
 
 def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions | None = None,
-         weather_client=None) -> TickResult:
+         weather_client=None, notifier=None) -> TickResult:
     res = TickResult()
     origin = (cfg["origin"]["lat"], cfg["origin"]["lon"])
     q = cfg["quota"]
-    quota = QuotaCounter(conn, q["hard_stop"], q["monthly_limit"], q["warn_fraction"])
+    quota = QuotaCounter.from_cfg(conn, q)
     ex = exclusions or Exclusions.load()
     today = now.date()
 
@@ -150,6 +151,7 @@ def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions
     trio = [store.latest_fare(conn, c, origin) for c in store.pick_codes(conn, day)] if day else []
     last = store.last_fetch_time(conn)
     res.stale = is_stale(last, now, cfg["schedule"]["stale_after_hours"])
+    res.alerts = alerts.check_stale(conn, notifier, last, now, cfg) + alert_levels(conn, notifier, now, q)
     window = store.latest_window(conn)
     r = current_redraw(now, cfg["schedule"]["timezone"])
     res.slot, res.warming_up = r.slot, not trio
@@ -193,7 +195,7 @@ def main() -> None:
     cfg = load_config()
     now = datetime.fromisoformat(a.now) if a.now else SystemClock(cfg["schedule"]["timezone"]).now()
     res = tick(now, cfg, connect(cfg["storage"]["db_path"]), make_display(cfg), make_client(cfg),
-               weather_client=make_weather_client(cfg))
+               weather_client=make_weather_client(cfg), notifier=alerts.make_notifier(cfg))
     log.info("tick %s: %s", now.isoformat(timespec="minutes"), res)
 
 
