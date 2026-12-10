@@ -8,7 +8,7 @@ Everything that makes the display run. Run the commands on this page from this `
 | `tests/` | Automated tests |
 | `config.toml`, `config/` | Settings and excluded destinations |
 | `assets/` | Map data, fonts and icons |
-| `content/` | The "known for" lines and city names shown on each poster; edit [known_for.txt](content/known_for.txt) to change them |
+| `content/` | The "known for" lines and city names shown on each poster; edit [known_for.txt](content/known_for.txt) to change them; [scenes.txt](content/scenes.txt) holds the poster scene recipes |
 | `fixtures/` | Saved fare search results, used for testing without spending API quota |
 | [deploy/](deploy/) | Scripts for the Pi and a test virtual machine |
 | `prototypes/`, `mocks/` | Early experiments and the screens they produced |
@@ -49,6 +49,14 @@ A simulated full day, written to `out/day/`:
 
 ```bash
 .venv/bin/python -m pytest -q
+```
+
+## Poster scenes (V1 E4)
+
+With `poster_art = true` under `[display]`, a city listed in [content/scenes.txt](content/scenes.txt) gets a small drawn scene at the top of its poster, built from shared parts in the six panel colours. Other cities keep the plain poster. It is off by default until it has been judged on the real panel. To see every scene (add `--panel` for an approximation of the panel's colours):
+
+```bash
+python -m traveldreamer.scene
 ```
 
 ## Weather

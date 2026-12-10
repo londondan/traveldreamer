@@ -13,6 +13,7 @@ width = 800
 height = 480
 map_style = "coast"          # "coast": yellow land, coastlines only; "borders": the V0 white map with country borders; "soft", "softer": no outline, shore fades out
 typical_weather = true       # "Usually 50-64°F in March" under the current temperature (content/typical_weather.txt)
+poster_art = false           # a drawn scene on the poster for cities in content/scenes.txt (V1 E4, awaiting the panel test)
 season_hooks = true         # third "known for" line becomes a season hook when one exists for the window month
 
 [schedule]

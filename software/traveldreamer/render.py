@@ -10,7 +10,7 @@ from datetime import date
 
 from PIL import Image, ImageDraw
 
-from . import basemap, fonts, icons, smooth
+from . import basemap, fonts, icons, scene, smooth
 from .palette import PAL, quantize
 from .qr import flights_url, qr_image
 
@@ -19,7 +19,7 @@ W, H, MAPW, MAPH = 800, 480, basemap.MAPW, basemap.MAPH
 PX0 = MAPW + 2                         # poster pane starts after the 2 px divider
 SLOT_COLOURS = [PAL["red"], PAL["blue"], PAL["green"]]
 DEFAULT_ORIGIN = (35.2140, -80.9431)   # CLT
-BLACK, WHITE, YELLOW = PAL["black"], PAL["white"], PAL["yellow"]
+BLACK, WHITE, YELLOW, RED = PAL["black"], PAL["white"], PAL["yellow"], PAL["red"]
 # map style -> (arc width, active arc width, white edge around each arc in px). The edge keeps the dark
 # blue and green arcs apart from the coastlines on the real panel, where black and navy look alike.
 SMOOTH_SHAPES = True                   # arcs and dots drawn at 4x and shrunk back (see smooth.py)
@@ -109,13 +109,13 @@ def _draw_list(img, d, trio, active):
         _text(d, (MAPW - 12, cy), f"${t.price:,}", "display", 52, fg, "rm", maxw=150)
 
 
-def _draw_stamp(d, deal):
+def _draw_stamp(d, deal, top=200):
     """Red pill beside 'per person, round trip': a flat fill, no rotation, so it stays crisp (R5)."""
     text = f"{deal.pct}% below usual"
     f = fonts.get("bold", 15)
     w = int(d.textlength(text, font=f)) + 16
-    d.rectangle([W - 12 - w, 200, W - 12, 224], fill=PAL["red"])
-    d.text((W - 12 - w // 2, 212), text, font=f, fill=WHITE, anchor="mm")
+    d.rectangle([W - 12 - w, top, W - 12, top + 24], fill=PAL["red"])
+    d.text((W - 12 - w // 2, top + 12), text, font=f, fill=WHITE, anchor="mm")
 
 
 def _draw_poster(img, d, t, i, window, origin_code, known_for, weather, deal=None, typical=None):
@@ -157,6 +157,40 @@ def _draw_poster(img, d, t, i, window, origin_code, known_for, weather, deal=Non
         img.paste(q, (W - q.width - 8, 448 - q.height))
 
 
+def _draw_scene_poster(img, d, t, i, recipe, window, origin_code, known_for, weather, deal=None, typical=None):
+    """V1 E4: the poster with a picture on top. Same facts as _draw_poster, without the item icons and the
+    "CLT to XXX" line, which the QR code covers."""
+    left = PX0 + 12
+    img.paste(scene.draw(t.code, recipe), (PX0, 0))
+    d.rectangle([PX0, scene.H, W, scene.H + 3], fill=BLACK)
+    smooth.disk(img, PX0 + 24, 24, 15, WHITE)          # the same number as the map dot and list row
+    smooth.disk(img, PX0 + 24, 24, 13, SLOT_COLOURS[i])
+    _text(d, (PX0 + 24, 24), str(i + 1), "bold", 16, WHITE, "mm")
+    _text(d, (left, 226), t.name.upper(), "display", 54, BLACK, "ls", maxw=PW - 24, min_size=34)
+    _text(d, (left + 2, 244), t.country.upper(), "bold", 15, BLACK, "ls", maxw=PW - 28, min_size=12)
+    _text(d, (left, 299), f"${t.price:,}", "display", 56, RED, "ls", maxw=160, min_size=40)
+    if deal:
+        _draw_stamp(d, deal, top=262)
+    sub = " · ".join(x for x in ("per person, round trip", window_label(window).replace("Priced for ", "")) if x)
+    _text(d, (left + 2, 319), sub, "body", 14, BLACK, "ls", maxw=PW - 28, min_size=11)
+    d.line([left, SCENE_SEP_Y, W - 12, SCENE_SEP_Y], fill=BLACK)
+    # weather runs the full width; everything from y=348 down stops short of the QR code
+    narrow = QR_X - left - 8
+    if weather:
+        _text(d, (left + 2, 337), weather, "bold", 14, BLACK, "lm", maxw=PW - 28, min_size=12)
+    if typical:
+        _text(d, (left + 2, 355 if weather else 337), typical, "body", 14, BLACK, "lm", maxw=narrow, min_size=12)
+    lines = [text for text, _ in known_for[:3]] if known_for else [f"{fmt_dur(t.duration_min)} flight from {origin_code}"]
+    for k, line in enumerate(lines):
+        _text(d, (left + 2, 374 + k * 18), line, "body", 15, BLACK, "lm", maxw=narrow, min_size=12)
+    flight = " · ".join(x for x in (fmt_dur(t.duration_min) if known_for else "", fmt_stops(t.stops)) if x)
+    for k, line in enumerate(x for x in (flight, t.airline) if x):
+        _text(d, (left + 2, 428 + k * 16), line, "body", 13, BLACK, "lm", maxw=narrow, min_size=11)
+    if window:
+        q = qr_image(flights_url(origin_code, t.code, window.start, window.end), 100)
+        img.paste(q, (W - q.width - 8, 448 - q.height))
+
+
 PW = W - PX0
 LIST_NAME = (40, 265)                  # city name in the map-pane list: start size, width
 POSTER_NAME = (60, PW - 24, 40)        # city name in the poster header: start size, width, smallest size
@@ -173,17 +207,19 @@ KNOWN_Y0, KNOWN_STEP = 240, 30         # centre of the first "known for" row, an
 SEP_Y = 320                            # rule between the "known for" rows and the weather
 WEATHER_Y, TYPICAL_Y = 334, 353
 DETAILS_Y0 = 384                       # first line of flight details (duration, airline, route)
+SCENE_SEP_Y = 326                      # the rule on the poster with a picture
 
 
 def render_screen(slot: int, trio=None, window=None, updated: str = "", stale: bool = False,
                   origin=DEFAULT_ORIGIN, origin_code: str = "CLT", content: dict | None = None,
                   weather: dict | None = None, deals: dict | None = None,
-                  typical: dict | None = None, map_style: str = "borders") -> Image.Image:
+                  typical: dict | None = None, map_style: str = "borders", art: dict | None = None) -> Image.Image:
     """content: airport code -> [(text, icon_tag), ...] (up to 3). weather: airport code -> one line.
     deals: airport code -> deals.Deal, only for destinations that earned a stamp.
     typical: airport code -> 'Usually 50–64°F in March' (climate.lines).
     map_style: "borders" (white land, country borders), "coast" (yellow land, coastlines only), or "soft" / "softer"
-    (yellow land with no outline, the shore dissolving into the sea)."""
+    (yellow land with no outline, the shore dissolving into the sea).
+    art: airport code -> scene recipe (scene.load()); a destination without one keeps the plain poster."""
     if map_style not in basemap.STYLES:                # a typo in config.toml must not stop the screen drawing
         log.warning("unknown map_style %r; using 'borders'", map_style)
         map_style = "borders"
@@ -196,8 +232,13 @@ def render_screen(slot: int, trio=None, window=None, updated: str = "", stale: b
         _draw_list(img, d, trio, active)
         d.line([MAPW, 0, MAPW, H], fill=BLACK, width=2)
         t = trio[active]
-        _draw_poster(img, d, t, active, window, origin_code, (content or {}).get(t.code), (weather or {}).get(t.code),
-                     (deals or {}).get(t.code), (typical or {}).get(t.code))
+        facts = ((content or {}).get(t.code), (weather or {}).get(t.code), (deals or {}).get(t.code),
+                 (typical or {}).get(t.code))
+        recipe = (art or {}).get(t.code)
+        if recipe:
+            _draw_scene_poster(img, d, t, active, recipe, window, origin_code, *facts)
+        else:
+            _draw_poster(img, d, t, active, window, origin_code, *facts)
     else:                                              # R10: same layout, no prices
         img.paste(basemap.get(map_style), (0, 0))
         d = _draw(img)
