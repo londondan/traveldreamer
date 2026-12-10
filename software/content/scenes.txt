@@ -1,0 +1,21 @@
+# Poster scenes (V1 E4). One destination per line, shown when `poster_art = true` in config.toml:
+#   CODE: sky=<colour> sun=<colour>,x,y,radius land=<shape>,<colour> town=<kind>,<colour> front=<kind> hero=<object>
+# sky, front and hero are required. A city with no line keeps the plain poster.
+#   colours  black white red yellow green blue
+#   land     hills peaks volcano mesa dunes
+#   town     houses gables towers domes (for houses and gables the colour is the roof)
+#   front    water grass sand
+#   hero     tram torii pyramids palms boat church temple llama penguin flamingo
+# The picture is 318 x 170; keep the sun clear of the number badge at the top left.
+# Preview all of them: python -m traveldreamer.scene
+# Drafted by Claude, 2026-12-10. Not yet reviewed.
+LIS: sky=white sun=red,244,52,34 land=hills,green town=houses,red front=water hero=tram
+OSL: sky=white sun=yellow,82,40,20 land=peaks,blue town=gables,black front=water hero=boat
+HND: sky=white sun=red,214,62,48 land=volcano,blue front=grass hero=torii
+CAI: sky=yellow sun=red,258,38,24 land=dunes,white town=domes,green front=sand hero=pyramids
+MNL: sky=yellow sun=red,160,78,50 land=hills,green town=towers,blue front=water hero=palms
+BON: sky=yellow sun=red,160,62,34 land=hills,green front=water hero=flamingo
+KEF: sky=blue sun=white,268,36,18 land=peaks,black town=houses,red front=grass hero=church
+ATH: sky=blue sun=yellow,270,40,22 land=mesa,yellow front=grass hero=temple
+CUZ: sky=white sun=yellow,262,42,24 land=peaks,green town=houses,red front=grass hero=llama
+CPT: sky=white sun=red,264,40,22 land=mesa,blue front=sand hero=penguin

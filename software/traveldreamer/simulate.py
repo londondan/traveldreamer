@@ -10,7 +10,7 @@ import argparse
 import random
 from datetime import date, timedelta
 
-from . import climate, content
+from . import climate, content, scene
 from .config import load_config
 from .display import PngDisplay
 from .exclusions import Exclusions
@@ -44,7 +44,8 @@ def simulate_day(day: date, display, cfg: dict | None = None) -> list:
         trio = content.rename(new if is_new else old)
         typical = climate.lines([t.code for t in trio], window) if shows.get("typical_weather", True) else {}
         img = render_screen(r.slot, trio, window, updated, False, origin, cfg["origin"]["code"], known_for, None, None,
-                            typical, shows.get("map_style", "borders"))
+                            typical, shows.get("map_style", "borders"),
+                            scene.load() if shows.get("poster_art", False) else None)
         if display.show(img):
             shown.append(r)
     return shown
