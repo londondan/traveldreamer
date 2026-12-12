@@ -94,7 +94,7 @@ source = "openmeteo"       # current temperatures, free and keyless; "off" to le
 
 [fetch]
 # "fixtures" replays saved API JSON and spends no quota. Set "serpapi" for real fares (needs SERPAPI_KEY in .env).
-source = "fixtures"
+source = "serpapi"
 raw_keep_days = 30
 
 [fetch.areas]                # SerpApi arrival_area_id per region (D2); North America has none
