@@ -177,8 +177,7 @@ def _usage(conn, like):
     return conn.execute("SELECT COUNT(*) FROM api_usage WHERE endpoint LIKE ?", (like,)).fetchone()[0]
 
 
-def test_off_by_default_makes_no_insight_calls(tmp_path):
-    assert load_config()["deals"]["google_insights"] is False
+def test_off_makes_no_insight_calls(tmp_path):
     conn, c = connect(), WithInsights()
     _run(conn, tmp_path, c, _cfg(False))
     assert c.calls == [] and _usage(conn, "insight:%") == 0

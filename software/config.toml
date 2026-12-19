@@ -35,7 +35,7 @@ min_days = 5
 lookback_days = 30
 # Google price insights: one google_flights search per picked destination per day (about 90 a month on top
 # of the region fetches). Gives a stamp from day one, from Google's own two-month history. Off until chosen.
-google_insights = false
+google_insights = true
 insights_min_points = 14   # earlier days Google must show before we trust its history
 
 [quota]
