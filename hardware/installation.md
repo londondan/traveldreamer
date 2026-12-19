@@ -74,6 +74,12 @@ This uses fare results saved in the repo, so it needs no key and spends no searc
 sed -i 's/^backend = "png"/backend = "inky"/' config.toml
 ```
 
+The repo is set to fetch live fares, so switch to the saved data for this test (step 5 switches back):
+
+```bash
+sed -i 's/^source = "serpapi"/source = "fixtures"/' config.toml
+```
+
 Draw one screen, pretending it is 11 AM today:
 
 ```bash
@@ -96,7 +102,7 @@ Create the secrets file, and add your [SerpApi](https://serpapi.com/) key after 
 cp .env.example .env && chmod 600 .env && nano .env
 ```
 
-Use saved data no longer:
+Switch back to live fares:
 
 ```bash
 sed -i 's/^source = "fixtures"/source = "serpapi"/' config.toml
