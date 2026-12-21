@@ -138,3 +138,15 @@ def test_soft_fringe_is_a_checkerboard_one_pixel_from_land():
     for x, y in list(fringe)[:2000]:
         assert (x + y) % 2 == 0                                              # checkerboard phase
         assert any((x + dx, y + dy) in land for dx in (-1, 0, 1) for dy in (-1, 0, 1))   # touches land
+
+
+def test_bold_map_is_blue_sea_green_land_with_a_black_coast_and_white_halo():
+    img = basemap.get("bold")
+    colours = {c for _, c in img.getcolors(100000)}
+    assert colours == {PAL[n] for n in ("blue", "green", "yellow", "white", "black")}
+    assert img.getpixel((5, 125)) == PAL["blue"]            # open Pacific
+    assert img.getpixel((100, 70)) == PAL["green"]          # North America
+    px = img.load()
+    # walking east from the Atlantic into Africa's west coast crosses halo, then black, then land
+    row = [px[x, 117] for x in range(200, 260)]
+    assert PAL["black"] in row and PAL["white"] in row

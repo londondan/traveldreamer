@@ -23,7 +23,7 @@ BLACK, WHITE, YELLOW, RED = PAL["black"], PAL["white"], PAL["yellow"], PAL["red"
 # map style -> (arc width, active arc width, white edge around each arc in px). The edge keeps the dark
 # blue and green arcs apart from the coastlines on the real panel, where black and navy look alike.
 SMOOTH_SHAPES = True                   # arcs and dots drawn at 4x and shrunk back (see smooth.py)
-ARCS = {"borders": (2, 3, 0), "coast": (3, 4, 1), "soft": (3, 4, 1), "softer": (3, 4, 1)}
+ARCS = {"borders": (2, 3, 0), "coast": (3, 4, 1), "soft": (3, 4, 1), "softer": (3, 4, 1), "bold": (3, 4, 2)}
 
 
 def fmt_dur(mins) -> str:
@@ -217,7 +217,7 @@ def render_screen(slot: int, trio=None, window=None, updated: str = "", stale: b
     """content: airport code -> [(text, icon_tag), ...] (up to 3). weather: airport code -> one line.
     deals: airport code -> deals.Deal, only for destinations that earned a stamp.
     typical: airport code -> 'Usually 50–64°F in March' (climate.lines).
-    map_style: "borders" (white land, country borders), "coast" (yellow land, coastlines only), or "soft" / "softer"
+    map_style: "bold" (blue sea, green land, black coast with white halo), "borders" (white land, country borders), "coast" (yellow land, coastlines only), or "soft" / "softer"
     (yellow land with no outline, the shore dissolving into the sea).
     art: airport code -> scene recipe (scene.load()); a destination without one keeps the plain poster."""
     if map_style not in basemap.STYLES:                # a typo in config.toml must not stop the screen drawing
