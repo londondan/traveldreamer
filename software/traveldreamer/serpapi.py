@@ -25,15 +25,19 @@ def default_get_json(url: str, params: dict) -> dict:
 
 
 class SerpApiClient:
-    def __init__(self, api_key: str, areas: dict, origin_code: str = "CLT", get_json=default_get_json):
+    def __init__(self, api_key: str, areas: dict, origin_code: str = "CLT", get_json=default_get_json,
+                 max_stops: int | None = None):
         if not api_key:
             raise FetchError("SERPAPI_KEY is not set")
         self.key, self.areas, self.origin, self.get_json = api_key, areas, origin_code, get_json
+        self.max_stops = max_stops           # None or a negative number: any number of stops
 
     def explore(self, region: str, outbound: date, ret: date) -> dict:
         params = {"engine": "google_travel_explore", "departure_id": self.origin, "type": "1",
                   "outbound_date": outbound.isoformat(), "return_date": ret.isoformat(),
                   "adults": 1, "currency": "USD", "hl": "en", "gl": "us", "api_key": self.key}
+        if self.max_stops is not None and self.max_stops >= 0:
+            params["stops"] = min(self.max_stops, 2) + 1          # SerpApi: 1 nonstop only, 2 one stop or fewer, 3 two or fewer
         if self.areas.get(region):
             params["arrival_area_id"] = self.areas[region]
         data = self.get_json(ENDPOINT, params)

@@ -20,6 +20,7 @@ ROTATING = ["asia", "southamerica", "africa", "northamerica"]
 @dataclass(frozen=True)
 class PickerConfig:
     max_price: int = 1800
+    layover_hours_per_stop: float = 5.0     # 0 turns the long-trip check off
     no_repeat_days: int = 30
     p_europe: float = 0.8
     min_origin_km: float = 1500
@@ -30,7 +31,7 @@ class PickerConfig:
     @classmethod
     def from_cfg(cls, cfg: dict) -> "PickerConfig":
         s, sp = cfg["selection"], cfg["selection"]["spread"]
-        return cls(max_price=s["max_price"], no_repeat_days=s["no_repeat_days"], p_europe=s["p_europe"],
+        return cls(max_price=s["max_price"], layover_hours_per_stop=s.get("layover_hours_per_stop", 5.0), no_repeat_days=s["no_repeat_days"], p_europe=s["p_europe"],
                    min_origin_km=sp["min_origin_km"],
                    spread=SpreadRule(s["min_km"], sp["bearing_max"], sp["km_start"], sp["km_per_deg"]))
 
@@ -52,6 +53,30 @@ def regions_for_day(rnd: random.Random) -> list:
     return [EUROPE] + rnd.sample(ROTATING, 2)
 
 
+FLY_KMH, FLY_SLACK_H = 800, 0.7      # a rough nonstop time: distance at 800 km/h plus taxi, climb and descent
+
+
+def excess_hours(d) -> float | None:
+    """Hours the trip takes beyond a nonstop flight of that distance, or None when the fare has no duration."""
+    if not d.duration_min:
+        return None
+    return d.duration_min / 60 - (d.dist / FLY_KMH + FLY_SLACK_H)
+
+
+def too_long(d, hours_per_stop: float) -> str | None:
+    """The fare only tells us total time and stop count, not each layover. Each stop gets `hours_per_stop` for the
+    layover plus its detour; anything beyond that means a layover that is too long for a realistic trip."""
+    extra = excess_hours(d)
+    if not hours_per_stop or extra is None:
+        return None
+    allowed = max(d.stops if d.stops is not None else 1, 0) * hours_per_stop
+    if extra > allowed + 0.5:
+        n = d.stops if d.stops is not None else "?"
+        return (f"{d.duration_min // 60}h {d.duration_min % 60:02d}m with {n} stop(s): {extra:.0f}h more than flying it nonstop, "
+                f"over the {hours_per_stop:g}h per stop allowed")
+    return None
+
+
 def exclusion_reason(d, cfg: PickerConfig, exclusions: Exclusions | None = None) -> str | None:
     """Why a destination can never be picked today, or None when it is eligible (used by `pickwhy`)."""
     ex = exclusions or Exclusions()
@@ -61,7 +86,7 @@ def exclusion_reason(d, cfg: PickerConfig, exclusions: Exclusions | None = None)
         return f"closer than {cfg.min_origin_km:.0f} km"
     if ex.blocks(d):
         return "on the never-show list"
-    return None
+    return too_long(d, cfg.layover_hours_per_stop)
 
 
 def eligible(dests, cfg: PickerConfig, exclusions: Exclusions | None = None) -> list:

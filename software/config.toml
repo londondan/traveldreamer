@@ -22,6 +22,7 @@ stale_after_hours = 36
 
 [selection]
 max_price = 1800
+layover_hours_per_stop = 5  # drop fares whose total time exceeds a nonstop flight by more than this per stop (long layovers); 0 = off
 no_repeat_days = 30
 p_europe = 0.8
 min_km = 3500
@@ -96,6 +97,7 @@ source = "openmeteo"       # current temperatures, free and keyless; "off" to le
 # "fixtures" replays saved API JSON and spends no quota. Set "serpapi" for real fares (needs SERPAPI_KEY in .env).
 source = "serpapi"
 raw_keep_days = 30
+max_stops = 1              # ask for fares with at most this many stops (0 nonstop only, 2 most); -1 = any
 
 [fetch.areas]                # SerpApi arrival_area_id per region (D2); North America has none
 europe = "/m/02j9z"

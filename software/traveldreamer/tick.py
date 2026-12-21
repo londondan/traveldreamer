@@ -184,7 +184,8 @@ def tick(now: datetime, cfg: dict, conn, display, client, exclusions: Exclusions
 def make_client(cfg: dict):
     if cfg["fetch"]["source"] == "serpapi":
         load_env()
-        return SerpApiClient(os.environ.get("SERPAPI_KEY", ""), cfg["fetch"]["areas"], cfg["origin"]["code"])
+        return SerpApiClient(os.environ.get("SERPAPI_KEY", ""), cfg["fetch"]["areas"], cfg["origin"]["code"],
+                             max_stops=cfg["fetch"].get("max_stops"))
     return FixtureClient()
 
 
