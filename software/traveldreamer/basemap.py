@@ -89,6 +89,17 @@ DESERTS = [(10, 23, 28, 8), (45, 24, 11, 8), (58, 33, 8, 5), (96, 42, 14, 5), (7
 SS = 3
 
 
+def _noise(size: tuple, wobble: float) -> Image.Image:
+    """Smooth grey noise around 128, the same on every machine (Pillow's effect_noise uses the C library's rand(),
+    which differs between the laptop and the Pi, so the shipped map would not match a build there)."""
+    import random
+
+    rnd = random.Random(11)
+    small = Image.new("L", (size[0] // 12, size[1] // 12))
+    small.putdata([max(0, min(255, int(128 + rnd.gauss(0, 90 * wobble)))) for _ in range(small.width * small.height)])
+    return small.resize(size, Image.BILINEAR)
+
+
 def _bold() -> Image.Image:
     """Blue sea, green land with yellow deserts and white ice, a 2 px black coastline and, outside it,
     a 2 px white band along every shore. Drawn at 3x and reduced, so the edges sit where the coverage puts them."""
@@ -125,7 +136,7 @@ def _bold() -> Image.Image:
     land = crisp(mask(rings))
 
     def blob(m, wobble, blur):                 # a soft shape cut at 50% after a little smooth noise: an organic edge
-        noise = Image.effect_noise(big, 90 * wobble).filter(ImageFilter.GaussianBlur(5 * SS))
+        noise = _noise(big, wobble).filter(ImageFilter.GaussianBlur(5 * SS))
         soft = m.filter(ImageFilter.GaussianBlur(blur * SS))
         return crisp(ImageChops.add(soft, noise, 1, -128))
 
