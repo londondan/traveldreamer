@@ -17,9 +17,14 @@ from .qr import flights_url, qr_image
 log = logging.getLogger(__name__)
 W, H, MAPW, MAPH = 800, 480, basemap.MAPW, basemap.MAPH
 PX0 = MAPW + 2                         # poster pane starts after the 2 px divider
-SLOT_COLOURS = [PAL["red"], PAL["blue"], PAL["green"]]
+SLOT_COLOURS = [PAL["red"], PAL["blue"], PAL["yellow"]]       # yellow stands out against the green land, blue sea and white shore
 DEFAULT_ORIGIN = (35.2140, -80.9431)   # CLT
 BLACK, WHITE, YELLOW, RED = PAL["black"], PAL["white"], PAL["yellow"], PAL["red"]
+
+
+def _ink(i: int) -> tuple:
+    """Text on slot i's colour: black on the yellow slot, white on the others."""
+    return BLACK if SLOT_COLOURS[i] == YELLOW else WHITE
 # map style -> (arc width, active arc width, white edge around each arc in px). The edge keeps the dark
 # blue and green arcs apart from the coastlines on the real panel, where black and navy look alike.
 SMOOTH_SHAPES = True                   # arcs and dots drawn at 4x and shrunk back (see smooth.py)
@@ -83,7 +88,7 @@ def _draw_map(img, trio, active, origin, style="borders"):
             smooth.disk(img, p[0], p[1], r - 2, SLOT_COLOURS[i])
         else:
             d.ellipse([p[0] - r, p[1] - r, p[0] + r, p[1] + r], fill=SLOT_COLOURS[i], outline=BLACK, width=2)
-        _text(d, p, str(i + 1), "bold", 12, WHITE, "mm")
+        _text(d, p, str(i + 1), "bold", 12, _ink(i), "mm")
     d.rectangle([clt[0] - 5, clt[1] - 5, clt[0] + 5, clt[1] + 5], fill=BLACK, outline=WHITE)
 
 
@@ -102,7 +107,7 @@ def _draw_list(img, d, trio, active):
             smooth.disk(img, 24, cy, 10, SLOT_COLOURS[i])
         else:
             d.ellipse([12, cy - 12, 36, cy + 12], fill=SLOT_COLOURS[i], outline=WHITE if on else BLACK, width=2)
-        _text(d, (24, cy), str(i + 1), "bold", 16, WHITE, "mm")
+        _text(d, (24, cy), str(i + 1), "bold", 16, _ink(i), "mm")
         _text(d, (50, y + 36), t.name, "display", LIST_NAME[0], fg, "ls", maxw=LIST_NAME[1])
         sub = f"{t.country} · {fmt_dur(t.duration_min)}" if t.duration_min else t.country
         _text(d, (50, y + 63), sub, "bold", 16, fg, "ls", maxw=265, min_size=14)
@@ -120,9 +125,9 @@ def _draw_stamp(d, deal, top=200):
 
 def _draw_poster(img, d, t, i, window, origin_code, known_for, weather, deal=None, typical=None):
     d.rectangle([PX0, 0, W, 120], fill=SLOT_COLOURS[i])
-    _text(d, (W - 10, 8), window_label(window), "bold", 16, WHITE, "ra", maxw=PW - 20, min_size=12)
-    _text(d, (PX0 + 12, 88), t.name, "display", POSTER_NAME[0], WHITE, "ls", maxw=POSTER_NAME[1], min_size=POSTER_NAME[2])
-    _text(d, (PX0 + 12, 112), t.country, "bold", 18, YELLOW, "ls", maxw=PW - 24, min_size=16)
+    _text(d, (W - 10, 8), window_label(window), "bold", 16, _ink(i), "ra", maxw=PW - 20, min_size=12)
+    _text(d, (PX0 + 12, 88), t.name, "display", POSTER_NAME[0], _ink(i), "ls", maxw=POSTER_NAME[1], min_size=POSTER_NAME[2])
+    _text(d, (PX0 + 12, 112), t.country, "bold", 18, YELLOW if _ink(i) == WHITE else BLACK, "ls", maxw=PW - 24, min_size=16)
     _text(d, (PX0 + 12, 195), f"${t.price:,}", "display", 73, BLACK, "ls", maxw=PW - 24, min_size=40)   # 73: an even size, see fonts.sizes
     _text(d, (PX0 + 14, 218), "per person, round trip", "bold", 16, BLACK, "ls")
     if deal:
@@ -165,7 +170,7 @@ def _draw_scene_poster(img, d, t, i, recipe, window, origin_code, known_for, wea
     d.rectangle([PX0, scene.H, W, scene.H + 3], fill=BLACK)
     smooth.disk(img, PX0 + 24, 24, 15, WHITE)          # the same number as the map dot and list row
     smooth.disk(img, PX0 + 24, 24, 13, SLOT_COLOURS[i])
-    _text(d, (PX0 + 24, 24), str(i + 1), "bold", 16, WHITE, "mm")
+    _text(d, (PX0 + 24, 24), str(i + 1), "bold", 16, _ink(i), "mm")
     _text(d, (left, 226), t.name.upper(), "display", 54, BLACK, "ls", maxw=PW - 24, min_size=34)
     _text(d, (left + 2, 244), t.country.upper(), "bold", 15, BLACK, "ls", maxw=PW - 28, min_size=12)
     _text(d, (left, 299), f"${t.price:,}", "display", 56, RED, "ls", maxw=160, min_size=40)
