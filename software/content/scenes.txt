@@ -1,21 +1,146 @@
 # Poster scenes (V1 E4). One destination per line, shown when `poster_art = true` in config.toml:
-#   CODE: sky=<colour> sun=<colour>,x,y,radius land=<shape>,<colour> town=<kind>,<colour> front=<kind> hero=<object>
-# sky, front and hero are required. A city with no line keeps the plain poster.
+#   CODE: sky=<colour> sun=<colour>[,x,y,radius] land=<shape>,<colour> town=<kind>,<colour> front=<kind> hero=<object>
+# sky, front and hero are required; land and town are optional. Without x,y,radius the sun's place and size
+# come from the airport code. Every city in known_for.txt has a line here.
+# come from the airport code. Every city in known_for.txt has a line here.
 #   colours  black white red yellow green blue
 #   land     hills peaks volcano mesa dunes
 #   town     houses gables towers domes (for houses and gables the colour is the roof)
-#   front    water grass sand
-#   hero     tram torii pyramids palms boat church temple llama penguin flamingo
-# The picture is 318 x 170; keep the sun clear of the number badge at the top left.
+#   front    water grass sand snow
+#   hero     tram torii pyramids palms boat church temple llama penguin flamingo castle cathedral mosque
+#            pagoda lighthouse windmill bridge needle eiffel cactus camel giraffe elephant aurora
+#            gondola umbrella pines bicycle redeemer
+#            pagoda lighthouse windmill bridge needle eiffel cactus camel giraffe elephant aurora
+#            gondola umbrella pines bicycle redeemer
+# The picture is 318 x 170. Where things stand (sun, hills, houses, the nudge of the hero, a mirror flip) comes
+# from a generator seeded with the airport code, so a city always looks the same but two cities never match.
+# from a generator seeded with the airport code, so a city always looks the same but two cities never match.
 # Preview all of them: python -m traveldreamer.scene
-# Drafted by Claude, 2026-12-10. Not yet reviewed.
-LIS: sky=white sun=red,244,52,34 land=hills,green town=houses,red front=water hero=tram
-OSL: sky=white sun=yellow,82,40,20 land=peaks,blue town=gables,black front=water hero=boat
-HND: sky=white sun=red,214,62,48 land=volcano,blue front=grass hero=torii
-CAI: sky=yellow sun=red,258,38,24 land=dunes,white town=domes,green front=sand hero=pyramids
-MNL: sky=yellow sun=red,160,78,50 land=hills,green town=towers,blue front=water hero=palms
-BON: sky=yellow sun=red,160,62,34 land=hills,green front=water hero=flamingo
-KEF: sky=blue sun=white,268,36,18 land=peaks,black town=houses,red front=grass hero=church
-ATH: sky=blue sun=yellow,270,40,22 land=mesa,yellow front=grass hero=temple
-CUZ: sky=white sun=yellow,262,42,24 land=peaks,green town=houses,red front=grass hero=llama
-CPT: sky=white sun=red,264,40,22 land=mesa,blue front=sand hero=penguin
+# Drafted by Claude, 2026-12-10 (first ten) and 2026-12-21 (the rest). Not yet reviewed.
+CAI: sky=yellow sun=red land=dunes,white town=domes,green front=sand hero=pyramids
+ADD: sky=white sun=yellow land=hills,green town=houses,red front=grass hero=pines
+ACC: sky=yellow sun=red land=hills,green town=houses,red front=sand hero=palms
+NBO: sky=yellow sun=red land=hills,green front=grass hero=giraffe
+MRU: sky=white sun=yellow land=peaks,green front=water hero=palms
+CMN: sky=white sun=yellow town=domes,green front=water hero=mosque
+RAK: sky=yellow sun=red land=peaks,white town=domes,red front=sand hero=camel
+LOS: sky=yellow sun=red town=towers,blue front=water hero=boat
+FNC: sky=white sun=yellow land=peaks,green town=houses,red front=water hero=lighthouse
+KGL: sky=white sun=yellow land=hills,green town=houses,red front=grass hero=elephant
+DSS: sky=yellow sun=red town=houses,blue front=water hero=boat
+CPT: sky=white sun=red land=mesa,blue front=sand hero=penguin
+JNB: sky=yellow sun=red land=mesa,red town=towers,blue front=grass hero=giraffe
+TFN: sky=white sun=yellow land=volcano,black front=water hero=umbrella
+DAR: sky=yellow sun=red town=houses,red front=water hero=boat
+JRO: sky=white sun=yellow land=volcano,blue front=grass hero=elephant
+ZNZ: sky=yellow sun=red town=domes,white front=water hero=boat
+BAH: sky=yellow sun=red land=dunes,white town=domes,blue front=water hero=castle
+PEK: sky=white sun=red land=hills,green town=houses,red front=grass hero=pagoda
+SHA: sky=blue sun=white town=towers,black front=water hero=needle
+HKG: sky=blue sun=white land=peaks,green town=towers,black front=water hero=boat
+BLR: sky=white sun=yellow land=hills,green town=towers,blue front=grass hero=castle
+MAA: sky=yellow sun=red town=houses,red front=sand hero=pagoda
+HYD: sky=yellow sun=red land=mesa,white town=domes,green front=sand hero=mosque
+COK: sky=yellow sun=red town=houses,red front=water hero=boat
+CCU: sky=yellow sun=red town=domes,white front=water hero=mosque
+BOM: sky=yellow sun=red town=towers,blue front=water hero=bridge
+DEL: sky=yellow sun=red town=domes,green front=grass hero=castle
+DPS: sky=white sun=red land=volcano,green front=water hero=pagoda
+TLV: sky=white sun=yellow town=towers,white front=sand hero=umbrella
+KUL: sky=blue sun=white town=towers,black front=grass hero=needle
+MNL: sky=yellow sun=red land=hills,green town=towers,blue front=water hero=palms
+SIN: sky=blue sun=white town=towers,black front=water hero=palms
+ICN: sky=white sun=red land=peaks,green town=houses,black front=grass hero=pagoda
+TPE: sky=blue sun=white land=peaks,green town=towers,black front=grass hero=needle
+BKK: sky=yellow sun=red town=towers,blue front=water hero=pagoda
+HKT: sky=white sun=yellow land=peaks,green front=water hero=boat
+AUH: sky=yellow sun=red town=domes,white front=sand hero=mosque
+DXB: sky=yellow sun=red land=dunes,white town=towers,blue front=sand hero=needle
+DAD: sky=white sun=red land=peaks,green front=water hero=bridge
+HAN: sky=white sun=red town=houses,red front=water hero=pagoda
+SGN: sky=yellow sun=red town=towers,blue front=grass hero=cathedral
+VIE: sky=white sun=yellow town=domes,green front=grass hero=cathedral
+DBV: sky=white sun=yellow land=hills,green town=houses,red front=water hero=castle
+PRG: sky=white sun=yellow land=hills,green town=houses,red front=water hero=castle
+CPH: sky=white sun=yellow town=gables,red front=water hero=boat
+HEL: sky=white sun=yellow town=houses,blue front=water hero=cathedral
+NCE: sky=white sun=yellow land=hills,green town=houses,yellow front=water hero=umbrella
+CDG: sky=white sun=yellow town=houses,black front=grass hero=eiffel
+BER: sky=white sun=yellow town=towers,blue front=grass hero=needle
+MUC: sky=white sun=yellow land=peaks,blue town=houses,red front=grass hero=cathedral
+ATH: sky=blue sun=yellow land=mesa,yellow front=grass hero=temple
+JMK: sky=white sun=yellow town=houses,blue front=water hero=windmill
+JTR: sky=white sun=yellow land=volcano,black town=domes,blue front=water hero=boat
+BUD: sky=white sun=yellow town=domes,green front=water hero=bridge
+KEF: sky=blue sun=white land=peaks,black town=houses,red front=grass hero=church
+DUB: sky=white sun=yellow land=hills,green town=houses,red front=grass hero=cathedral
+MXP: sky=white sun=yellow town=towers,blue front=grass hero=cathedral
+FCO: sky=yellow sun=red land=hills,green town=domes,red front=grass hero=temple
+VCE: sky=white sun=yellow town=domes,red front=water hero=gondola
+MLA: sky=yellow sun=red town=domes,yellow front=water hero=castle
+AMS: sky=white sun=yellow town=gables,red front=water hero=bicycle
+OSL: sky=white sun=yellow land=peaks,blue town=gables,black front=water hero=boat
+TOS: sky=blue sun=white land=peaks,white town=houses,red front=snow hero=aurora
+KRK: sky=white sun=yellow land=hills,green town=gables,red front=grass hero=castle
+LIS: sky=white sun=red land=hills,green town=houses,red front=water hero=tram
+OPO: sky=white sun=yellow town=houses,red front=water hero=bridge
+BCN: sky=yellow sun=red town=houses,red front=sand hero=church
+MAD: sky=yellow sun=red town=domes,red front=grass hero=temple
+SVQ: sky=yellow sun=red town=houses,red front=grass hero=mosque
+ARN: sky=white sun=yellow town=gables,yellow front=water hero=boat
+ZRH: sky=white sun=yellow land=peaks,white town=houses,red front=water hero=boat
+EDI: sky=white sun=yellow land=hills,green town=gables,black front=grass hero=castle
+GLA: sky=white sun=yellow land=hills,green town=gables,red front=grass hero=cathedral
+LHR: sky=white sun=yellow town=towers,black front=water hero=bridge
+MAN: sky=white sun=yellow town=towers,red front=grass hero=bicycle
+YQB: sky=white sun=yellow town=gables,red front=snow hero=castle
+MZT: sky=yellow sun=red land=hills,green town=houses,red front=water hero=lighthouse
+MTY: sky=yellow sun=red land=peaks,blue town=towers,blue front=grass hero=cactus
+SJD: sky=yellow sun=red land=mesa,red front=water hero=boat
+AUS: sky=yellow sun=red town=towers,blue front=grass hero=bicycle
+BIS: sky=white sun=yellow land=hills,yellow front=grass hero=needle
+BZN: sky=white sun=yellow land=peaks,blue front=snow hero=pines
+DEN: sky=white sun=yellow land=peaks,blue town=towers,black front=grass hero=pines
+ELP: sky=yellow sun=red land=peaks,black town=houses,red front=sand hero=cactus
+JAC: sky=white sun=yellow land=peaks,blue front=snow hero=pines
+LAS: sky=blue sun=white town=towers,black front=sand hero=needle
+LAX: sky=yellow sun=red land=hills,green front=sand hero=palms
+MSP: sky=white sun=yellow town=towers,blue front=water hero=bicycle
+PSP: sky=yellow sun=red land=peaks,blue front=sand hero=cactus
+PHX: sky=yellow sun=red land=mesa,red front=sand hero=cactus
+PDX: sky=white sun=yellow land=volcano,blue town=towers,blue front=grass hero=bridge
+RAP: sky=white sun=yellow land=peaks,red front=grass hero=pines
+SLC: sky=white sun=yellow land=peaks,blue town=towers,blue front=snow hero=cathedral
+SAT: sky=yellow sun=red town=houses,red front=water hero=boat
+SAN: sky=yellow sun=red land=hills,green front=water hero=lighthouse
+SFO: sky=white sun=yellow land=hills,green front=water hero=bridge
+SBA: sky=yellow sun=red land=hills,green town=houses,red front=water hero=palms
+SAF: sky=yellow sun=red land=mesa,red town=houses,yellow front=sand hero=cactus
+SEA: sky=white sun=yellow land=volcano,blue town=towers,black front=water hero=needle
+EZE: sky=white sun=yellow town=towers,blue front=grass hero=needle
+MDZ: sky=white sun=yellow land=peaks,white front=grass hero=pines
+AUA: sky=yellow sun=red land=dunes,white front=water hero=palms
+CWB: sky=white sun=yellow town=towers,green front=grass hero=pines
+GIG: sky=white sun=yellow land=peaks,green front=water hero=redeemer
+SSA: sky=yellow sun=red town=houses,red front=water hero=lighthouse
+GRU: sky=white sun=yellow town=towers,blue front=grass hero=bridge
+BON: sky=yellow sun=red land=hills,green front=water hero=flamingo
+SCL: sky=white sun=yellow land=peaks,white town=towers,blue front=grass hero=needle
+BAQ: sky=yellow sun=red town=houses,red front=water hero=palms
+BOG: sky=white sun=yellow land=peaks,green town=houses,red front=grass hero=cathedral
+CLO: sky=yellow sun=red land=hills,green town=houses,red front=grass hero=palms
+CTG: sky=yellow sun=red town=houses,red front=water hero=castle
+MDE: sky=white sun=yellow land=hills,green town=houses,red front=grass hero=pines
+CUR: sky=yellow sun=red town=gables,blue front=water hero=boat
+GYE: sky=yellow sun=red town=towers,blue front=water hero=lighthouse
+UIO: sky=white sun=yellow land=volcano,green town=houses,red front=grass hero=church
+GEO: sky=yellow sun=red town=houses,red front=grass hero=palms
+CUZ: sky=white sun=yellow land=peaks,green town=houses,red front=grass hero=llama
+LIM: sky=white sun=yellow land=dunes,white front=water hero=lighthouse
+MVD: sky=white sun=yellow town=towers,blue front=water hero=umbrella
+HND: sky=white sun=red land=volcano,blue front=grass hero=torii
+KIX: sky=blue sun=white town=towers,black front=water hero=castle
+CNX: sky=white sun=yellow land=peaks,green front=grass hero=pagoda
+KTM: sky=white sun=yellow land=peaks,white town=houses,red front=grass hero=pagoda
+BJL: sky=yellow sun=red town=houses,red front=water hero=boat
+FLW: sky=white sun=yellow land=hills,green town=houses,red front=water hero=windmill

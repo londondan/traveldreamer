@@ -25,8 +25,8 @@ def trio():
 
 def test_every_line_in_the_file_is_understood():
     lines = [x for x in scene.PATH.read_text().splitlines() if x.strip() and not x.startswith("#")]
-    assert len(scene.load()) == len(lines) >= 10
-    assert set(scene.load()) <= set(content.load())
+    assert len(scene.load()) == len(lines)
+    assert set(scene.load()) == set(content.load())              # every city with a poster has a scene
 
 
 @pytest.mark.parametrize("code", sorted(scene.load()))
@@ -65,3 +65,39 @@ def test_pictured_poster_with_everything_and_with_nothing(trio):
     bare = render_screen(1, trio, None, "", art=art)
     for img in (full, bare):
         assert img.size == (800, 480) and colours_used(img) <= set(PALETTE)
+
+
+@pytest.mark.parametrize("hero", sorted(scene.HERO))
+def test_every_hero_draws_in_panel_colours(hero):
+    recipe = scene.parse_recipe(f"sky=white sun=red land=hills,green town=houses,red front=snow hero={hero}")
+    img = scene.draw("TST", recipe)
+    assert img.size == (scene.W, scene.H) and colours_used(img) <= set(PALETTE)
+
+
+def test_every_hero_is_used_by_some_city():
+    assert {r["hero"] for r in scene.load().values()} == set(scene.HERO)
+
+
+def test_a_sun_without_coordinates_is_placed_by_the_code():
+    r = scene.parse_recipe("sky=white sun=red front=water hero=tram")
+    assert r["sun"] == ("red", None, None, None)
+    assert scene.draw("AAA", r).tobytes() == scene.draw("AAA", r).tobytes()
+    assert scene.draw("AAA", r).tobytes() != scene.draw("BBB", r).tobytes()      # same recipe, different place
+
+
+def test_same_recipe_gives_different_pictures_for_different_cities():
+    recipe = scene.parse_recipe(RECIPE)
+    digests = {hashlib.sha256(scene.draw(c, recipe).tobytes()).hexdigest() for c in ("AAA", "BBB", "CCC", "DDD", "EEE")}
+    assert len(digests) == 5
+
+
+def test_sun_stays_clear_of_the_number_badge():
+    recipe = scene.parse_recipe("sky=white sun=red front=grass hero=pines")
+    for code in (f"A{i:02d}" for i in range(60)):
+        img = scene.draw(code, recipe)
+        corner = {img.getpixel((x, y)) for x in range(0, 40) for y in range(0, 40)}
+        assert scene.PAL["red"] not in corner, code
+
+
+def test_snow_front_is_accepted():
+    assert scene.parse_recipe("sky=blue front=snow hero=aurora")["front"] == "snow"
