@@ -83,7 +83,7 @@ def test_every_hook_is_for_a_known_destination_and_a_real_window_month():
 def test_every_hook_has_an_icon_and_fits_on_one_line():
     for (code, month), (text, tag) in content.load_hooks().items():
         assert icons.load(tag) is not None, (code, month, tag)
-        assert fonts.get("body", 16).getlength(text) <= KNOWN_W, (code, month, text)
+        assert fonts.fit("bold", text, 18, KNOWN_W, 16)[1] == text, (code, month, text)
 
 
 def test_hooks_cover_every_window_month():

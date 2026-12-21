@@ -32,7 +32,7 @@ def test_every_content_line_parses_has_an_icon_and_fits():
     for code, three in items.items():
         for text, tag in three:
             assert icons.load(tag) is not None, (code, tag)
-            assert fonts.get("body", 16).getlength(text) <= KNOWN_W, (code, text)
+            assert fonts.fit("bold", text, 18, KNOWN_W, 16)[1] == text, (code, text)     # the size the poster uses; no ellipsis
 
 
 def test_every_fixture_destination_far_enough_has_content():

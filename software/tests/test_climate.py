@@ -139,9 +139,8 @@ def test_every_destination_with_content_has_figures_for_every_window_month():
 
 
 def test_every_line_fits_the_poster():
-    f = fonts.get("body", 16)
     longest = max(climate.line(h, lo, "September") for (h, lo, _) in climate.load().values())
-    assert f.getlength(longest) <= PW - 28, longest
+    assert fonts.fit("bold", longest, 16, PW - 28, 12)[1] == longest, longest
 
 
 # ---- on the screen ----
