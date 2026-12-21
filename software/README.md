@@ -53,11 +53,15 @@ A simulated full day, written to `out/day/`:
 
 ## Poster scenes (V1 E4)
 
-With `poster_art = true` under `[display]`, a city listed in [content/scenes.txt](content/scenes.txt) gets a small drawn scene at the top of its poster, built from shared parts in the six panel colours. Other cities keep the plain poster. It is off by default until it has been judged on the real panel. To see every scene (add `--panel` for an approximation of the panel's colours):
+With `poster_art = true` under `[display]`, a city listed in [content/scenes.txt](content/scenes.txt) gets a small drawn scene at the top of its poster, built from shared parts in the six panel colours. Every city in `known_for.txt` has one; a city with no line keeps the plain poster. It is off by default until it has been judged on the real panel.
+
+Each line says what is in the picture (sky, land, town, foreground and one landmark). Where things stand comes from a random generator seeded with the airport code: the sun's place and size, the shape of the hills and peaks, which houses stand where, how far the landmark is nudged, stars, clouds and birds, and whether the whole picture is mirrored. A city always looks the same, so an unchanged screen is still skipped, but two cities with the same recipe do not match. To see the scenes (add `--panel` for an approximation of the panel's colours):
 
 ```bash
-python -m traveldreamer.scene
+python -m traveldreamer.scene --cols 4 --start 0 --count 24
 ```
+
+Use `--only LIS,HND` for particular cities, or no options for a sheet of every scene.
 
 ## Weather
 
