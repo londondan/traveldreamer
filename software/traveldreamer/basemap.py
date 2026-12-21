@@ -17,7 +17,8 @@ PATH = ROOT / "assets" / "basemap.png"            # the "borders" style (the V0 
 STYLES = {"borders": (PAL["white"], True, PATH, 0),
           "coast": (PAL["yellow"], False, ROOT / "assets" / "basemap_coast.png", 0),
           "soft": (PAL["yellow"], False, ROOT / "assets" / "basemap_soft.png", 1),
-          "softer": (PAL["yellow"], False, ROOT / "assets" / "basemap_softer.png", 2)}
+          "softer": (PAL["yellow"], False, ROOT / "assets" / "basemap_softer.png", 2),
+          "bold": (PAL["green"], False, ROOT / "assets" / "basemap_bold.png", 0)}
 SHAPES = ROOT / "assets" / "naturalearth" / "naturalearth_lowres"
 
 
@@ -82,7 +83,74 @@ def _faded(rings: list, land: tuple, fade: int) -> Image.Image:
     return img
 
 
+# Rough deserts (lon, lat, half-width, half-height in degrees) and polar caps for the "bold" style.
+DESERTS = [(10, 23, 28, 8), (45, 24, 11, 8), (58, 33, 8, 5), (96, 42, 14, 5), (71, 27, 4, 3), (134, -25, 14, 9),
+           (20, -23, 8, 6), (-112, 34, 7, 6), (-105, 28, 5, 4), (-69, -24, 2.5, 6), (-68, -44, 4, 5), (45, 7, 4, 4)]
+SS = 3
+
+
+def _bold() -> Image.Image:
+    """Blue sea, green land with yellow deserts and white ice, a 2 px black coastline and, outside it,
+    a 2 px white band along every shore. Drawn at 3x and reduced, so the edges sit where the coverage puts them."""
+    import math
+
+    import shapefile  # pyshp, laptop only
+
+    big = (MAPW * SS, MAPH * SS)
+
+    def sp(lat, lon):
+        x, y = proj(lat, lon, MAPW * SS, MAPH * SS)
+        return x, y
+
+    def mask(polys, blur=0):
+        m = Image.new("L", big, 0)
+        md = ImageDraw.Draw(m)
+        for pts in polys:
+            md.polygon(pts, fill=255)
+        return m.filter(ImageFilter.GaussianBlur(blur * SS)) if blur else m
+
+    def crisp(m):
+        return m.resize((MAPW, MAPH), Image.BOX).point(lambda v: 255 if v >= 128 else 0)
+
+    def grow(m, px):
+        return m.filter(ImageFilter.GaussianBlur(px / 1.6)).point(lambda v: 255 if v >= 45 else 0)
+
+    rings = []
+    for s in shapefile.Reader(str(SHAPES)).shapes():
+        parts = list(s.parts) + [len(s.points)]
+        for i in range(len(s.parts)):
+            pts = [sp(la, lo) for lo, la in s.points[parts[i]:parts[i + 1]]]
+            if len(pts) > 2:
+                rings.append(pts)
+    land = crisp(mask(rings))
+
+    def blob(m, wobble, blur):                 # a soft shape cut at 50% after a little smooth noise: an organic edge
+        noise = Image.effect_noise(big, 90 * wobble).filter(ImageFilter.GaussianBlur(5 * SS))
+        soft = m.filter(ImageFilter.GaussianBlur(blur * SS))
+        return crisp(ImageChops.add(soft, noise, 1, -128))
+
+    def ellipse(lo, la, rx, ry):
+        return [sp(la + ry * math.sin(t / 18 * math.pi), lo + rx * math.cos(t / 18 * math.pi)) for t in range(36)]
+
+    def band(lat0, lat1):
+        return [sp(lat0, lo) for lo in range(-180, 181, 6)] + [sp(lat1, lo) for lo in range(180, -181, -6)]
+
+    deserts = blob(mask([ellipse(*d) for d in DESERTS]), 1.0, 5)
+    ice = blob(mask([band(66, 90), band(-62, -90),
+                     [sp(72 + 11 * math.sin(t / 12 * math.pi), -42 + 22 * math.cos(t / 12 * math.pi)) for t in range(24)]]), .6, 2)
+    img = Image.new("RGB", (MAPW, MAPH), PAL["blue"])
+    near, far = grow(land, 2), grow(land, 4)
+    img.paste(PAL["white"], (0, 0), ImageChops.subtract(far, land))
+    img.paste(PAL["green"], (0, 0), land)
+    img.paste(PAL["yellow"], (0, 0), ImageChops.multiply(deserts, land))
+    img.paste(PAL["white"], (0, 0), ImageChops.multiply(ice, land))
+    img.paste(PAL["black"], (0, 0), ImageChops.subtract(near, land))
+    return img
+
+
 def build_style(style: str) -> Image.Image:
+    if style == "bold":
+        return _bold()
     land, borders, _, fade = STYLES[style]
     return build(land, 1, borders, fade)
 
