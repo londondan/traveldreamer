@@ -68,16 +68,16 @@ Run the remaining commands from `~/traveldreamer/software`.
 
 ## 4. Test the screen with saved data
 
-This uses fare results saved in the repo, so it needs no key and spends no search quota. Switch the output to the screen:
+This uses fare results saved in the repo, so it needs no key and spends no search quota.
+
+Settings for this Pi go in a `.env` file (never committed), not in `config.toml`, so updates from the repo never clash with them. Create it, switch the output to the screen, and use the saved data for this test (step 5 switches back to live fares):
 
 ```bash
-sed -i 's/^backend = "png"/backend = "inky"/' config.toml
+cp .env.example .env && chmod 600 .env
 ```
 
-The repo is set to fetch live fares, so switch to the saved data for this test (step 5 switches back):
-
 ```bash
-sed -i 's/^source = "serpapi"/source = "fixtures"/' config.toml
+printf 'TD_DISPLAY__BACKEND=inky\nTD_FETCH__SOURCE=fixtures\n' >> .env
 ```
 
 Draw one screen, pretending it is 11 AM today:
@@ -96,19 +96,19 @@ rm -r ~/traveldreamer/software/data
 
 ## 5. Switch to live fares
 
-Create the secrets file, and add your [SerpApi](https://serpapi.com/) key after `SERPAPI_KEY=`:
+Add your [SerpApi](https://serpapi.com/) key after `SERPAPI_KEY=` in `.env`:
 
 ```bash
-cp .env.example .env && chmod 600 .env && nano .env
+nano .env
 ```
 
-Switch back to live fares:
+Switch back to live fares by removing the test line:
 
 ```bash
-sed -i 's/^source = "fixtures"/source = "serpapi"/' config.toml
+sed -i '/^TD_FETCH__SOURCE=/d' .env
 ```
 
-Check the `[origin]` airport and the `[[windows]]` travel dates in `config.toml`. This file is tracked by Git, so these local edits can block a later update if the same file changes in the repo.
+Check the `[origin]` airport and the `[[windows]]` travel dates in `config.toml`. If you edit that file, the next `deploy/deploy.sh` will refuse to run until you commit or discard the change, so prefer a setting that can go in `.env` as `TD_<SECTION>__<KEY>=value` (see `.env.example`).
 
 Fetch once by hand. This uses up to 3 of your monthly searches. Fares are only fetched from 3 AM to 11 AM; **if it is later than 11 AM**, use:
 
