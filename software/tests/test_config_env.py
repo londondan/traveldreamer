@@ -46,3 +46,12 @@ def test_a_table_value_cannot_be_overridden(monkeypatch):
     cfg = {"fetch": {"areas": {"europe": "1"}}}
     apply_env(cfg)
     assert cfg == {"fetch": {"areas": {"europe": "1"}}}
+
+
+def test_a_machines_own_dotenv_does_not_leak_into_tests(monkeypatch, tmp_path):
+    toml = config.ROOT / "config.toml"
+    (tmp_path / ".env").write_text("TD_DISPLAY__BACKEND=inky\n")
+    monkeypatch.setattr(config, "ROOT", tmp_path)               # the default .env lookup now finds this file
+    assert load_config(toml)["display"]["backend"] == "png"
+    monkeypatch.undo()
+    assert config.ROOT != tmp_path
