@@ -29,7 +29,7 @@ sudo apt update && sudo apt full-upgrade -y
 ```
 
 ```bash
-sudo apt install -y git python3-venv libopenblas0-pthread libgfortran5 libwebpmux3 libwebpdemux2 liblcms2-2 libopenjp2-7
+sudo apt install -y git python3-venv libopenblas0-pthread libgfortran5 libwebpmux3 libwebpdemux2 liblcms2-2 libopenjp2-7 libfreetype6
 ```
 
 Turn on SPI and I2C, which the screen uses:
