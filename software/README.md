@@ -51,6 +51,10 @@ A simulated full day, written to `out/day/`:
 .venv/bin/python -m pytest -q
 ```
 
+## Fonts
+
+Text is drawn at sizes where every vertical stroke comes out the same width on the panel (see [assets/fonts/README.md](assets/fonts/README.md)): the poster's small text is Archivo Bold, and sizes snap to the nearest even size. `python -m traveldreamer.fontsizes` rebuilds the table if a font changes.
+
 ## Poster scenes (V1 E4)
 
 With `poster_art = true` under `[display]`, a city listed in [content/scenes.txt](content/scenes.txt) gets a small drawn scene at the top of its poster, built from shared parts in the six panel colours. Every city in `known_for.txt` has one; a city with no line keeps the plain poster. It is off by default until it has been judged on the real panel.

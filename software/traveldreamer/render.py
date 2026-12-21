@@ -51,7 +51,7 @@ def _draw(im: Image.Image) -> ImageDraw.ImageDraw:
 
 
 def _text(d, xy, text, role, size, fill, anchor="la", maxw=None, min_size=None):
-    f, text = fonts.fit(role, text, size, maxw, min_size) if maxw else (fonts.get(role, size), text)
+    f, text = fonts.fit(role, text, size, maxw, min_size) if maxw else (fonts.get(role, fonts.snap(role, size, text)), text)
     d.text(xy, text, font=f, fill=fill, anchor=anchor)
 
 
@@ -105,14 +105,14 @@ def _draw_list(img, d, trio, active):
         _text(d, (24, cy), str(i + 1), "bold", 16, WHITE, "mm")
         _text(d, (50, y + 36), t.name, "display", LIST_NAME[0], fg, "ls", maxw=LIST_NAME[1])
         sub = f"{t.country} · {fmt_dur(t.duration_min)}" if t.duration_min else t.country
-        _text(d, (50, y + 63), sub, "body", 16, fg, "ls", maxw=265, min_size=14)
+        _text(d, (50, y + 63), sub, "bold", 16, fg, "ls", maxw=265, min_size=14)
         _text(d, (MAPW - 12, cy), f"${t.price:,}", "display", 52, fg, "rm", maxw=150)
 
 
 def _draw_stamp(d, deal, top=200):
     """Red pill beside 'per person, round trip': a flat fill, no rotation, so it stays crisp (R5)."""
     text = f"{deal.pct}% below usual"
-    f = fonts.get("bold", 15)
+    f = fonts.get("bold", fonts.snap("bold", 15, text))
     w = int(d.textlength(text, font=f)) + 16
     d.rectangle([W - 12 - w, top, W - 12, top + 24], fill=PAL["red"])
     d.text((W - 12 - w // 2, top + 12), text, font=f, fill=WHITE, anchor="mm")
@@ -120,11 +120,11 @@ def _draw_stamp(d, deal, top=200):
 
 def _draw_poster(img, d, t, i, window, origin_code, known_for, weather, deal=None, typical=None):
     d.rectangle([PX0, 0, W, 120], fill=SLOT_COLOURS[i])
-    _text(d, (W - 10, 8), window_label(window), "body", 16, WHITE, "ra", maxw=PW - 20, min_size=12)
+    _text(d, (W - 10, 8), window_label(window), "bold", 16, WHITE, "ra", maxw=PW - 20, min_size=12)
     _text(d, (PX0 + 12, 88), t.name, "display", POSTER_NAME[0], WHITE, "ls", maxw=POSTER_NAME[1], min_size=POSTER_NAME[2])
     _text(d, (PX0 + 12, 112), t.country, "bold", 18, YELLOW, "ls", maxw=PW - 24, min_size=16)
-    _text(d, (PX0 + 12, 195), f"${t.price:,}", "display", 80, BLACK, "ls", maxw=PW - 24, min_size=40)
-    _text(d, (PX0 + 14, 218), "per person, round trip", "body", 16, BLACK, "ls")
+    _text(d, (PX0 + 12, 195), f"${t.price:,}", "display", 73, BLACK, "ls", maxw=PW - 24, min_size=40)   # 73: an even size, see fonts.sizes
+    _text(d, (PX0 + 14, 218), "per person, round trip", "bold", 16, BLACK, "ls")
     if deal:
         _draw_stamp(d, deal)
     if known_for:
@@ -135,23 +135,23 @@ def _draw_poster(img, d, t, i, window, origin_code, known_for, weather, deal=Non
                 img.paste(ic, (PX0 + 12, cy - ic.height // 2), ic)
             else:
                 d.ellipse([PX0 + 20, cy - 4, PX0 + 28, cy + 4], fill=SLOT_COLOURS[i])
-            _text(d, (PX0 + KNOWN_X, cy), text, "body", 18, BLACK, "lm", maxw=KNOWN_W, min_size=16)
+            _text(d, (PX0 + KNOWN_X, cy), text, "bold", 18, BLACK, "lm", maxw=KNOWN_W, min_size=16)
     else:                                              # S7: no cached text yet
-        _text(d, (PX0 + 14, 250), f"{t.name}, {t.country}", "body", 18, BLACK, "lm", maxw=PW - 28, min_size=16)
-        _text(d, (PX0 + 14, 278), f"{fmt_dur(t.duration_min)} flight from {origin_code}", "body", 18, BLACK, "lm",
+        _text(d, (PX0 + 14, 250), f"{t.name}, {t.country}", "bold", 18, BLACK, "lm", maxw=PW - 28, min_size=16)
+        _text(d, (PX0 + 14, 278), f"{fmt_dur(t.duration_min)} flight from {origin_code}", "bold", 18, BLACK, "lm",
               maxw=PW - 28, min_size=16)
     d.line([PX0 + 12, SEP_Y, W - 12, SEP_Y], fill=BLACK)
     if weather:
         _text(d, (PX0 + 14, WEATHER_Y), weather, "bold", 16, BLACK, "lm", maxw=PW - 28, min_size=13)
     if typical:                                        # V1 E2: under the current temperature, or in its place
         # stop short of the QR code, which starts at QR_X from y=348: a long month name shrinks the text a little
-        _text(d, (PX0 + 14, TYPICAL_Y if weather else WEATHER_Y), typical, "body", 16, BLACK, "lm",
+        _text(d, (PX0 + 14, TYPICAL_Y if weather else WEATHER_Y), typical, "bold", 16, BLACK, "lm",
               maxw=QR_X - PX0 - 18, min_size=12)
     # the fallback text above already gives the flight time, so do not repeat it
     flight = " · ".join(x for x in (fmt_dur(t.duration_min) if known_for else "", fmt_stops(t.stops)) if x)
     lines = [x for x in (flight, t.airline, f"{origin_code} to {t.code}") if x]
     for k, line in enumerate(lines):
-        _text(d, (PX0 + 14, DETAILS_Y0 + k * 24), line, "body", 16, BLACK, "lm", maxw=QR_X - PX0 - 20, min_size=13)
+        _text(d, (PX0 + 14, DETAILS_Y0 + k * 24), line, "bold", 16, BLACK, "lm", maxw=QR_X - PX0 - 20, min_size=13)
     if window:
         q = qr_image(flights_url(origin_code, t.code, window.start, window.end), 100)
         img.paste(q, (W - q.width - 8, 448 - q.height))
@@ -172,20 +172,20 @@ def _draw_scene_poster(img, d, t, i, recipe, window, origin_code, known_for, wea
     if deal:
         _draw_stamp(d, deal, top=262)
     sub = " · ".join(x for x in ("per person, round trip", window_label(window).replace("Priced for ", "")) if x)
-    _text(d, (left + 2, 319), sub, "body", 14, BLACK, "ls", maxw=PW - 28, min_size=11)
+    _text(d, (left + 2, 319), sub, "bold", 14, BLACK, "ls", maxw=PW - 28, min_size=11)
     d.line([left, SCENE_SEP_Y, W - 12, SCENE_SEP_Y], fill=BLACK)
     # weather runs the full width; everything from y=348 down stops short of the QR code
     narrow = QR_X - left - 8
     if weather:
         _text(d, (left + 2, 337), weather, "bold", 14, BLACK, "lm", maxw=PW - 28, min_size=12)
     if typical:
-        _text(d, (left + 2, 355 if weather else 337), typical, "body", 14, BLACK, "lm", maxw=narrow, min_size=12)
+        _text(d, (left + 2, 355 if weather else 337), typical, "bold", 14, BLACK, "lm", maxw=narrow, min_size=12)
     lines = [text for text, _ in known_for[:3]] if known_for else [f"{fmt_dur(t.duration_min)} flight from {origin_code}"]
     for k, line in enumerate(lines):
-        _text(d, (left + 2, 374 + k * 18), line, "body", 15, BLACK, "lm", maxw=narrow, min_size=12)
+        _text(d, (left + 2, 374 + k * 18), line, "bold", 15, BLACK, "lm", maxw=narrow, min_size=12)
     flight = " · ".join(x for x in (fmt_dur(t.duration_min) if known_for else "", fmt_stops(t.stops)) if x)
     for k, line in enumerate(x for x in (flight, t.airline) if x):
-        _text(d, (left + 2, 428 + k * 16), line, "body", 13, BLACK, "lm", maxw=narrow, min_size=11)
+        _text(d, (left + 2, 428 + k * 16), line, "bold", 13, BLACK, "lm", maxw=narrow, min_size=11)
     if window:
         q = qr_image(flights_url(origin_code, t.code, window.start, window.end), 100)
         img.paste(q, (W - q.width - 8, 448 - q.height))
@@ -252,6 +252,6 @@ def render_screen(slot: int, trio=None, window=None, updated: str = "", stale: b
     d.line([PX0, 452, W, 452], fill=BLACK)
     if stale:
         d.ellipse([PX0 + 10, 460, PX0 + 18, 468], fill=PAL["red"])
-    _text(d, (PX0 + (26 if stale else 12), 466), f"Updated {updated}" if updated else "Not updated yet", "body", 16,
+    _text(d, (PX0 + (26 if stale else 12), 466), f"Updated {updated}" if updated else "Not updated yet", "bold", 16,
           BLACK, "lm")
     return quantize(img)

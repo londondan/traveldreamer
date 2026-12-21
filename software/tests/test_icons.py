@@ -31,5 +31,6 @@ def test_known_for_rows_do_not_touch_each_other_or_the_weather():
 
 
 def test_typical_weather_line_stops_before_the_qr_code():
-    f = fonts.get("body", 12)
-    assert render.PX0 + 14 + f.getlength("Usually 86–106°F in September") <= render.QR_X
+    text = "Usually 86–106°F in September"
+    f, shown = fonts.fit("bold", text, 16, render.QR_X - render.PX0 - 18, 12)
+    assert shown == text and render.PX0 + 14 + f.getlength(text) <= render.QR_X
