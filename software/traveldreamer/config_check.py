@@ -59,6 +59,7 @@ def validate(cfg: dict) -> tuple:
 
     s = section("selection")
     need(_num(s.get("max_price")) and s.get("max_price", 0) > 0, "selection.max_price must be a positive number")
+    need(_num(s.get("layover_hours_per_stop", 5)) and s.get("layover_hours_per_stop", 5) >= 0, "selection.layover_hours_per_stop must be 0 or more")
     need(_int(s.get("no_repeat_days")) and s.get("no_repeat_days", -1) >= 0, "selection.no_repeat_days must be 0 or more")
     need(_num(s.get("p_europe")) and 0 <= s.get("p_europe", -1) <= 1, "selection.p_europe must be between 0 and 1")
     need(_num(s.get("min_km")) and s.get("min_km", -1) >= 0, "selection.min_km must be 0 or more")
@@ -75,6 +76,7 @@ def validate(cfg: dict) -> tuple:
     f = section("fetch")
     need(f.get("source") in ("fixtures", "serpapi"), f"fetch.source {f.get('source')!r} must be \"fixtures\" or \"serpapi\"")
     need(_int(f.get("raw_keep_days")) and f.get("raw_keep_days", 0) > 0, "fetch.raw_keep_days must be a positive whole number")
+    need(_int(f.get("max_stops", -1)) and f.get("max_stops", -1) >= -1, "fetch.max_stops must be a whole number, -1 or more")
     areas = f.get("areas", {})
     unknown = sorted(set(areas) - REGIONS) if isinstance(areas, dict) else []
     need(isinstance(areas, dict) and not unknown, f"fetch.areas has unknown regions {unknown}; known: {sorted(REGIONS)}"
