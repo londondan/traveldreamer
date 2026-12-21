@@ -92,8 +92,12 @@ def test_full_day_writes_16_pngs(tmp_path):
 
 
 def test_render_is_fast_enough_for_a_zero(trio):
+    import platform
     import time
     t = time.perf_counter()
     for _ in range(3):
         render_screen(1, trio, WINDOW, "x")
-    assert (time.perf_counter() - t) / 3 < 0.5             # laptop budget; the Zero WH is ~20-40x slower, measure there
+    # 0.5 s on a laptop. The Zero W measured about 0.8 s (2026-12-21); one render an hour is no problem there,
+    # so the budget on 32-bit ARM only catches a real blow-up, and the deploy gate stays usable on the Pi.
+    budget = 5.0 if platform.machine().startswith("armv") else 0.5
+    assert (time.perf_counter() - t) / 3 < budget
