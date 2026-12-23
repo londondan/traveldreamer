@@ -12,7 +12,7 @@ from traveldreamer.exclusions import Exclusions
 from traveldreamer.fares import make_destination
 from traveldreamer.palette import PAL, PALETTE, colours_used
 from traveldreamer.preview import PANEL_LOOK, contact_sheet, side_by_side, simulate
-from traveldreamer.render import render_screen
+from traveldreamer.render import render_screen, slot_colours
 from traveldreamer.serpapi import FixtureClient
 from traveldreamer.tick import tick
 
@@ -46,11 +46,24 @@ def test_warming_up_screen_uses_the_style_too():
     assert a.tobytes() != b.tobytes() and colours_used(b) <= set(PALETTE)
 
 
-def test_coast_map_has_yellow_land_and_far_fewer_black_lines():
+def test_coast_map_has_yellow_land_and_no_country_borders():
     b, c = basemap.get("borders"), basemap.get("coast")
     box = (190, 40, 260, 90)                           # Europe
     assert count(c, PAL["yellow"], box) > 1000 and count(b, PAL["yellow"], box) == 0
-    assert count(c, PAL["black"], box) < count(b, PAL["black"], box)
+    inland = (335, 45, 375, 68)                        # inner Asia: borders on the V0 map, plain land here
+    assert count(b, PAL["black"], inland) > 0 and count(c, PAL["black"], inland) == 0
+
+
+def test_coast_line_is_thick():
+    img = basemap.get("coast")
+    row = [img.getpixel((x, 117)) for x in range(200, 260)]     # from the Atlantic into Africa's west coast
+    land = row.index(PAL["yellow"])
+    assert row[land - 3:land] == [PAL["black"]] * 3
+
+
+def test_third_slot_is_green_except_on_the_green_land_map():
+    assert slot_colours("coast")[2] == slot_colours("borders")[2] == PAL["green"]
+    assert slot_colours("bold")[2] == PAL["yellow"]
 
 
 def test_unknown_style_falls_back_with_a_warning(caplog):
@@ -130,8 +143,9 @@ def test_soft_styles_have_no_black_and_fade_the_shore():
 
 
 def test_soft_fringe_is_a_checkerboard_one_pixel_from_land():
-    coast, soft = basemap.get("coast"), basemap.get("soft")
-    land = {(x, y) for x in range(480) for y in range(250) if coast.getpixel((x, y)) != PAL["white"]}
+    pytest.importorskip("shapefile")
+    outlined, soft = basemap.build(PAL["yellow"]), basemap.get("soft")      # the same shapes with a 1 px outline
+    land = {(x, y) for x in range(480) for y in range(250) if outlined.getpixel((x, y)) != PAL["white"]}
     fringe = {(x, y) for x in range(480) for y in range(250)
               if soft.getpixel((x, y)) == PAL["yellow"]} - {p for p in land if soft.getpixel(p) == PAL["yellow"]}
     assert fringe

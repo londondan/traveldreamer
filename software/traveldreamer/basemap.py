@@ -12,13 +12,13 @@ from .palette import PAL
 MAPW, MAPH = 480, 250
 LAT0, LAT1 = 78, -56          # Antarctica dropped
 PATH = ROOT / "assets" / "basemap.png"            # the "borders" style (the V0 look)
-# name -> (land colour, draw country borders, file, shore fade). "coast" is yellow land with coastlines only;
+# name -> (land colour, file, shore fade). "coast" is yellow land with a thick black coastline;
 # "soft" and "softer" have no outline: the land edge dissolves into the sea in a pixel-by-pixel pattern.
-STYLES = {"borders": (PAL["white"], True, PATH, 0),
-          "coast": (PAL["yellow"], False, ROOT / "assets" / "basemap_coast.png", 0),
-          "soft": (PAL["yellow"], False, ROOT / "assets" / "basemap_soft.png", 1),
-          "softer": (PAL["yellow"], False, ROOT / "assets" / "basemap_softer.png", 2),
-          "bold": (PAL["green"], False, ROOT / "assets" / "basemap_bold.png", 0)}
+STYLES = {"borders": (PAL["white"], PATH, 0),
+          "coast": (PAL["yellow"], ROOT / "assets" / "basemap_coast.png", 0),
+          "soft": (PAL["yellow"], ROOT / "assets" / "basemap_soft.png", 1),
+          "softer": (PAL["yellow"], ROOT / "assets" / "basemap_softer.png", 2),
+          "bold": (PAL["green"], ROOT / "assets" / "basemap_bold.png", 0)}
 SHAPES = ROOT / "assets" / "naturalearth" / "naturalearth_lowres"
 
 
@@ -26,40 +26,66 @@ def proj(lat: float, lon: float, w: int = MAPW, h: int = MAPH) -> tuple:
     return (lon + 180) / 360 * w, (LAT0 - lat) / (LAT0 - LAT1) * h
 
 
-def build(land: tuple = PAL["white"], edge: int = 1, borders: bool = True, fade: int = 0) -> Image.Image:
-    """The base map. Defaults give the shipped look: white land, 1 px black country borders.
-
-    borders=False draws coastlines only: every country is first drawn black with a thick edge, then all
-    the countries are filled with the land colour on top, so only the outer edge of each landmass stays black.
+def build(land: tuple = PAL["white"], edge: int = 1, fade: int = 0) -> Image.Image:
+    """White sea and flat land. Defaults give the V0 look: white land, 1 px black country borders.
 
     fade=1 or 2 draws no outline at all. Land is flat colour and the sea next to it gets a checkerboard fringe
     of the land colour (fade=2 adds a sparser second fringe), which the eye blends into a soft shore. The
     pattern uses only the land colour and white, so there are no new colours.
     """
-    import shapefile  # pyshp, laptop only
-
+    rings = _rings()
+    if fade:
+        return _faded(rings, land, fade)
     img = Image.new("RGB", (MAPW, MAPH), PAL["white"])
     d = ImageDraw.Draw(img)
+    for pts in rings:
+        d.polygon(pts, fill=land, outline=PAL["black"])
+        if edge > 1:
+            d.line(pts + [pts[0]], fill=PAL["black"], width=edge, joint="curve")
+    return img
+
+
+def _rings(scale: int = 1) -> list:
+    """Every outline in the shapefile, in map pixels times `scale`."""
+    import shapefile  # pyshp, laptop only
+
     rings = []
     for s in shapefile.Reader(str(SHAPES)).shapes():
         parts = list(s.parts) + [len(s.points)]
         for i in range(len(s.parts)):
-            pts = [proj(la, lo) for lo, la in s.points[parts[i]:parts[i + 1]]]
+            pts = [proj(la, lo, MAPW * scale, MAPH * scale) for lo, la in s.points[parts[i]:parts[i + 1]]]
             if len(pts) > 2:
                 rings.append(pts)
-    if fade:
-        return _faded(rings, land, fade)
-    if borders:
-        for pts in rings:
-            d.polygon(pts, fill=land, outline=PAL["black"])
-            if edge > 1:
-                d.line(pts + [pts[0]], fill=PAL["black"], width=edge, joint="curve")
-    else:
-        for pts in rings:
-            d.polygon(pts, fill=PAL["black"])
-            d.line(pts + [pts[0]], fill=PAL["black"], width=edge + 1, joint="curve")
-        for pts in rings:
-            d.polygon(pts, fill=land)
+    return rings
+
+
+COAST_PX = 3                           # width of the "coast" style's black coastline
+
+
+def _coast() -> Image.Image:
+    """White sea, yellow land and a COAST_PX black coastline just outside the land. Drawn at 4x with the small
+    jags rounded off, then cut back to one bit, so the edge looks much less stepped."""
+    import math
+
+    ss = 4
+    m = Image.new("L", (MAPW * ss, MAPH * ss), 0)
+    md = ImageDraw.Draw(m)
+    for pts in _rings(ss):
+        md.polygon(pts, fill=255)
+    m = m.filter(ImageFilter.GaussianBlur(1.2 * ss)).point(lambda v: 255 if v >= 118 else 0)
+    grown, r = m, COAST_PX * ss
+    for a in range(24):                # a round brush: the land shifted every way by the line width
+        angle = a / 24 * 2 * math.pi
+        shifted = Image.new("L", m.size, 0)
+        shifted.paste(m, (round(r * math.cos(angle)), round(r * math.sin(angle))))
+        grown = ImageChops.lighter(grown, shifted)
+
+    def cut(mask):
+        return mask.resize((MAPW, MAPH), Image.BOX).point(lambda v: 255 if v >= 128 else 0)
+
+    img = Image.new("RGB", (MAPW, MAPH), PAL["white"])
+    img.paste(PAL["black"], (0, 0), cut(grown))
+    img.paste(PAL["yellow"], (0, 0), cut(m))
     return img
 
 
@@ -162,13 +188,15 @@ def _bold() -> Image.Image:
 def build_style(style: str) -> Image.Image:
     if style == "bold":
         return _bold()
-    land, borders, _, fade = STYLES[style]
-    return build(land, 1, borders, fade)
+    if style == "coast":
+        return _coast()
+    land, _, fade = STYLES[style]
+    return build(land, 1, fade)
 
 
 def get(style: str = "borders") -> Image.Image:
     """The pre-rendered map for a style (built and saved on first use if the PNG is missing)."""
-    path = STYLES[style][2]
+    path = STYLES[style][1]
     if path.exists():
         im = Image.open(path).convert("RGB")
         if im.size == (MAPW, MAPH):
@@ -179,6 +207,6 @@ def get(style: str = "borders") -> Image.Image:
 
 
 if __name__ == "__main__":
-    for name, (_, _, path, _) in STYLES.items():
+    for name, (_, path, _) in STYLES.items():
         build_style(name).save(path)
         print("wrote", path)
