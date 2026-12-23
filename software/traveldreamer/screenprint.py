@@ -67,8 +67,12 @@ class Shape:
         self.rect(x0, y0 + r, x1, y1, v)
 
     def paint(self, img, colour):
-        mask = self.m.resize((W, H), Image.BOX).point(lambda p: 255 if p > 110 else 0)
-        img.paste(colour, (0, 0, W, H), mask)
+        box = self.m.getbbox()                         # shrink only the part drawn on: the Zero is slow
+        if not box:
+            return
+        x0, y0, x1, y1 = box[0] // S, box[1] // S, -(-box[2] // S), -(-box[3] // S)
+        part = self.m.crop((x0 * S, y0 * S, x1 * S, y1 * S)).resize((x1 - x0, y1 - y0), Image.BOX)
+        img.paste(colour, (x0, y0, x1, y1), part.point(lambda p: 255 if p > 110 else 0))
 
 
 # ---- skies ----
