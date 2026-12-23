@@ -9,6 +9,9 @@ go: the sun's place and size, the shape of the land, which houses stand where, h
 whether the whole picture is mirrored. The same city always gets the same pixels, so an unchanged screen is
 still skipped (R9), yet two cities with the same recipe do not look alike.
 
+Every city has a hand-composed screen-print picture instead (screencities.py); the recipe is only used for a code
+that has none.
+
     python -m traveldreamer.scene                      # contact sheet of every recipe: out/scenes.png
     python -m traveldreamer.scene sheet.png --panel    # as the real panel is likely to show it
     python -m traveldreamer.scene --only LIS,HND       # just some cities
@@ -25,6 +28,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageOps
 
+from . import screencities
 from .config import ROOT
 from .palette import PAL, quantize
 
@@ -607,6 +611,8 @@ def _sky_extras(d, rng, sky):
 
 def draw(code: str, recipe: dict) -> Image.Image:
     """The W x H picture for one destination, in panel colours only."""
+    if code in screencities.CITIES:                     # hand-composed; the recipe is not used
+        return screencities.draw(code)
     flip = _rng(code, "flip").random() < .5
     img = Image.new("RGB", (W, H), PAL[recipe["sky"]])
     d = ImageDraw.Draw(img)
