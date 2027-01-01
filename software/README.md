@@ -45,6 +45,12 @@ A simulated full day, written to `out/day/`:
 .venv/bin/python -m traveldreamer.simulate
 ```
 
+The three current destinations and their prices, without looking at the screen (handy over SSH):
+
+```bash
+.venv/bin/python -m traveldreamer.now
+```
+
 ## Tests
 
 ```bash
